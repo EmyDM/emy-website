@@ -6,10 +6,38 @@ import { V2Header, V2Footer } from "../../v2/chrome";
 import publications from "./data.json";
 import digitalLaw from "./texts/derecho-digital.json";
 import digitalFraud from "./texts/fraude-digital.json";
+import digitalAssets from "./texts/activos-digitales.json";
 
-const editions = [
-  { slug: "derecho-digital", ...digitalLaw, bibliography: [] },
-  { slug: "fraude-digital", ...digitalFraud },
+type Edition = {
+  file: string;
+  slug: string;
+  author: string;
+  section: string;
+  context: string;
+  affiliation?: string;
+  classification?: string;
+  keywords?: string[];
+  sections: { title?: string; paragraphs: string[] }[];
+  references?: { label: string; urls: string[]; lang?: string }[];
+};
+
+const editions: Edition[] = [
+  { slug: "activos-digitales", ...digitalAssets },
+  {
+    slug: "derecho-digital",
+    ...digitalLaw,
+    sections: [{ paragraphs: digitalLaw.paragraphs }],
+  },
+  {
+    slug: "fraude-digital",
+    ...digitalFraud,
+    sections: [{ paragraphs: digitalFraud.paragraphs }],
+    references: digitalFraud.bibliography.map((label) => ({
+      label,
+      urls: [],
+      lang: "ru",
+    })),
+  },
 ];
 export const metadata = spanishMetadata(
   "/research/publications",
@@ -114,20 +142,40 @@ export default function Publications() {
                   }
                 </h2>
                 <p className="publication-authors">{edition.author}</p>
+                {edition.affiliation && <p>{edition.affiliation}</p>}
                 <p className="hint">{edition.context}</p>
-                {edition.paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
+                {edition.classification && <p>{edition.classification}</p>}
+                {edition.sections.map((section) => (
+                  <section key={section.title ?? edition.slug}>
+                    {section.title && <h3>{section.title}</h3>}
+                    {section.paragraphs.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                    {section.title === "Resumen" && edition.keywords && (
+                      <p><strong>Palabras clave</strong>{": "}{edition.keywords.join(", ")}.</p>
+                    )}
+                  </section>
                 ))}
-                {edition.bibliography.length > 0 && (
+                {edition.references?.length ? (
                   <>
                     <h3>Bibliografía</h3>
-                    {edition.bibliography.map((reference) => (
-                      <p key={reference} lang="ru">
-                        {reference}
-                      </p>
-                    ))}
+                    <ul>
+                      {edition.references.map(({ label, urls, lang }) => (
+                        <li key={label}>
+                          <span lang={lang}>{label}</span>
+                          {urls.map((url, index) => (
+                            <span key={url}>
+                              {" · "}
+                              <a href={url} target="_blank" rel="noopener noreferrer">
+                                {urls.length === 1 ? "Fuente" : "Fuente " + (index + 1)}
+                              </a>
+                            </span>
+                          ))}
+                        </li>
+                      ))}
+                    </ul>
                   </>
-                )}
+                ) : null}
               </article>
             ))}
             <div className="catalog-related">
