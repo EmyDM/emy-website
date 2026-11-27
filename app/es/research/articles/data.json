@@ -1,0 +1,690 @@
+{
+  "architecture": {
+    "title": "EMY: una arquitectura de confianza para los datos de nueva generación",
+    "author": "Svetlana Romanenko",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "EMY: una arquitectura de confianza para los datos de nueva generación"
+      },
+      {
+        "type": "paragraph",
+        "text": "La digitalización en Kazajistán ya superó la etapa en que trasladar un servicio, un documento o un trámite administrativo al formato electrónico se consideraba un logro por sí mismo. Las interfaces electrónicas son hoy la norma. La pregunta ahora es más exigente: ¿podemos confiar en los datos en que se apoyan las decisiones?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para el Estado, las empresas y la ciudadanía, la cuestión es decisiva. Una decisión puede formalizarse electrónicamente, tramitarse en un sistema de información y parecer técnicamente correcta. La confianza que merece seguirá siendo limitada si se desconoce de dónde vienen los datos, cómo se modificaron, con qué fundamento se accedió a ellos, quién fue responsable o con qué evento concreto guardaban relación."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el entorno digital, la fiabilidad del resultado depende tanto del fundamento jurídico formal como de la calidad de los datos en que se apoya. Un error registral, una incoherencia entre sistemas, un rastro digital ambiguo o un recorrido opaco de los datos pueden tener consecuencias jurídicas, financieras y de gestión."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY (Ethical Metadata Yield) LLP, empresa residente de Astana Hub, desarrolla la propuesta EMY para abordar este problema. La concibe como la arquitectura de una futura plataforma de software capaz de establecer vínculos de confianza entre datos, sujetos, objetos, eventos y resultados."
+      },
+      {
+        "type": "paragraph",
+        "text": "Los sistemas públicos y empresariales existentes conservan sus funciones contables y de almacenamiento. Sobre ellos, EMY propone incorporar una capa de confianza basada en metadatos éticos, identificación digital, tokenización y rastros digitales verificables."
+      },
+      {
+        "type": "heading",
+        "text": "Los límites de la digitalización convencional"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muchas organizaciones llevan tiempo gestionando datos en formato digital. Contratos, presupuestos, almacenes, recursos humanos, contabilidad, compras, eventos de producción, registros de activos y aprobaciones internas suelen llevarse por separado. En el sector público sucede algo parecido con los registros, las plataformas, los servicios de identificación y los sistemas de intercambio entre organismos."
+      },
+      {
+        "type": "paragraph",
+        "text": "La dificultad está en la dispersión de los datos, aun cuando los registros ya existen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un mismo objeto puede figurar a la vez en un contrato, una solicitud presupuestaria, un documento de almacén, un asiento contable y un acta de trabajos realizados. Cada sistema registra una parte del proceso. Si surge una controversia, se detecta un error o comienza una auditoría, hay que reconstruir manualmente la cadena: de dónde salió una cifra, quién la modificó, qué documento la justificó, qué unidad confirmó la operación y por qué se llegó a ese resultado."
+      },
+      {
+        "type": "paragraph",
+        "text": "La fragmentación crea varios riesgos."
+      },
+      {
+        "type": "paragraph",
+        "text": "En primer lugar, se pierde trazabilidad. Cuesta determinar con rapidez qué evento originó un cambio y cómo se propagó por los distintos sistemas."
+      },
+      {
+        "type": "paragraph",
+        "text": "En segundo lugar, se diluye la responsabilidad. Si la decisión se apoya en un intercambio entre varios sistemas y uno de los registros es erróneo, puede resultar difícil localizar el origen del defecto e identificar a quien debe corregirlo."
+      },
+      {
+        "type": "paragraph",
+        "text": "En tercer lugar, aumenta el riesgo de suplantación digital. Con el avance de la inteligencia artificial, las decisiones automatizadas y las técnicas de ultrafalsificación, acreditar el inicio de sesión de un usuario es insuficiente. Hay que demostrar que un sujeto autorizado realizó una operación concreta, en un momento determinado, con una finalidad definida y al amparo de un fundamento jurídico o corporativo admisible."
+      },
+      {
+        "type": "paragraph",
+        "text": "En cuarto lugar, surgen tensiones entre transparencia y protección de datos. Las empresas y el Estado necesitan auditar, supervisar y verificar los procesos. A la vez, deben proteger los datos personales, delimitar los accesos y respetar la finalidad para la que se utiliza la información."
+      },
+      {
+        "type": "paragraph",
+        "text": "La cuestión tiene consecuencias jurídicas directas, además de sus efectos sobre la gestión. El Código Digital de la República de Kazajistán, las normas sobre datos personales, informatización, inteligencia artificial y activos digitales, y los enfoques internacionales sobre gobierno e identidad digitales refuerzan las exigencias de trazabilidad de los datos, rendición de cuentas de los operadores y protección de la identidad digital."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY propone un enfoque tecnológico con el que esas exigencias pueden plasmarse también en la arquitectura de datos, junto con los documentos y procedimientos que las regulan."
+      },
+      {
+        "type": "heading",
+        "text": "Qué son los metadatos éticos"
+      },
+      {
+        "type": "paragraph",
+        "text": "En el nombre Ethical Metadata Yield, el adjetivo «éticos» designa tres propiedades de los datos: licitud, transparencia y verificabilidad."
+      },
+      {
+        "type": "paragraph",
+        "text": "En EMY, los metadatos describen los parámetros técnicos de un registro y documentan el contexto semántico y jurídico de la actuación digital:"
+      },
+      {
+        "type": "paragraph",
+        "text": "quién realizó la actuación;"
+      },
+      {
+        "type": "paragraph",
+        "text": "a qué objeto o activo se refiere;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué evento la motivó;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué documento, contrato, reglamento o régimen jurídico ampara la operación;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué finalidad se indicó para el uso de los datos;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué alcance tenía el acceso concedido;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué consentimientos o autorizaciones se aplicaron;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué rastro digital acredita la actuación;"
+      },
+      {
+        "type": "paragraph",
+        "text": "qué resultado produjo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Así, los metadatos sirven al cumplimiento normativo desde el diseño. La lógica por la que circulan los datos incorpora la licitud y la rendición de cuentas, con el respaldo de las instrucciones para los usuarios."
+      },
+      {
+        "type": "paragraph",
+        "text": "Este modelo es especialmente pertinente cuando los datos tienen valor jurídico o financiero: servicios públicos, gobierno corporativo, compras, presupuestos, contabilidad fiscal, auditoría interna, gestión de activos y de derechos digitales."
+      },
+      {
+        "type": "heading",
+        "text": "Integración de EMY en la infraestructura existente"
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY se plantea como una capa de confianza sobre los sistemas de información existentes. Los sistemas ERP, contables, de almacén, de gestión contractual o de la administración pública siguen cumpliendo su cometido. La capa vincula los eventos, los documentos, los objetos y las actuaciones que allí se generan en una misma cadena digital verificable."
+      },
+      {
+        "type": "paragraph",
+        "text": "En la arquitectura propuesta, la integración podría realizarse mediante API, archivos de intercambio, conectores con los sistemas contables, registros de eventos y pasarelas entre sistemas. En el entorno empresarial, esto puede incluir sistemas ERP, 1C, configuraciones de contabilidad financiera y presupuestaria, sistemas ECM, módulos WMS y bases de datos de recursos humanos y contabilidad."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el sector público y en las entidades de titularidad o control estatal, la arquitectura puede adaptarse a las plataformas existentes de intercambio de datos y a los sistemas de información internos."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY combina varios enfoques: identificación unívoca de objetos mediante el código EMY, registro de eventos y actuaciones, acreditación criptográfica de la integridad de los registros, vínculos entre sujetos, objetos y eventos, y uso del token EMY como contenedor digital de esos vínculos de confianza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cuando sea necesario, la capa que asegura la inmutabilidad puede servirse de un registro distribuido u otra arquitectura que haga verificables los registros críticos y los proteja frente a modificaciones no detectables."
+      },
+      {
+        "type": "paragraph",
+        "text": "El despliegue podría adaptarse a los requisitos de cada cliente: en infraestructura propia para organizaciones que requieren un alto control y seguridad de los datos, en una nube privada o en un entorno híbrido. Esto es particularmente relevante cuando se manejan datos comerciales, personales o de gestión de carácter sensible."
+      },
+      {
+        "type": "heading",
+        "text": "El código EMY y el vínculo entre sujeto, objeto y evento"
+      },
+      {
+        "type": "paragraph",
+        "text": "La propuesta se apoya en el código EMY, un identificador digital único que vincula un sujeto, un objeto, un evento o un activo digital con un registro concreto y su historial."
+      },
+      {
+        "type": "paragraph",
+        "text": "El número de identificación individual (IIN), el número de identificación empresarial (BIN), el número de inventario, el número de contrato y los demás identificadores mantienen su función. El código EMY aporta una capa adicional de vinculación entre sistemas y procesos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Por ejemplo, un mismo objeto contable puede aparecer en un ERP, una base de contratos, un módulo de almacén, un sistema contable y un circuito de aprobación interna. Cada sistema conoce solo la parte que registra. El código EMY permite relacionar esas partes en una cadena verificable."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ante el aumento de los riesgos ligados a las ultrafalsificaciones, las operaciones automatizadas y el uso ilícito de la inteligencia artificial, ese vínculo adquiere especial importancia. Junto con el rastro digital, el código EMY ayuda a distinguir una actuación jurídicamente relevante, realizada por un sujeto autorizado, de una transacción generada, suplantada o sin verificar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para la seguridad de los sistemas públicos y empresariales, supone pasar del registro de la operación a la posibilidad de demostrar su procedencia."
+      },
+      {
+        "type": "heading",
+        "text": "El token EMY como contenedor digital de un vínculo de confianza"
+      },
+      {
+        "type": "paragraph",
+        "text": "La arquitectura prevista permite formar un token EMY a partir del código EMY. Se concibe como un contenedor digital dentro del cual constan el estado del objeto, las reglas de acceso, el historial de actuaciones, el vínculo con el fundamento jurídico y la acreditación del rastro digital. Queda fuera de la lógica de las criptomonedas, los instrumentos especulativos y los objetos de libre negociación."
+      },
+      {
+        "type": "paragraph",
+        "text": "El token opera dentro del entorno protegido de la plataforma y sirve para gestionar la confianza en los datos. Permite conocer la existencia del registro, su procedencia, su contexto, las actuaciones admisibles y los cambios que ha experimentado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Su función se acerca así a la de un instrumento de control corporativo y jurídico. El token EMY permite acreditar el vínculo digital entre datos, objeto, sujeto y evento, fuera de la negociación de criptoactivos en el mercado."
+      },
+      {
+        "type": "paragraph",
+        "text": "La tokenización cobra sentido como parte de una arquitectura de confianza verificable. El token aporta a la gestión de datos, derechos, eventos y responsabilidades información que una mera etiqueta digital no contiene."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un sistema convencional deja constancia del registro. EMY debe permitir averiguar cómo se generó, con qué se vincula, quién lo modificó, por qué se utilizó y qué resultado produjo."
+      },
+      {
+        "type": "heading",
+        "text": "Rastro digital verificable"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cuando una decisión de gestión, financiera o jurídica se apoya en un recorrido digital, ese recorrido debe poder reconstruirse."
+      },
+      {
+        "type": "paragraph",
+        "text": "El modelo EMY prevé registrar las actuaciones relevantes de usuarios, operadores de sistemas de información y personas autorizadas. El registro de eventos debe recoger la actuación y su contexto: momento, sujeto, objeto, fundamento, vínculos con otros registros y resultado posterior."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para las empresas, esto puede reducir los riesgos asociados con ajustes manuales, modificaciones controvertidas, pérdida de claridad sobre la responsabilidad de cada unidad y conciliaciones complejas en auditorías internas."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el sector público, puede ser útil para desarrollar servicios proactivos, intercambios entre organismos, procedimientos automatizados y perfiles digitales. A medida que más decisiones se basan en datos, su procedencia, fiabilidad y verificabilidad cobran mayor importancia."
+      },
+      {
+        "type": "heading",
+        "text": "EMY e inteligencia artificial"
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY cobra especial relevancia en el ámbito de la inteligencia artificial. Los modelos de IA de empresas y administraciones públicas dependen de la calidad de los datos con que se entrenan y de los que emplean para formular recomendaciones o tomar decisiones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si los datos de origen se han modificado, suplantado, están incompletos o se obtuvieron sin un fundamento jurídico claro, el resultado del modelo entraña riesgos."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY puede concebirse como una capa de verificación de la procedencia de los datos en entornos de IA. Permitiría registrar la fuente de los datos, quién los modificó, qué fundamento autorizó su uso y qué rastro digital respalda su fiabilidad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Esto resulta especialmente pertinente en organizaciones que aplican IA al control financiero, las compras, la gestión de activos, los recursos humanos, los servicios públicos y el análisis de datos. EMY permite examinar tanto la calidad del resultado del modelo como la procedencia de los datos que lo sustentan."
+      },
+      {
+        "type": "heading",
+        "text": "Cómo podría funcionar en la práctica"
+      },
+      {
+        "type": "paragraph",
+        "text": "Consideremos un proceso empresarial."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una empresa prepara una solicitud presupuestaria para adquirir equipos. Normalmente, la solicitud se gestiona en un sistema, el contrato en otro, el documento de almacén en un tercero, el asiento contable en un cuarto y el pago en un quinto. Durante una auditoría hay que cotejar manualmente documentos, exportaciones de datos, correos, aprobaciones y registros de distintos sistemas."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el modelo EMY, la solicitud presupuestaria puede recibir un código EMY y quedar vinculada con el contrato, la operación de almacén, el asiento contable, el pago y las personas responsables. Cada cambio relevante debe dejar un rastro digital tokenizado."
+      },
+      {
+        "type": "paragraph",
+        "text": "En una auditoría interna, una inspección fiscal o una controversia de gestión se puede reconstruir la cadena completa, desde la cifra prevista hasta la entrega efectiva, la contabilización y el pago. Así se reducen las conciliaciones manuales y el riesgo de manipulaciones, y resulta más fácil localizar la etapa en que surgió la desviación."
+      },
+      {
+        "type": "paragraph",
+        "text": "Esa vinculación es especialmente útil en actividades con un volumen elevado de operaciones, como la explotación de recursos del subsuelo, la energía, el transporte, las compras y las cadenas de suministro. Una decisión puede depender de decenas de eventos: solicitud, límite presupuestario, contrato, almacén, logística, área de producción, acta, factura y pago. EMY permite examinar el historial digital del proceso en su conjunto."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el sector público puede aplicarse una lógica similar. Para conceder una prestación social, por ejemplo, una capa EMY podría vincular un asiento del registro civil, los datos de la autoridad de protección social, la cuenta bancaria y la notificación a la persona beneficiaria. Así podría verificarse el recorrido completo desde el evento hasta el abono."
+      },
+      {
+        "type": "heading",
+        "text": "Ámbitos de aplicación de EMY"
+      },
+      {
+        "type": "paragraph",
+        "text": "La propuesta es aplicable a procesos en los que los datos tienen relevancia jurídica, financiera o administrativa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre los principales ámbitos se encuentran los siguientes:"
+      },
+      {
+        "type": "paragraph",
+        "text": "gobierno corporativo;"
+      },
+      {
+        "type": "paragraph",
+        "text": "servicios de organismos públicos y entidades de titularidad o control estatal;"
+      },
+      {
+        "type": "paragraph",
+        "text": "compras y procesos contractuales;"
+      },
+      {
+        "type": "paragraph",
+        "text": "elaboración de presupuestos y control financiero;"
+      },
+      {
+        "type": "paragraph",
+        "text": "explotación de recursos del subsuelo y gestión de activos;"
+      },
+      {
+        "type": "paragraph",
+        "text": "auditoría interna y cumplimiento normativo;"
+      },
+      {
+        "type": "paragraph",
+        "text": "entornos de IA y verificación de datos."
+      },
+      {
+        "type": "paragraph",
+        "text": "El valor práctico del modelo consiste en que puede incorporarse a los sistemas ya implantados como una capa que vincula datos, eventos y objetos digitales de distintos entornos."
+      },
+      {
+        "type": "paragraph",
+        "text": "La implantación podría reducir el cotejo manual, acelerar la auditoría interna, disminuir el riesgo de rectificaciones controvertidas y dar más transparencia a los procedimientos de compra y presupuestación. También permitiría reconstruir con mayor rapidez la secuencia de eventos durante auditorías, controversias o investigaciones de errores."
+      },
+      {
+        "type": "heading",
+        "text": "Interés para Astana Hub"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para Astana Hub, EMY puede representar un desarrollo arquitectónico de Kazajistán en la intersección de GovTech, LegalTech, RegTech, gobernanza de datos, tecnologías de confianza e infraestructuras Web3."
+      },
+      {
+        "type": "paragraph",
+        "text": "El enfoque plantea una cuestión que trasciende cualquier servicio concreto: cómo asegurar la confianza en los datos de los procesos digitales del Estado y de las empresas."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY se propone como arquitectura de una futura plataforma de software con una capa tecnológica propia de datos de confianza, identificación digital, tokenización y trazabilidad. Su ámbito es el desarrollo de plataforma, distinto del asesoramiento y del mantenimiento de sistemas de información."
+      },
+      {
+        "type": "paragraph",
+        "text": "La residencia en Astana Hub permite desarrollar el proyecto en un entorno que valora las implantaciones locales, la capacidad de ampliar su escala, la autonomía tecnológica y la aplicación a problemas de distintos sectores."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para la comunidad tecnológica, el caso abre una pregunta de alcance general: ¿cómo debe evolucionar la digitalización cuando el formato electrónico ya es la norma y la confianza en la procedencia, los vínculos y el historial de los datos sigue sin estar resuelta?"
+      },
+      {
+        "type": "heading",
+        "text": "Conclusiones"
+      },
+      {
+        "type": "paragraph",
+        "text": "La próxima etapa de la digitalización requiere nuevos servicios y una arquitectura de confianza capaz de sostenerlos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Además de estar en formato electrónico, los datos han de poder verificarse y relacionarse, estar protegidos y ofrecer una procedencia comprensible."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY propone estudiar esa arquitectura a partir de los metadatos éticos, el código EMY, el token EMY y el rastro digital de las actuaciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "El propósito de EMY es dotar al entorno digital de rapidez y capacidad probatoria. Además de conservar los datos, importa poder demostrar por qué merecen confianza."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes consultadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Código Digital de la República de Kazajistán, de 9 de enero de 2026, n.º 255-VIII.\nhttps://adilet.zan.kz/rus/docs/K2600000255"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ley de Inteligencia Artificial de la República de Kazajistán, de 17 de noviembre de 2025, n.º 230-VIII.\nhttps://adilet.zan.kz/rus/docs/Z2500000230"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ley de Activos Digitales de la República de Kazajistán, de 6 de febrero de 2023, n.º 193-VII.\nhttps://adilet.zan.kz/rus/docs/Z2300000193"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ley de Datos Personales y su Protección de la República de Kazajistán, de 21 de mayo de 2013, n.º 94-V.\nhttps://adilet.zan.kz/rus/docs/Z1300000094"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ley de Informatización de la República de Kazajistán, de 24 de noviembre de 2015, n.º 418-V.\nhttps://adilet.zan.kz/rus/docs/Z1500000418"
+      },
+      {
+        "type": "paragraph",
+        "text": "Regulation (EU) 2024/1689 — EU Artificial Intelligence Act.\nhttps://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+      },
+      {
+        "type": "paragraph",
+        "text": "Regulation (EU) 2023/1114 — Markets in Crypto-Assets Regulation, MiCA.\nhttps://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+      },
+      {
+        "type": "paragraph",
+        "text": "Regulation (EU) 2016/679 — General Data Protection Regulation, GDPR.\nhttps://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+      },
+      {
+        "type": "paragraph",
+        "text": "OECD Digital Government Policy Framework.\nhttps://www.oecd.org/en/publications/the-oecd-digital-government-policy-framework_f64fed2a-en.html"
+      },
+      {
+        "type": "paragraph",
+        "text": "W3C Verifiable Credentials Data Model v2.0.\nhttps://www.w3.org/TR/vc-data-model-2.0/"
+      }
+    ]
+  },
+  "trusted-tokenization": {
+    "title": "EMY y la tokenización de confianza: de los activos digitales a los datos verificables",
+    "author": "Svetlana Romanenko",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "EMY y la tokenización de confianza: de los activos digitales a los datos verificables"
+      },
+      {
+        "type": "paragraph",
+        "text": "Este artículo se basa en el estudio"
+      },
+      {
+        "type": "paragraph",
+        "text": "«Regulación jurídica de la arquitectura financiera internacional en el contexto de la transformación digital. La experiencia de la Unión Europea y de la República de Polonia»."
+      },
+      {
+        "type": "paragraph",
+        "text": "El primer artículo presentó EMY como una propuesta de arquitectura para datos de confianza. El presente trabajo analiza el mismo enfoque en un ámbito más acotado: los activos digitales, la tokenización y la posibilidad de verificar de dónde proceden los datos."
+      },
+      {
+        "type": "heading",
+        "text": "El alcance de la regulación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los activos digitales, los tokens, la cadena de bloques, la inteligencia artificial y los servicios digitales transfronterizos ya forman parte de la economía. Hasta hace poco, muchas de estas herramientas se asociaban con la experimentación tecnológica. Hoy se incorporan gradualmente a entornos regulados."
+      },
+      {
+        "type": "paragraph",
+        "text": "La Unión Europea desarrolla un marco jurídico para los criptoactivos, la inteligencia artificial, el acceso a los datos, los servicios digitales, los datos personales y los mercados digitales. Kazajistán avanza en la misma dirección. Su Ley de Activos Digitales establece los fundamentos jurídicos de la emisión y la circulación de estos activos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aun con un marco regulatorio, queda abierta una pregunta: ¿merecen confianza los datos que sirven de base para crear, transmitir o utilizar un activo digital?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La experiencia de la Unión Europea y de la República de Polonia, analizada en el estudio de partida, muestra que la supervisión financiera y el desarrollo de la regulación europea aún dejan una brecha práctica. El estatuto jurídico de un operador no basta para que el usuario pueda comprobar el respaldo efectivo del activo digital, las facultades de la plataforma, el movimiento de los fondos y la responsabilidad del emisor."
+      },
+      {
+        "type": "paragraph",
+        "text": "La propuesta EMY parte de esa brecha."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde surge el riesgo"
+      },
+      {
+        "type": "paragraph",
+        "text": "En el entorno digital, el usuario suele tener a la vista una cuenta, un saldo, un token, el estado de una operación o un documento. La interfaz puede dejar sin respuesta quién creó el registro, qué fundamento tenía, si el token está vinculado a un objeto real, a quién corresponde la responsabilidad y si es posible reconstruir el historial de cambios."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un caso típico se da cuando se presenta un token como vinculado a un activo real y el usuario carece de medios para comprobar por sí mismo la existencia del activo, las facultades del emisor, el movimiento de las reservas y la naturaleza jurídica del instrumento."
+      },
+      {
+        "type": "paragraph",
+        "text": "El riesgo reside en la falta de un vínculo verificable entre el activo digital, su emisor, los derechos del usuario, el movimiento de fondos y la responsabilidad de la plataforma. Esa dificultad puede persistir aunque funcione la tecnología de tokenización."
+      },
+      {
+        "type": "paragraph",
+        "text": "Una cadena de bloques resuelve parte del problema. Permite fijar un registro y dificulta su modificación encubierta. La fiabilidad de la captura inicial exige una comprobación independiente: si se introduce información falsa, la inmutabilidad también conserva el error."
+      },
+      {
+        "type": "paragraph",
+        "text": "Por ello, en la economía digital importa tanto conservar un registro como acreditar su procedencia."
+      },
+      {
+        "type": "heading",
+        "text": "La propuesta de EMY"
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY concibe la tokenización como un modo de dejar constancia de un vínculo de confianza entre datos, objeto, sujeto, fundamento jurídico e historial de actuaciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "En este modelo, el token EMY actúa como un contenedor digital de un vínculo verificable. Su función es mostrar por qué un registro concreto merece confianza, al margen de la cotización y de la negociación en bolsa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Desde el punto de vista técnico, se aproxima a un conjunto de metadatos susceptibles de verificación criptográfica dentro de un entorno digital protegido. Su lógica tiene más en común con el modelo de credenciales verificables (Verifiable Credentials) que con la de un criptoactivo que circula en el mercado."
+      },
+      {
+        "type": "paragraph",
+        "text": "El código EMY actúa aquí como identificador único. Vincula el objeto digital o el evento con sus metadatos y con el historial de actuaciones posteriores."
+      },
+      {
+        "type": "paragraph",
+        "text": "Los metadatos éticos documentan el contexto jurídico y de gestión del registro, además de sus parámetros técnicos. Recogen el fundamento de su creación, la finalidad de uso, el alcance del acceso, la persona responsable, el historial de cambios y el rastro digital."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para evaluar un activo digital conviene poder identificar el objeto asociado al token, quién lo creó y con qué fundamento, qué documentos acreditan su estatuto, quién realizó cambios y qué rastro digital dejó cada operación."
+      },
+      {
+        "type": "heading",
+        "text": "Aplicación en la práctica"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pensemos en una cadena de suministro empresarial. Un mismo objeto figura en una solicitud de compra, un contrato, una nota de entrega, un registro de almacén, un acta de trabajos o de entrega, un pago y los registros contables. En la práctica, estos datos pueden estar repartidos entre sistemas. Ante una controversia toca reconstruir a mano el punto en que surgió la discrepancia."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el modelo EMY, cada objeto o evento relevante puede recibir un código EMY. El token EMY deja constancia del vínculo entre el objeto, el documento, la persona responsable, el fundamento de la operación y el rastro digital. La verificación puede abarcar así todo el historial de creación y modificación del documento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si la entrega difiere de lo pactado o el registro de almacén no coincide con el acta, el sistema debe mostrar el resultado y toda la cadena: quién inició la solicitud, en qué se basó el contrato, qué objeto se entregó, quién confirmó la recepción, cuándo se pagó y qué modificaciones se hicieron durante el proceso."
+      },
+      {
+        "type": "paragraph",
+        "text": "El enfoque es de interés para compras, control financiero, gestión de activos, explotación de recursos del subsuelo, auditoría interna y cumplimiento normativo. Los sistemas contables siguen funcionando mientras EMY ayuda a reconstruir el vínculo semántico y jurídico entre los datos de distintos entornos."
+      },
+      {
+        "type": "heading",
+        "text": "EMY ante los ecosistemas bancarios y los estándares existentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los bancos de Kazajistán ya desarrollan ecosistemas digitales, superaplicaciones, soluciones de pago, banca abierta, plataformas para socios y registros propios de datos de clientes. Es una infraestructura sólida dedicada, por lo general, a los pagos, las cuentas, los datos de clientes, los productos y los servicios de socios dentro de su propio entorno."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY estudia los puntos de intercambio entre sistemas. La propuesta busca reconstruir la cadena de datos cuando un proceso pasa por un banco, un registro público, un ERP, un sistema de gestión contractual, un almacén, una aseguradora, un auditor o un regulador."
+      },
+      {
+        "type": "paragraph",
+        "text": "En esas situaciones, además de efectuar un pago o conservar un documento, hace falta reconstruir de dónde vinieron los datos, quién los modificó, con qué fundamento y qué rastro digital dejó."
+      },
+      {
+        "type": "paragraph",
+        "text": "En los puntos de intercambio aparece el riesgo principal: puede quedar sin aclarar qué sistema contiene el registro de referencia, quién modificó la anotación, qué fundamento tenía y cómo se puede acreditar el historial del objeto digital."
+      },
+      {
+        "type": "paragraph",
+        "text": "Desde esta perspectiva, EMY puede funcionar como una capa de confianza para vincular datos que complemente los ecosistemas bancarios, empresariales y públicos."
+      },
+      {
+        "type": "paragraph",
+        "text": "En el ámbito internacional ya existen infraestructuras de datos de confianza, entre ellas EBSI y las soluciones basadas en credenciales verificables. Esas iniciativas se orientan principalmente a comprobar atributos digitales, documentos e identidades."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY comparte esa lógica y amplía su objeto de verificación al conjunto formado por el sujeto, el objeto, el evento, el fundamento jurídico y el rastro digital. En procesos empresariales, públicos o de entidades controladas por el Estado, tienen tanta importancia el sujeto como el objeto, el contrato, el activo, el lote de mercancías, la solicitud presupuestaria o la operación contable."
+      },
+      {
+        "type": "paragraph",
+        "text": "De ahí que EMY desarrolle aplicaciones de la verificabilidad a la auditoría, el cumplimiento normativo, la gestión de activos, las compras, el control financiero y la comprobación de la procedencia de los datos."
+      },
+      {
+        "type": "heading",
+        "text": "Activos digitales e inteligencia artificial"
+      },
+      {
+        "type": "paragraph",
+        "text": "La regulación contemporánea de los activos digitales se articula en torno a la transparencia, la verificabilidad, la identificación de los participantes, la divulgación de información y la responsabilidad del emisor. EMY traslada esos principios de la circulación del token en el mercado a la arquitectura de datos."
+      },
+      {
+        "type": "paragraph",
+        "text": "La cuestión cobra especial importancia con el desarrollo de la IA. Estos sistemas dependen de la calidad de los datos. Un resultado entraña riesgos si los datos se han suplantado, están incompletos, se obtuvieron sin un fundamento jurídico claro o carecen de una fuente verificable."
+      },
+      {
+        "type": "paragraph",
+        "text": "EMY podría servir como capa de procedencia de los datos en entornos de IA. El análisis abarca el resultado del modelo y los datos que lo sustentan."
+      },
+      {
+        "type": "heading",
+        "text": "Estado del proyecto"
+      },
+      {
+        "type": "paragraph",
+        "text": "En esta etapa, EMY se presenta como una propuesta y una arquitectura patentaria para la tokenización de confianza. El proyecto está en fase de desarrollo de la arquitectura y de preparación de una prueba de concepto y un producto mínimo viable (PoC/MVP)."
+      },
+      {
+        "type": "paragraph",
+        "text": "La futura implementación se apoyaría en el código EMY, el token EMY, una capa de metadatos éticos y un módulo de registro del rastro digital. Estos elementos expresan el rumbo del desarrollo tecnológico en su etapa conceptual."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para Astana Hub, la temática se sitúa entre la gobernanza de datos, las tecnologías de confianza, LegalTech, RegTech, Web3, el cumplimiento normativo en IA, la identidad digital y los datos verificables. En esta arquitectura de software propuesta, la tokenización sirve para establecer un vínculo de confianza entre datos, objeto, sujeto y fundamento jurídico, al margen de la negociación especulativa."
+      },
+      {
+        "type": "heading",
+        "text": "Conclusiones"
+      },
+      {
+        "type": "paragraph",
+        "text": "El derecho puede imponer la obligación de divulgar información. La tecnología debe ayudar a comprobar si se divulgó."
+      },
+      {
+        "type": "paragraph",
+        "text": "El derecho puede exigir que se identifique al usuario. La tecnología debe registrar qué hizo y en qué contexto."
+      },
+      {
+        "type": "paragraph",
+        "text": "El derecho puede atribuir responsabilidad al emisor. La tecnología debe ayudar a reconstruir la cadena digital entre el emisor, el activo, el usuario y la operación."
+      },
+      {
+        "type": "paragraph",
+        "text": "La economía digital avanza hacia la exigencia de datos verificables. Una cadena de bloques permite fijar un registro. La confianza exige además saber quién creó los datos, de dónde proceden, con qué fundamento se usan, qué derechos se asocian con ellos y cómo evolucionó su historial."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ese es el objetivo de EMY: que el registro electrónico pueda verificarse gracias a una procedencia comprensible, un fundamento jurídico, su vínculo con el objeto y un historial de actuaciones que pueda reconstruirse."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes consultadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Ley de Activos Digitales de la República de Kazajistán, de 6 de febrero de 2023, n.º 193-VII."
+      },
+      {
+        "type": "url",
+        "text": "https://adilet.zan.kz/rus/docs/Z2300000193"
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Ley de Inteligencia Artificial de la República de Kazajistán, de 17 de noviembre de 2025, n.º 230-VIII."
+      },
+      {
+        "type": "url",
+        "text": "https://adilet.zan.kz/rus/docs/Z2500000230"
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Código Digital de la República de Kazajistán, de 9 de enero de 2026, n.º 255-VIII."
+      },
+      {
+        "type": "url",
+        "text": "https://adilet.zan.kz/rus/docs/K2600000255"
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Regulation (EU) 2023/1114 — Markets in Crypto-Assets Regulation, MiCA."
+      },
+      {
+        "type": "url",
+        "text": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng"
+      },
+      {
+        "type": "paragraph",
+        "text": "5. Regulation (EU) 2024/1689 — EU Artificial Intelligence Act."
+      },
+      {
+        "type": "url",
+        "text": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+      },
+      {
+        "type": "paragraph",
+        "text": "6. Regulation (EU) 2016/679 — General Data Protection Regulation, GDPR."
+      },
+      {
+        "type": "url",
+        "text": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+      },
+      {
+        "type": "paragraph",
+        "text": "7. W3C Verifiable Credentials Data Model v2.0."
+      },
+      {
+        "type": "url",
+        "text": "https://www.w3.org/TR/vc-data-model-2.0/"
+      },
+      {
+        "type": "paragraph",
+        "text": "8. EBSI Verifiable Credentials Framework."
+      },
+      {
+        "type": "url",
+        "text": "https://hub.ebsi.eu/vc-framework"
+      }
+    ]
+  }
+}
