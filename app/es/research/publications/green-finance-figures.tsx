@@ -102,13 +102,13 @@ function MoneyClassification() {
       </g>
       <g className={styles.criteria}>
         <text x="165" y="26" fill="#795500">Electrónico</text>
-        <text x="509" y="41" fill="#174598">Emitido por el banco central</text>
+        <text x="480" y="41" fill="#174598">Emitido por el banco central</text>
         <text x="40" y="120" fill="#992626">Público</text>
         <text x="586" y="120" fill="#1d683f">P2P</text>
       </g>
       <g className={styles.labels}>
         {moneyLabels.map(({ x, y, lines }) => (
-          <text key={lines.join(" ")} x={x} y={y}>
+          <text key={lines.join(" ")} x={x} y={y} textAnchor="middle">
             {lines.map((line, i) => (
               <tspan key={line} x={x} dy={i === 0 ? 0 : 15}>{line}</tspan>
             ))}
