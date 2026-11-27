@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import BlockPhoto from "@/components/block-photo";
 import { spanishMetadata } from "@/app/es/metadata";
 import Link from "@/components/site-link";
@@ -8,6 +9,8 @@ import digitalLaw from "./texts/derecho-digital.json";
 import digitalFraud from "./texts/fraude-digital.json";
 import digitalAssets from "./texts/activos-digitales.json";
 import financialArchitecture from "./texts/arquitectura-financiera.json";
+import greenFinance from "./texts/finanzas-verdes.json";
+import GreenFinanceFigure from "./green-finance-figures";
 
 type Edition = {
   file: string;
@@ -19,7 +22,11 @@ type Edition = {
   authorProfile?: string;
   classification?: string;
   keywords?: string[];
-  sections: { title?: string; paragraphs: string[] }[];
+  sections: {
+    title?: string;
+    paragraphs: string[];
+    figures?: { number: number; afterParagraph: number }[];
+  }[];
   references?: { label: string; urls: string[]; lang?: string }[];
 };
 
@@ -41,6 +48,7 @@ const editions: Edition[] = [
       lang: "ru",
     })),
   },
+  { slug: "finanzas-verdes", ...greenFinance },
 ];
 export const metadata = spanishMetadata(
   "/research/publications",
@@ -161,8 +169,15 @@ export default function Publications() {
                 {edition.sections.map((section) => (
                   <section key={section.title ?? edition.slug}>
                     {section.title && <h3>{section.title}</h3>}
-                    {section.paragraphs.map((paragraph) => (
-                      <p key={paragraph}>{paragraph}</p>
+                    {section.paragraphs.map((paragraph, index) => (
+                      <Fragment key={paragraph}>
+                        <p>{paragraph}</p>
+                        {section.figures?.filter(({ afterParagraph }) =>
+                          afterParagraph === index + 1
+                        ).map(({ number }) => (
+                          <GreenFinanceFigure key={number} number={number} />
+                        ))}
+                      </Fragment>
                     ))}
                     {section.title === "Resumen" && edition.keywords && (
                       <p><strong>Palabras clave</strong>{": "}{edition.keywords.join(", ")}.</p>
