@@ -7,6 +7,7 @@ import publications from "./data.json";
 import digitalLaw from "./texts/derecho-digital.json";
 import digitalFraud from "./texts/fraude-digital.json";
 import digitalAssets from "./texts/activos-digitales.json";
+import financialArchitecture from "./texts/arquitectura-financiera.json";
 
 type Edition = {
   file: string;
@@ -15,6 +16,7 @@ type Edition = {
   section: string;
   context: string;
   affiliation?: string;
+  authorProfile?: string;
   classification?: string;
   keywords?: string[];
   sections: { title?: string; paragraphs: string[] }[];
@@ -23,6 +25,7 @@ type Edition = {
 
 const editions: Edition[] = [
   { slug: "activos-digitales", ...digitalAssets },
+  { slug: "arquitectura-financiera", ...financialArchitecture },
   {
     slug: "derecho-digital",
     ...digitalLaw,
@@ -141,7 +144,17 @@ export default function Publications() {
                     )?.title
                   }
                 </h2>
-                <p className="publication-authors">{edition.author}</p>
+                <p className="publication-authors">
+                  {edition.author}
+                  {edition.authorProfile && (
+                    <>
+                      {" · "}
+                      <a href={edition.authorProfile} target="_blank" rel="noopener noreferrer">
+                        ORCID de la edición original
+                      </a>
+                    </>
+                  )}
+                </p>
                 {edition.affiliation && <p>{edition.affiliation}</p>}
                 <p className="hint">{edition.context}</p>
                 {edition.classification && <p>{edition.classification}</p>}
