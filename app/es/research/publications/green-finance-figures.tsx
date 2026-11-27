@@ -34,7 +34,7 @@ const figures = {
     ],
   },
   4: {
-    title: "Proyección de las fuentes de financiación y del reparto de beneficios a los bancos de segundo nivel",
+    title: "Proyección de las fuentes de financiación, porcentaje de beneficios para los bancos de segundo nivel y justificación de su asignación",
     page: 8,
     groups: [
       ["Criterios del esquema", "Formato electrónico, emisión por el banco central, acceso público e intercambio entre pares (P2P)."],

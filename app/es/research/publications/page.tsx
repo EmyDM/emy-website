@@ -10,6 +10,7 @@ import digitalFraud from "./texts/fraude-digital.json";
 import digitalAssets from "./texts/activos-digitales.json";
 import financialArchitecture from "./texts/arquitectura-financiera.json";
 import greenFinance from "./texts/finanzas-verdes.json";
+import digitalAccessibility from "./texts/accesibilidad-digital.json";
 import GreenFinanceFigure from "./green-finance-figures";
 
 type Edition = {
@@ -49,6 +50,7 @@ const editions: Edition[] = [
     })),
   },
   { slug: "finanzas-verdes", ...greenFinance },
+  { slug: "accesibilidad-digital", ...digitalAccessibility },
 ];
 export const metadata = spanishMetadata(
   "/research/publications",
