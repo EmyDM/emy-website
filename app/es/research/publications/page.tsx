@@ -15,6 +15,8 @@ import GreenFinanceFigure from "./green-finance-figures";
 import digitalRights from "./texts/derechos-digitales.json";
 import EditionTable, { type EditionTableData } from "./edition-table";
 import EmyEcosystemDiagram from "./emy-ecosystem-diagram";
+import agriculture from "./texts/digitalizacion-agricola.json";
+import EditionChart, { type EditionChartData } from "./edition-chart";
 
 type Edition = {
   file: string;
@@ -25,14 +27,16 @@ type Edition = {
   affiliation?: string;
   authorProfile?: string;
   classification?: string;
+  license?: string;
   keywords?: string[];
   sections: {
     title?: string;
     paragraphs: string[];
     figures?: { number: number; afterParagraph: number }[];
-    visuals?: { afterParagraph: number; table?: number; diagram?: boolean }[];
+    visuals?: { afterParagraph: number; table?: number; chart?: number; diagram?: boolean }[];
   }[];
   tables?: EditionTableData[];
+  charts?: EditionChartData[];
   references?: { label: string; urls: string[]; lang?: string }[];
 };
 
@@ -57,6 +61,7 @@ const editions: Edition[] = [
   { slug: "finanzas-verdes", ...greenFinance },
   { slug: "accesibilidad-digital", ...digitalAccessibility },
   { slug: "derechos-y-ecosistemas-digitales", ...digitalRights },
+  { slug: "digitalizacion-agricola", ...agriculture },
 ];
 export const metadata = spanishMetadata(
   "/research/publications",
@@ -174,6 +179,12 @@ export default function Publications() {
                 {edition.affiliation && <p>{edition.affiliation}</p>}
                 <p className="hint">{edition.context}</p>
                 {edition.classification && <p>{edition.classification}</p>}
+                {edition.license && (
+                  <p className="hint">
+                    Adaptación al español del artículo original. Licencia{" "}
+                    <a href={edition.license}>Creative Commons Atribución 4.0</a>.
+                  </p>
+                )}
                 {edition.sections.map((section) => (
                   <section key={section.title ?? edition.slug}>
                     {section.title && <h3>{section.title}</h3>}
@@ -186,11 +197,16 @@ export default function Publications() {
                           <GreenFinanceFigure key={number} number={number} />
                         ))}
                         {section.visuals?.filter(({ afterParagraph }) => afterParagraph === index + 1)
-                          .map(({ table, diagram }) => {
-                            const data = table === undefined ? undefined : edition.tables?.[table];
-                            return data ? (
-                              <EditionTable key={data.title} table={data} file={edition.file} />
-                            ) : diagram ? <EmyEcosystemDiagram key="emy" /> : null;
+                          .map(({ table, chart, diagram }) => {
+                            if (table !== undefined) {
+                              const data = edition.tables?.[table];
+                              return data && <EditionTable key={data.title} table={data} file={edition.file} />;
+                            }
+                            if (chart !== undefined) {
+                              const data = edition.charts?.[chart];
+                              return data && <EditionChart key={data.title} chart={data} file={edition.file} />;
+                            }
+                            return diagram ? <EmyEcosystemDiagram key="emy" /> : null;
                           })}
                       </Fragment>
                     ))}

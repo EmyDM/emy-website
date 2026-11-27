@@ -1,0 +1,544 @@
+{
+  "file": "08_Digital_technologies_agriculture_2024.pdf",
+  "author": "Zhanna Yermekova, Svetlana Romanenko, Gaukhar Zhanibekova, Bakytzhamal Aitzhanova y Nurlan Apakhayev",
+  "section": "Artículo de investigación",
+  "context": "Edición en español de Scientific Horizons, vol. 27, n.º 12, 2024, pp. 142–152. Recibido el 28 de abril, revisado el 26 de octubre y aceptado el 27 de noviembre de 2024.",
+  "classification": "UDC 338.43:004.7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": [
+    "competitividad",
+    "costos",
+    "rendimiento de los cultivos",
+    "procesos de gestión",
+    "plataformas agrotecnológicas",
+    "automatización"
+  ],
+  "sections": [
+    {
+      "title": "Resumen",
+      "paragraphs": [
+        "El estudio evalúa el efecto de introducir tecnologías digitales en la eficiencia de pequeñas y medianas empresas agrícolas de Kazajistán. Combina el análisis estadístico y comparativo con el análisis de contenido de respuestas a cuestionarios. Tras la introducción de soluciones digitales, se registraron una reducción del 12 % en los costos de gestión y producción, un aumento del 15 % en el rendimiento de los cultivos y una reducción del 20 % en el tiempo de decisión.",
+        "El artículo presenta correlaciones positivas para los sistemas ERP/CRM (r = 0,45; p = 0,01), las plataformas agrotecnológicas (r = 0,38; p = 0,05) y la automatización de procesos (r = 0,52; p = 0,02). En eficiencia energética, encontró correlaciones con ERP (r = 0,62; p = 0,01), la automatización (r = 0,55; p = 0,02) y la analítica agrícola (r = 0,47; p = 0,03). El análisis de varianza presenta diferencias de rentabilidad para las empresas con tecnologías digitales (F = 5,62; p = 0,01) y para las que no las utilizan (F = 2,34; p = 0,05). Los autores consideran que los resultados cuantitativos y cualitativos respaldan la importancia de la transformación digital para la eficiencia y la competitividad."
+      ]
+    },
+    {
+      "title": "Introducción",
+      "paragraphs": [
+        "La digitalización y las tecnologías inteligentes están cambiando la gestión de la producción agrícola. El monitoreo y el análisis de datos permiten aumentar la productividad, reducir costos y afrontar riesgos naturales y de mercado (Martín y de la Fuente, 2022; Ammann et al., 2022). A las pequeñas y medianas empresas les cuesta mejorar la productividad y sostener el crecimiento cuando tienen pocos recursos y acceso limitado a la tecnología, en un contexto de inestabilidad económica, cambio climático y competencia internacional. La literatura señala el papel del internet de las cosas, los macrodatos, los servicios en la nube y los sistemas automatizados de gestión. Katsikouli et al. (2020) y Finger (2023) describen mejoras en procesos, rendimientos y uso de recursos.",
+        "Los sensores y la analítica permiten observar el estado del suelo, la humedad y el tiempo meteorológico para decidir oportunamente (Méndez-Zambrano et al., 2023). Buena parte de la investigación se centra en grandes empresas, cuyos recursos son distintos de los de las explotaciones pequeñas. Upadhyaya et al. (2021) destacan la infraestructura y la financiación pública. Trenkle (2020) subraya la capacitación del personal. Saruchera y Mpunzi (2023) estudian la agricultura de precisión y el análisis de la salud de las plantas. La gestión de fertilizantes, agua y prácticas agrícolas puede favorecer la rentabilidad (Rehman et al., 2018; Tandon et al., 2020).",
+        "Las tecnologías de monitoreo climático y previsión meteorológica ayudan a planificar la siembra, la cosecha y los tratamientos de protección. Su uso en zonas remotas exige conectividad estable y apoyo público (Ndhlovu y Dube, 2023). Rolandi et al. (2021) vinculan las herramientas digitales con estrategias de sostenibilidad, ahorro de recursos y reducción de emisiones. Rose et al. (2020) señalan la escasez de estudios sobre pequeños productores de países en desarrollo. Saiz-Rubio y Rovira-Más (2020) proponen enfoques interdisciplinares con agronomía, ecología, informática y economía para adaptar las soluciones a explotaciones de distintos tamaños.",
+        "La revisión identifica una brecha sobre las pequeñas y medianas empresas. El estudio busca determinar cómo influye la introducción de tecnologías digitales en su eficiencia y productividad en Kazajistán y aportar una base para recomendaciones sobre acceso a herramientas modernas y competitividad."
+      ]
+    },
+    {
+      "title": "Materiales y métodos",
+      "paragraphs": [
+        "La investigación se realizó de 2021 a 2023 en 50 pequeñas y medianas empresas de cultivo en Kazajistán. Se seleccionó a empresarios y responsables de gestión de distintas regiones, con experiencia en tecnologías digitales para producción y administración. El trabajo describe una selección de usuarios activos de Facebook Messenger, Telegram, Viber y WhatsApp, medios usados para recopilar datos. Se enviaron 1.000 invitaciones y 870 personas confirmaron su participación. Se informó de los objetivos, el método y el derecho a retirarse. Los participantes consintieron el tratamiento de la información, que se utilizó para el estudio en condiciones de anonimato y confidencialidad.",
+        "Se distribuyó un cuestionario estructurado de Google Forms con preguntas cerradas y abiertas sobre tecnologías, costos, rendimientos, eficiencia, tiempo de decisión y dificultades. Se compararon los indicadores antes y después de introducir las herramientas, incluidos productividad, costos e ingresos. Para valorar la viabilidad económica se examinaron respuestas sobre costos, gestión y uso de recursos. También se identificaron los factores que favorecen o dificultan la aplicación y se analizaron las respuestas abiertas para conocer la valoración de los participantes.",
+        "Se utilizó una prueba t para comparar medias entre empresas usuarias y no usuarias y un análisis de varianza (ANOVA) para estudiar diferencias relacionadas con la integración digital baja, media o alta. El artículo emplea umbrales de significación de 0,01, 0,02 y 0,05. Los autores indican que siguieron el código ético de la American Sociological Association de 1997."
+      ]
+    },
+    {
+      "title": "Resultados",
+      "paragraphs": [
+        "Los sistemas de planificación de recursos empresariales (ERP) y de gestión de relaciones con clientes (CRM) son los más comunes, con el 35 %. Centralizan información, facilitan la gestión y ayudan a decidir con datos actualizados, en particular en empresas con recursos limitados. El 26 % automatiza procesos empresariales. Esto ahorra tiempo en tareas rutinarias, aumenta la productividad y reduce errores asociados a la intervención manual, con especial utilidad para equipos pequeños (Gulaliyev et al., 2023).",
+        "El 23 % utiliza plataformas agrotecnológicas para planificar la siembra y la cosecha, gestionar recursos y observar cultivos en tiempo real (Potryvaieva et al., 2024). Su uso sigue limitado por el acceso a equipos o el desconocimiento de sus ventajas. Para la analítica de rendimientos, meteorología y suelo, el cuerpo del artículo indica el 15 % y la figura 1 muestra el 16 %. La analítica ayuda a optimizar recursos, aumentar rendimientos y reducir costos. Los sistemas de gestión y la automatización se han extendido más que las plataformas agrotecnológicas y la analítica, cuyo acceso podría requerir apoyo público y privado.",
+        "Los costos disminuyeron un 12 %, asociado a la automatización, la reducción del trabajo manual y el uso más eficiente de recursos. El rendimiento de los cultivos aumentó un 15 %. La analítica y la automatización permiten controlar recursos y responder a los cambios en las condiciones de cultivo. La eficiencia de las decisiones de gestión aumentó un 20 % y su tiempo se redujo un 20 %. Los sistemas ERP/CRM y las plataformas aportan información para planificar, supervisar y responder con mayor rapidez.",
+        "El 60 % de los encuestados señaló el costo de implantación, una barrera para la inversión inicial. El 55 % indicó la falta de financiación para ampliar soluciones incluso después de pruebas exitosas. El 45 % señaló una cualificación insuficiente del personal y la necesidad de capacitación. El 50 % señaló el acceso limitado por la infraestructura, las restricciones técnicas o los costos de equipos y licencias. La figura 2 presenta una distribución distinta de la de esos porcentajes de encuestados. Se reproducen las cifras que muestra cada parte del original.",
+        "Para reducir barreras, el estudio propone apoyo estatal mediante subsidios, subvenciones e incentivos fiscales, así como una implantación gradual que comience con proyectos pequeños. También recomienda captar inversores privados o de capital de riesgo, asociarse con otras empresas para escalar soluciones probadas, desarrollar programas de capacitación con instituciones educativas y promover la mentoría y el intercambio con expertos. Mejorar la banda ancha y la disponibilidad de equipos y crear centros tecnológicos facilitaría el acceso de las empresas a las herramientas y la experimentación.",
+        "En la eficiencia de procesos, el análisis encontró correlaciones positivas para ERP/CRM (r = 0,45; p = 0,01), las plataformas agrotecnológicas (r = 0,38; p = 0,05) y la automatización (r = 0,52; p = 0,02). En eficiencia energética, las correlaciones fueron de 0,62 para ERP, 0,47 para analítica y 0,55 para automatización. En la relación entre innovación ambiental y resultados financieros, la eficiencia energética tuvo r = 0,48 y p = 0,01, el uso de renovables r = 0,41 y p = 0,04 y el reciclaje de residuos orgánicos r = 0,35 y p = 0,05. En el bloque sobre desempeño financiero, el estudio recoge r = 0,58 y p = 0,01 para rentabilidad y r = 0,47 y p = 0,03 para eficiencia energética.",
+        "Los autores interpretan las correlaciones como evidencia de la relación entre la adopción digital, la mejora operativa, el consumo energético y la rentabilidad. El ANOVA se presenta como evidencia de diferencias de rentabilidad. El original informa F = 5,62 y p = 0,01 para las empresas usuarias y F = 2,34 y p = 0,05 para las no usuarias.",
+        "En conjunto, los autores asocian la digitalización con menores costos, mayor rendimiento, decisiones más ágiles y mejores resultados financieros en las pequeñas y medianas empresas encuestadas."
+      ],
+      "visuals": [
+        {
+          "afterParagraph": 2,
+          "chart": 0
+        },
+        {
+          "afterParagraph": 3,
+          "table": 0
+        },
+        {
+          "afterParagraph": 4,
+          "chart": 1
+        },
+        {
+          "afterParagraph": 6,
+          "table": 1
+        },
+        {
+          "afterParagraph": 7,
+          "table": 2
+        }
+      ]
+    },
+    {
+      "title": "Discusión",
+      "paragraphs": [
+        "Los sistemas ERP y CRM y otras herramientas de automatización se relacionan con menores costos administrativos y productivos. En la comparación del estudio los costos pasaron del 100 % al 88 % del nivel inicial. Disminuyeron las tareas manuales y repetitivas y mejoró el acceso a información, con mayor transparencia de gestión y capacidad de reacción frente al mercado. La analítica agrícola facilita automatizar la planificación y el control de la producción (Kyfyak et al., 2021). En Kazajistán, donde los costos de gestión son una cuestión importante, estas soluciones pueden mejorar la competitividad.",
+        "El aumento del 15 % en los rendimientos se relaciona con mejores prácticas de cultivo y uso de recursos. La agricultura de precisión permite ajustar el agua y los fertilizantes (Askaraliev et al., 2024). Abiri et al. (2023) destacan la reducción de insumos por unidad de producto. Hay también beneficios ambientales (Zadorozhniuk, 2023), como la reducción de la contaminación hídrica y la mejora del suelo (Bibi y Rahman, 2023).",
+        "Las plataformas de gestión y el análisis de grandes volúmenes de datos permiten controlar la producción y adaptar decisiones al mercado y al clima (Madushanki et al., 2019). La comparación reseñada vincula estas prácticas con el aumento de la productividad y la reducción del 20 % en el tiempo de decisión (Bocean, 2024). El artículo sostiene que el análisis de datos y los sistemas inteligentes pueden aportar mejoras incluso donde el acceso a la inversión es limitado (Amarasiri et al., 2019).",
+        "El estudio relaciona sus resultados con experiencias en otros países. Cita un aumento del 10 % en la rentabilidad asociado al ERP en el sector agrícola de Estados Unidos (Hojnik y Huđek, 2023). En Kazajistán, el acceso a financiación y herramientas es especialmente difícil para empresas en sus primeras etapas. La adopción depende de la disponibilidad de tecnología, el costo y los conocimientos especializados (Lopatynskyi et al., 2023; Burliai et al., 2021). Los gobiernos y las entidades financieras pueden facilitar infraestructura, créditos preferenciales y subvenciones, reduciendo barreras en las distintas etapas productivas (Kovalyshyn et al., 2023; Carolan, 2020; Nugraha et al., 2023).",
+        "Zhang y Fan (2024) analizan el caso chino y el uso de robots agrícolas y plataformas de gestión de campos para aumentar rendimientos y reducir costos laborales. La analítica de datos meteorológicos y agronómicos ayuda a prever rendimientos y necesidades de recursos (Klerkx et al., 2019). La inteligencia artificial permite ajustar las labores del suelo, el riego y la fertilización (Chandra y Collis, 2021; Charatsari et al., 2024). El artículo cita reducciones de costos de producción del 10–15 % entre agricultores que invirtieron en tecnologías digitales (Gröbli y del Pilar, 2022). Las plataformas de crédito pueden facilitar el acceso a recursos y reducir riesgos financieros. El acceso equitativo a la digitalización requiere apoyo del Estado y de las entidades financieras."
+      ]
+    },
+    {
+      "title": "Conclusiones",
+      "paragraphs": [
+        "La integración de tecnologías digitales ofrece posibilidades de mejorar la competitividad de las pequeñas y medianas empresas agrícolas de Kazajistán. El estudio registra costos un 12 % menores, rendimientos un 15 % mayores y decisiones que se toman en un 20 % menos de tiempo. Esas mejoras se asocian con una mayor eficiencia productiva y de gestión.",
+        "Se registran correlaciones positivas con sistemas ERP/CRM (r = 0,45; p = 0,01), plataformas agrotecnológicas (r = 0,38; p = 0,05) y automatización (r = 0,52; p = 0,02). Los resultados energéticos se relacionan en particular con ERP (r = 0,62; p = 0,01), automatización (r = 0,55; p = 0,02) y analítica (r = 0,47; p = 0,03). El análisis de varianza presenta F = 5,62 y p = 0,01 para las empresas usuarias, frente a F = 2,34 y p = 0,05 para las no usuarias. Los autores consideran que los resultados cualitativos y cuantitativos respaldan las mejoras operativas y financieras que describe el estudio. Proponen seguir investigando los efectos en el desarrollo sostenible, la adaptación climática y la eficiencia ambiental."
+      ]
+    },
+    {
+      "title": "Agradecimientos y conflictos de interés",
+      "paragraphs": [
+        "Los autores declaran que no hay agradecimientos ni conflictos de interés."
+      ]
+    },
+    {
+      "title": "Sobre la autoría",
+      "paragraphs": [
+        "Zhanna Yermekova, doctora en Economía, Universidad Nacional Kazaja Al-Farabi, Almaty. Svetlana Romanenko, máster, Instituto de Filosofía, Ciencia Política y Estudios Religiosos, Almaty. Gaukhar Zhanibekova, doctora en Economía y profesora asociada, Universidad Q, Almaty.",
+        "Bakytzhamal Aitzhanova, doctoranda, Universidad Nacional Kazaja Al-Farabi, Almaty. Nurlan Apakhayev, doctor en Derecho y profesor, Colegio Económico, Jurídico y Pedagógico de Almaty, Besagash, autor de correspondencia."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Tabla 1. Resultados de la introducción de tecnologías digitales",
+      "headers": [
+        "Indicador",
+        "Antes de la implantación",
+        "Después de la implantación",
+        "Variación (%)"
+      ],
+      "page": 4,
+      "rows": [
+        [
+          "Costos",
+          "100 %",
+          "88 %",
+          "−12"
+        ],
+        [
+          "Rendimiento",
+          "100 %",
+          "115 %",
+          "+15"
+        ],
+        [
+          "Eficacia de las decisiones de gestión",
+          "100 %",
+          "120 %",
+          "+20"
+        ],
+        [
+          "Tiempo de toma de decisiones",
+          "100 %",
+          "80 %",
+          "−20"
+        ]
+      ]
+    },
+    {
+      "title": "Tabla 2. Correlaciones entre la adopción digital y el desempeño empresarial",
+      "headers": [
+        "Tecnología o innovación",
+        "Coeficiente de correlación (r)",
+        "Valor p"
+      ],
+      "page": 6,
+      "rows": [
+        {
+          "group": "Eficiencia de los procesos empresariales"
+        },
+        [
+          "Sistemas ERP/CRM",
+          "0,45",
+          "0,01"
+        ],
+        [
+          "Plataformas agrotecnológicas",
+          "0,38",
+          "0,05"
+        ],
+        [
+          "Automatización de procesos",
+          "0,52",
+          "0,02"
+        ],
+        {
+          "group": "Eficiencia energética"
+        },
+        [
+          "Uso de ERP",
+          "0,62",
+          "0,01"
+        ],
+        [
+          "Uso de analítica agrícola",
+          "0,47",
+          "0,03"
+        ],
+        [
+          "Automatización",
+          "0,55",
+          "0,02"
+        ],
+        {
+          "group": "Innovaciones ambientales y resultados financieros"
+        },
+        [
+          "Eficiencia energética",
+          "0,48",
+          "0,01"
+        ],
+        [
+          "Fuentes de energía renovables",
+          "0,41",
+          "0,04"
+        ],
+        [
+          "Reciclaje de residuos orgánicos",
+          "0,35",
+          "0,05"
+        ],
+        {
+          "group": "Desempeño financiero"
+        },
+        [
+          "Rentabilidad",
+          "0,58",
+          "0,01"
+        ],
+        [
+          "Eficiencia energética",
+          "0,47",
+          "0,03"
+        ]
+      ]
+    },
+    {
+      "title": "Tabla 3. Análisis de varianza (ANOVA)",
+      "headers": [
+        "Grupo de empresas",
+        "Estadístico F",
+        "Valor p"
+      ],
+      "page": 6,
+      "rows": [
+        [
+          "Con tecnologías digitales",
+          "5,62",
+          "0,01"
+        ],
+        [
+          "Sin tecnologías digitales",
+          "2,34",
+          "0,05"
+        ]
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "title": "Figura 1. Uso de tecnologías digitales en pequeñas y medianas empresas agrícolas",
+      "page": 4,
+      "slices": [
+        {
+          "label": "Sistemas ERP/CRM",
+          "value": 35
+        },
+        {
+          "label": "Plataformas agrotecnológicas",
+          "value": 23
+        },
+        {
+          "label": "Plataformas digitales de analítica agrícola",
+          "value": 16
+        },
+        {
+          "label": "Automatización de procesos",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "title": "Figura 2. Principales dificultades de la implantación digital",
+      "page": 5,
+      "slices": [
+        {
+          "label": "Costo elevado de implantación",
+          "value": 29
+        },
+        {
+          "label": "Cualificación insuficiente del personal",
+          "value": 21
+        },
+        {
+          "label": "Acceso limitado a tecnologías",
+          "value": 24
+        },
+        {
+          "label": "Falta de inversión para ampliar soluciones",
+          "value": 26
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "[1] Abiri, R., Rizan, N., Balasundram, S.K., Shahbazi, A.B., & Abdul-Hamid, H. (2023). Application of digital technologies for ensuring agricultural productivity. Heliyon, 9(12), article number e22601.",
+      "urls": [
+        "https://doi.org/10.1016/j.heliyon.2023.e22601"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[2] Amarasiri, M., Sano, D., & Suzuki, S. (2019). Understanding human health risks caused by antibiotic resistant bacteria (ARB) and antibiotic resistance genes (ARG) in water environments: Current knowledge and questions to be answered. Critical Reviews in Environmental Science and Technology, 50(19), 2016-2059.",
+      "urls": [
+        "https://doi.org/10.1080/10643389.2019.1692611"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[3] American Sociological Association’s Code of Ethic. (1997).",
+      "urls": [
+        "https://www.asanet.org/about/ethics/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[4] Ammann, J., Umstaetter, C., & El Benni, N. (2022).The adoption of precision agriculture enabling technologies in Swiss outdoor vegetable production: A Delphi study. Precision Agriculture, 23, 1354-1374.",
+      "urls": [
+        "https://doi.org/10.1007/s11119-022-09889-0"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[5] Askaraliev, B., Musabaeva, K., Koshmatov, B., Omurzakov, K., & Dzhakshylykova, Zh. (2024). Development of modern irrigation systems for improving efficiency, reducing water consumption and increasing yields. Machinery & Energetics, 15(3), 47-59.",
+      "urls": [
+        "https://doi.org/10.31548/machinery/3.2024.47"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[6] Bibi, F., & Rahman, A. (2023). An overview of climate change impacts on agriculture and their mitigation strategies. Agriculture, 13(8), article number 1508.",
+      "urls": [
+        "https://doi.org/10.3390/agriculture13081508"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[7] Bocean,C.G.(2024).Across-sectionalanalysisoftherelationshipbetweendigitaltechnologyuseandagricultural productivity in EU countries. Agriculture, 14(4), article number 519.",
+      "urls": [
+        "https://doi.org/10.3390/agriculture14040519"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[8] Burliai, A., Burliai, O., Revutskaa., Smolii, L., & Klymenko, L. (2021). Organizational and economic risks of ecologization of agriculture. Agricultural and Resource Economics: International Scientific E-Journal, 7(1), 96-114.",
+      "urls": [
+        "https://doi.org/10.51599/are.2021.07.01.06"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[9] Carolan,M.(2019).Automated agrifood futures: Robotics,labor and the distributive politics of digital agriculture. Journal of Peasant Studies, 47(1), 184-207.",
+      "urls": [
+        "https://doi.org/10.1080/03066150.2019.1584189"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[10] Chandra,R.,& Collis,S.(2021).Digital agriculture for small-scale producers.Communications of the ACM,64(12), 75-84.",
+      "urls": [
+        "https://doi.org/10.1145/3454008"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[11] Charatsari, C., Michailidis, A., Francescone, M., De Rosa, M., Aidonis, D., Bartoli, L., La Rocca, G., Camanzi, L., & Lioutas, E.D. (2024). Do agricultural knowledge and innovation systems have the dynamic capabilities to guide the digital transition of short food supply chains? Information, 15(1), article number 22.",
+      "urls": [
+        "https://doi.org/10.3390/info15010022"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[12] Finger, R. (2023). Digital innovations for sustainable and resilient agricultural systems. European Review of Agricultural Economics, 50(4), 1277-1309.",
+      "urls": [
+        "https://doi.org/10.1093/erae/jbad021"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[13] Gröbli, R., & del Pilar, M. (2022). Digital agriculture, invisible land: Global mergers and smallholders in Latin America. Alternautas, 9(2), 222-244.",
+      "urls": [
+        "https://doi.org/10.31273/an.v9i2.1177"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[14] Gulaliyev, M., Abasova, S., Guliyeva, S., Samedova, E., & Orucova, M. (2023). The main problems of building the digital economy of Azerbaijan. WSEAS Transactions on Business and Economics, 20, 1383-1395.",
+      "urls": [
+        "https://doi.org/10.37394/23207.2023.20.123"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[15] Hojnik, B.B., & Huđek, I. (2023). Small and medium-sized enterprises in the digital age: Understanding characteristics and essential demands. Information, 14(11), article number 606.",
+      "urls": [
+        "https://doi.org/10.3390/info14110606"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[16] Katsikouli, P.,Wilde,A.S., Dragoni, N., & Høgh-Jensen, H. (2020). On the benefits and challenges of blockchains for managing food supply chains.Journal of the Science of Food and Agriculture,101(6),2175-2181.",
+      "urls": [
+        "https://doi.org/10.1002/jsfa.10883"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[17] Klerkx, L., Jakku, E., & Labarthe, P. (2019). A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda. NJAS – Wageningen Journal of Life Sciences, 90-91(1), article number 100315.",
+      "urls": [
+        "https://doi.org/10.1016/j.njas.2019.100315"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[18] Kovalyshyn, V., Holovko, A., Yaremak, Z., & Dudiuk, V. (2023). Impact of forestry on ecosystems and the economy: Regional case studies. Ukrainian Journal of Forest and Wood Science, 14(4), 26-39.",
+      "urls": [
+        "https://doi.org/10.31548/forest/4.2023.26"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[19] Kyfyak,V.,Vinnychuk,O.,Sybyrka,L.,& Vodianka,L.(2021).Measuring entrepreneurship determinants: Empirical analysis. Agricultural and Resource Economics, 7(2), 40-58.",
+      "urls": [
+        "https://doi.org/10.51599/are.2021.07.02.03"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[20] Lopatynskyi,Y., Shpykuliak, O., Kyfyak,V., Shelenko, D., & Diuk,A. (2023). Socio-economic role and institutional capacity of family farms in the implementation of the sustainable development goals. Ekonomika APK, 30(3), 18-28.",
+      "urls": [
+        "https://doi.org/10.32317/2221-1055.202303018"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[21] Madushanki, R.A.A., Halgamuge, M.N., Wirasagoda, H.A.H.S., & Syed, A. (2019). Adoption of the Internet of Things (IoT) in agriculture and smart farming towards urban greening: A review. International Journal of Advanced Computer Science and Applications, 10(4), 10-28.",
+      "urls": [
+        "https://doi.org/10.14569/ijacsa.2019.0100402"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[22] Martín,D.,& de la Fuente,R.(2022).Global and local agendas: The Milan urban food policy pact and innovative sustainable food policies in Euro-Latin American cities. Land, 11(2), article number 202.",
+      "urls": [
+        "https://doi.org/10.3390/land11020202"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[23] Méndez-Zambrano, P.V., Pérez, L.P.T., Valdez, R.E.U., & Orozco, Á.P.F. (2023). Technological innovations for agricultural production from an environmental perspective: A review. Sustainability, 15(22), article number 16100.",
+      "urls": [
+        "https://doi.org/10.3390/su152216100"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[24] Ndhlovu, E., & Dube, K. (2023). Challenges of radical technological transition in the restaurant industry within developing countries. African Journal of Hospitality, Tourism and Leisure, 12(1), 156-170.",
+      "urls": [
+        "https://doi.org/10.46222/ajhtl.19770720.36"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[25] Nugraha, A.T., Prayitno, G., Azizi, F.A., Sari, N., Hidayana, I.I., Auliah, A., & Siankwilimba, E. (2023). Structural Equation Model (SEM) of social capital with landowner intention. Economies, 11(4), article number 127.",
+      "urls": [
+        "https://doi.org/10.3390/economies11040127"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[26] Potryvaieva, N., Dubinina, M., Cheban, Yu., Syrtseva, S., & Luhova, O. (2024). Digitalization of control and accounting processes of agricultural enterprises: Risk assessment and management. Ekonomika APK, 31(5), 45-58.",
+      "urls": [
+        "https://doi.org/10.32317/ekon.apk/5.2024.45"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[27] Rehman, T.U., Mahmud, M.S., Chang, Y.K., Jin, J., & Shin, J. (2018). Current and future applications of statistical machine learning algorithms for agricultural machine vision systems. Computers and Electronics in Agriculture, 156, 585-605.",
+      "urls": [
+        "https://doi.org/10.1016/j.compag.2018.12.006"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[28] Rolandi, S., Brunori, G., Bacco, M., & Scotti, I. (2021). The digitalization of agriculture and rural areas: Towards a taxonomy of the impacts. Sustainability, 13(9), article number 5172.",
+      "urls": [
+        "https://doi.org/10.3390/su13095172"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[29] Rose, D.C., Wheeler, R., Winter, M., Lobley, M., & Chivers, C. (2020). Agriculture 4.0: Making it work for people, production,andtheplanet.LandUsePolicy,100,articlenumber104933.",
+      "urls": [
+        "https://doi.org/10.1016/j.landusepol.2020.104933"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[30] Saiz-Rubio, V., & Rovira-Más, F. (2020). From smart farming towards agriculture 5.0: A review on crop data management. Agronomy, 10(2), article number 207.",
+      "urls": [
+        "https://doi.org/10.3390/agronomy10020207"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[31] Saruchera, F., & Mpunzi, S. (2023). Digital capital and food agricultural SMEs: Examining the effects on SME performance, inequalities and government role. Cogent Business & Management, 10(1), article number 219304.",
+      "urls": [
+        "https://doi.org/10.1080/23311975.2023.2191304"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[32] Tandon, A., Gupta, A., Goel, P., & Singh, V.K. (2020). Impact of digitisation on entrepreneurial ecosystems: An Indian perspective. International Journal of Business and Globalisation, 25(2), article number 154.",
+      "urls": [
+        "https://doi.org/10.1504/ijbg.2020.107887"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[33] Trenkle,J.(2020).Digital transformation in small and medium-sized enterprises: Strategy,management control,and network involvement. Baden-Baden: Nomos.",
+      "urls": [
+        "https://doi.org/10.5771/9783748922131"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[34] Upadhyaya, A., Jeet, P., Sundaram, P.K., Singh, A.K., Saurabh, K., & Deo, M. (2021). Efficacy of drone technology in agriculture: A review. Journal of Agrisearch, 9(3), 189-195.",
+      "urls": [
+        "https://doi.org/10.21921/jas.v9i03.11000"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[35] Zadorozhniuk, R. (2023). UAV data collection parameters impact on accuracy of Scots pine stand mensuration. Ukrainian Journal of Forest and Wood Science, 14(1), 39-54.",
+      "urls": [
+        "https://doi.org/10.31548/forest/1.2023.39"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[36] Zhang,X.,& Fan,D.(2024).Can agricultural digital transformation help farmers increase income? An empirical study based on thousands of farmers in Hubei Province.Environment Development and Sustainability, 26,14405- 14431",
+      "urls": [
+        "https://doi.org/10.1007/s10668-023-03200-5"
+      ],
+      "lang": "en"
+    }
+  ]
+}
