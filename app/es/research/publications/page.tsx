@@ -12,6 +12,9 @@ import financialArchitecture from "./texts/arquitectura-financiera.json";
 import greenFinance from "./texts/finanzas-verdes.json";
 import digitalAccessibility from "./texts/accesibilidad-digital.json";
 import GreenFinanceFigure from "./green-finance-figures";
+import digitalRights from "./texts/derechos-digitales.json";
+import EditionTable, { type EditionTableData } from "./edition-table";
+import EmyEcosystemDiagram from "./emy-ecosystem-diagram";
 
 type Edition = {
   file: string;
@@ -27,7 +30,9 @@ type Edition = {
     title?: string;
     paragraphs: string[];
     figures?: { number: number; afterParagraph: number }[];
+    visuals?: { afterParagraph: number; table?: number; diagram?: boolean }[];
   }[];
+  tables?: EditionTableData[];
   references?: { label: string; urls: string[]; lang?: string }[];
 };
 
@@ -51,6 +56,7 @@ const editions: Edition[] = [
   },
   { slug: "finanzas-verdes", ...greenFinance },
   { slug: "accesibilidad-digital", ...digitalAccessibility },
+  { slug: "derechos-y-ecosistemas-digitales", ...digitalRights },
 ];
 export const metadata = spanishMetadata(
   "/research/publications",
@@ -179,6 +185,13 @@ export default function Publications() {
                         ).map(({ number }) => (
                           <GreenFinanceFigure key={number} number={number} />
                         ))}
+                        {section.visuals?.filter(({ afterParagraph }) => afterParagraph === index + 1)
+                          .map(({ table, diagram }) => {
+                            const data = table === undefined ? undefined : edition.tables?.[table];
+                            return data ? (
+                              <EditionTable key={data.title} table={data} file={edition.file} />
+                            ) : diagram ? <EmyEcosystemDiagram key="emy" /> : null;
+                          })}
                       </Fragment>
                     ))}
                     {section.title === "Resumen" && edition.keywords && (
