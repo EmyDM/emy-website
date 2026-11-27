@@ -2,7 +2,7 @@
 
 Svetlana Vladimirovna Romanenko. Capítulo 2, «Regulación jurídica de la interacción entre el aparato estatal y la sociedad civil en el espacio digital». Monografía colectiva editada por S. T. Seidumanov y D. L. Baideldinov, Almaty, 2024. ISBN 978-601-304-148-3.
 
-Edición en español en curso. Este archivo abarca las páginas impresas 70–95 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
+Edición en español en curso. Este archivo abarca las páginas impresas 70–99 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
 
 ## 2.1. Aspectos jurídicos de la incorporación de tecnologías digitales a la administración pública
 
@@ -219,6 +219,57 @@ Google, Amazon y Microsoft abrieron oficinas regionales en Polonia. Según la mo
 
 En el momento analizado, Polonia trabajaba en la revisión de más de cincuenta actos legislativos en materia de nuevas tecnologías. La revisión abarcaba la ciberseguridad, la privacidad electrónica, el comercio electrónico, la innovación, internet, las telecomunicaciones, la propiedad intelectual y la gobernanza de datos.[^revision-polonia]
 
+### Página 96
+
+La monografía vincula el concepto de territorio digital de Rusia con la Ley Federal n.º 236-FZ, de 1 de julio de 2021, sobre la actividad de personas extranjeras en la red de información y telecomunicaciones de internet en el territorio de la Federación de Rusia. A efectos del análisis, se considera que la actividad de una persona no residente tiene lugar en el territorio digital ruso si reúne dos criterios. El cuantitativo exige que al menos 500.000 usuarios situados en Rusia accedan al recurso en un día. El funcional atiende a la presencia de información en ruso o en otras lenguas de los pueblos de la Federación de Rusia, o en ambas.[^territorio-ru][^extranjeros-ru]
+
+Los indicadores de eficacia de la transformación digital de la administración pública pueden ser cuantitativos, cualitativos o combinados. En cuanto a los cuantitativos, la Disposición n.º 637-r fija valores finales que deben alcanzarse en 2030, al cierre del período de referencia, e indicadores relativos intermedios para medir el avance hacia esas metas.[^territorio-ru]
+
+### Página 97
+
+**Indicadores cuantitativos**
+
+| Aspecto evaluado | Medida o ejemplo |
+| --- | --- |
+| Dotación de herramientas modernas al personal de la administración pública mediante la implantación de puestos de trabajo automatizados. | Número de puestos automatizados instalados en organismos públicos para aumentar la productividad. |
+| Disponibilidad y prestación de servicios públicos a la ciudadanía y a las empresas en plataformas en línea. La medida busca reducir los tiempos de espera y mejorar el acceso. | Número de servicios prestados a través del portal de servicios públicos, como la tramitación de pasaportes o la inscripción de empresas en línea. |
+| Transición integral a la gestión documental electrónica para reducir el uso de papel y agilizar la tramitación. | Porcentaje de organismos públicos que sustituyeron por completo la gestión documental en papel por sistemas electrónicos. |
+| Conversión de documentos de archivo a formato electrónico y almacenamiento en sistemas digitales para facilitar el acceso y la conservación. | Número de expedientes digitalizados y transferidos a archivos electrónicos, como el sistema «Registro de archivos». |
+
+**Indicadores cualitativos**
+
+Esta categoría incluye indicadores de satisfacción de la ciudadanía y de los representantes empresariales con la calidad de los servicios públicos prestados mediante sistemas de automatización, tanto locales como remotos.
+
+| Aspecto evaluado | Medida o ejemplo |
+| --- | --- |
+| Satisfacción de la ciudadanía y las empresas con la calidad de los servicios públicos automatizados y en línea, medida con encuestas y comentarios. | Evaluación de la satisfacción con servicios como la solicitud de cita médica a través del portal o la obtención de certificados en línea. |
+| Valoración experta de la optimización de la administración pública, incluida la mejora de los procesos y procedimientos internos mediante la digitalización. | Dictámenes sobre la reducción de los plazos de tramitación y la mejora de la coordinación entre organismos, entre otros resultados. |
+| Evolución de la protección de datos y de las infraestructuras críticas de información durante la transformación digital. | Seguimiento e informes sobre la seguridad de los sistemas de información, con datos sobre la protección frente a ciberataques y fugas de datos. |
+
+### Página 98
+
+**Indicadores combinados**
+
+La monografía considera que los indicadores combinados permiten una evaluación más objetiva de la eficacia. Recogen tanto el cambio cuantitativo de un parámetro como su efecto sobre el conjunto de los procesos de gestión y sobre la satisfacción ciudadana. Por ejemplo, puede calcularse la proporción de servicios públicos prestados en línea dentro del total de servicios a la ciudadanía y las empresas y aplicar un coeficiente de ajuste que refleje la satisfacción de quienes utilizan los servicios electrónicos.
+
+| Aspecto evaluado | Medida o ejemplo |
+| --- | --- |
+| Proporción de servicios públicos en línea corregida por la satisfacción de las personas usuarias para obtener una visión más completa de los resultados de la digitalización. | Porcentaje de servicios prestados en línea, ajustado según la satisfacción de la ciudadanía con la facilidad de uso y la rapidez del portal. |
+| Combinación de indicadores cuantitativos y cualitativos para evaluar el efecto de la digitalización sobre los procesos de gestión y la satisfacción ciudadana. | Medición de la satisfacción a partir de la experiencia de uso de los servicios públicos digitales y evaluación de la eficacia general de la gestión. |
+| Índice de digitalización con cinco subíndices: uso de tecnologías, digitalización de procesos, alfabetización digital del personal, costes de implantación y seguridad. | Índice agregado que incluye medidas sobre el uso de tecnologías, la alfabetización digital del personal y el nivel de seguridad de la información. |
+
+La monografía presenta la Ley Federal n.º 259-FZ, de 31 de julio de 2020, sobre activos financieros digitales, moneda digital y modificación de determinados actos legislativos de la Federación de Rusia, como marco jurídico de los activos financieros digitales, los tokens y las cuentas en plataformas de información. La ley establece las reglas para la emisión y circulación en sistemas de información y regula la actividad de sus operadores.[^activos-ru]
+
+### Página 99
+
+El Banco Central de la Federación de Rusia desempeña un papel central en la regulación de los activos financieros digitales. Aprueba las reglas de los sistemas de información y se coordina con sus operadores para garantizar la fiabilidad de los sistemas, realizar operaciones con activos financieros digitales y liquidarlas. También mantiene registros de operadores de sistemas de información y de operadores de intercambio de activos financieros digitales.[^activos-ru]
+
+Las personas jurídicas que aspiran a ejercer esas funciones deben cumplir requisitos de capital social, experiencia y cualificación de sus directivos. También se exigen reglas para el sistema de información y medidas de control interno, gestión de riesgos y fiabilidad operativa.[^activos-ru]
+
+Los contratos inteligentes fijan las condiciones de emisión y automatizan la circulación de los activos financieros digitales. Permiten registrar los derechos de titularidad en una cadena de bloques y automatizar operaciones de negociación. El sistema de información lo gestiona una empresa operadora especializada, cuya actividad, según la descripción de la monografía, requiere una licencia del Banco Central. El operador verifica a los emisores conforme a la referencia que el texto hace al artículo 115 de la legislación federal e identifica a los inversores. El emisor asume obligaciones frente a estos últimos. Emplear contratos inteligentes ya preparados reduce los plazos y los costes de emisión.[^guia-activos-ru]
+
+El inversor realiza operaciones con los activos y su circulación queda registrada en la cadena de bloques. El contrato inteligente ejecuta automáticamente las condiciones aplicables. La posibilidad de fraccionar los activos abre las emisiones a los inversores minoristas. La inversión se tramita en la plataforma digital del operador. El ingreso de fondos en la cuenta de la plataforma y la comprobación de los documentos del inversor se hacen a través del banco.[^guia-activos-ru]
+
 [^ocde-riesgos]: OCDE. [Recomendación del Consejo sobre la gestión de los riesgos de seguridad digital para la prosperidad económica y social](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415).
 [^govtech]: Banco Mundial. [GovTech Maturity Index: The State of Public Sector Digital Transformation](https://documents1.worldbank.org/curated/en/495831623303257484/pdf/GovTech-Maturity-Index-The-State-of-Public-Sector-Digital-Transformation.pdf), 2021. Fuente de la figura 2 de la monografía.
 [^decreto-621]: Presidencia de Kazajistán. [Decreto n.º 621 de 10 de enero de 2018](https://adilet.zan.kz/rus/docs/U1800000621).
@@ -279,3 +330,7 @@ En el momento analizado, Polonia trabajaba en la revisión de más de cincuenta 
 [^competencias-polonia]: Gobierno de Polonia. [Gospodarka oraz transformacja cyfrowa w Krajowym Planie Odbudowy](https://www.gov.pl/web/planodbudowy/gospodarka-oraz-transformacja-cyfrowa-w-krajowym-planie-odbudowy), 9 de marzo de 2021.
 [^oficinas-polonia]: Tulczyńska, Sonia y Szymon Starnawski. [Google pokazało biuro w Warszawie. Tak wygląda siedziba technologicznego giganta. Takiego miejsca pracy nie ma nikt w Polsce](https://warszawa.naszemiasto.pl/google-pokazalo-biuro-w-warszawie-tak-wyglada-siedziba/ar/c13-4978036). Nasze Miasto, 27 de junio de 2020. Wróblewski, Piotr. [Biuro Amazon w Warszawie. Amerykański gigant stworzył centrum technologiczne. Pracuje tu nad Alexą i telewizją przyszłości](https://warszawa.naszemiasto.pl/biuro-amazon-w-warszawie-amerykanski-gigant-stworzy/ar/c3-8843781). Nasze Miasto, 2 de junio de 2022. Microsoft. [Siedziba Microsoft w Polsce](https://news.microsoft.com/pl-pl/locations/). Microsoft News Center Polska, sin fecha.
 [^revision-polonia]: Konarski, Xawery. [New technologies law – the most important legislative developments in 2023 in EU and Poland](https://www.traple.pl/en/new-technologies-law-the-most-important-legislative-developments-in-2023-in-eu-and-poland/). Traple Konarski Podrecki & Wspólnicy, 12 de enero de 2023.
+[^territorio-ru]: Gobierno de la Federación de Rusia. [Disposición n.º 637-r, de 16 de marzo de 2024, sobre la orientación estratégica de la transformación digital de la administración pública](https://www.garant.ru/products/ipo/prime/doc/408634367/).
+[^extranjeros-ru]: Federación de Rusia. [Ley Federal n.º 236-FZ, de 1 de julio de 2021, sobre la actividad de personas extranjeras en internet en territorio ruso](http://www.kremlin.ru/acts/bank/46991).
+[^activos-ru]: Federación de Rusia. [Ley Federal n.º 259-FZ, de 31 de julio de 2020, sobre activos financieros digitales y moneda digital](http://publication.pravo.gov.ru/Document/View/0001202007310056).
+[^guia-activos-ru]: [Краткий гид по Цифровым Финансовым Активам в России](https://vc.ru/money/734213-kratkiy-gid-po-cifrovym-finansovym-aktivam-v-rossii), guía breve sobre los activos financieros digitales en Rusia. La monografía menciona el artículo 115 sin identificar en esa página la ley a la que pertenece.
