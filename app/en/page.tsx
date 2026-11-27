@@ -1,10 +1,11 @@
+import { pageAlternates } from '@/lib/site-languages';
 import BlockPhoto from "@/components/block-photo";
 import PhotoBand from "@/components/photo-band";
 import SourceDiagram from "@/app/en/_components/source-diagram";
 import type { Metadata } from "next";
 import Link from "@/components/site-link";
 import { V2Header, V2Footer } from "./v2/chrome";
-export const metadata: Metadata = {title: "EMY \u2014 a verifiable history of objects and events",description: "EMY connects assets, events and evidence across existing systems. Research and approaches to managing industrial assets.",alternates:{canonical:"/en",languages:{ru:"/",en:"/en",kk:"/kk"}}};
+export const metadata: Metadata = {title: "EMY \u2014 a verifiable history of objects and events",description: "EMY connects assets, events and evidence across existing systems. Research and approaches to managing industrial assets.",alternates: pageAlternates("/en")};
 export default function VariantTwo() {
     return <><V2Header /><main>
   <section className="v2-opening photo-opening"><div className="wrap v2-opening-grid"><div><div className="eyebrow">{"EMY \u00B7 Verifiable data history"}</div><h1>{"What happened to the object \u2014 and what confirms it?"}</h1><p className="lead">{"EMY connects accounting records, events and their grounds into an asset\u2019s history. The product model links data from different information and accounting systems."}</p><div className="v2-hero-actions"><Link className="btn" href="/en/products">{"Asset management"}</Link><Link className="btn ghost" href="/en/research">{"Research"}</Link></div></div><div className="v2-opening-proof" aria-label="An example of a verifiable chain"><span>{"How the model works"}</span><div><small>{"01 / OBJECT"}</small><strong>{"The asset and its identifier"}</strong><p>{"A link to its accounting record"}</p></div><div><small>{"02 / EVENT"}</small><strong>{"What changed, and where"}</strong><p>{"Time, participant, place and action"}</p></div><div><small>{"03 / BASIS"}</small><strong>{"Supporting evidence"}</strong><p>{"The document and available context"}</p></div><em>{"Object \u2192 event \u2192 basis"}</em></div></div></section><PhotoBand src="/images/visual-sunset.jpg" alt="Sunset over the sea and its reflection on the water" position="50% 18%"/>

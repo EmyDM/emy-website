@@ -1,2 +1,17 @@
-import type {MetadataRoute} from 'next';
-export default function sitemap():MetadataRoute.Sitemap{const paths=['','/about','/author','/contact','/platform','/products','/solutions/industrial-assets','/research','/research/publications','/research/books','/research/patents','/research/legislation','/research/articles/architecture','/research/articles/trusted-tokenization','/privacy'];return ['','/en','/kk'].flatMap(prefix=>paths.map(path=>({url:'https://emymeta.com'+prefix+path,alternates:{languages:{ru:'https://emymeta.com'+path,en:'https://emymeta.com/en'+path,kk:'https://emymeta.com/kk'+path}}})));}
+import type { MetadataRoute } from 'next';
+import articles from './research/articles/data.json';
+import { languages, languageAlternates, localizedPath, siteOrigin } from '@/lib/site-languages';
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const paths = [
+    '', '/about', '/author', '/contact', '/platform', '/products', '/privacy',
+    '/solutions/industrial-assets', '/research', '/research/publications',
+    '/research/books', '/research/patents', '/research/legislation',
+    ...Object.keys(articles).map(slug => '/research/articles/' + slug),
+  ];
+
+  return languages.flatMap(({ prefix }) => paths.map(path => ({
+    url: siteOrigin + localizedPath(prefix, path),
+    alternates: { languages: languageAlternates(path) },
+  })));
+}

@@ -1,10 +1,11 @@
+import { pageAlternates } from '@/lib/site-languages';
 import BlockPhoto from "@/components/block-photo";
 import type { Metadata } from "next";
 import Link from "@/components/site-link";
 import ResearchNav from "@/app/en/_components/research-nav";
 import { V2Header, V2Footer } from "../../v2/chrome";
 import { legalSources, hubProfile, hubArticles } from "./sources";
-export const metadata: Metadata = {title: "EMY and Kazakhstan\u2019s digital legislation",description: "Kazakhstan\u2019s Digital Code and laws on AI, personal data, digital assets and copyright: official sources and the research context of EMY.",alternates:{canonical:"/en/research/legislation",languages:{ru:"/research/legislation",en:"/en/research/legislation",kk:"/kk/research/legislation"}}};
+export const metadata: Metadata = {title: "EMY and Kazakhstan\u2019s digital legislation",description: "Kazakhstan\u2019s Digital Code and laws on AI, personal data, digital assets and copyright: official sources and the research context of EMY.",alternates: pageAlternates("/en/research/legislation")};
 export default function Page() {
     return <><V2Header /><main>
     <section className="v2-subhero"><div className="wrap"><div className="eyebrow">{"Research / Legal context"}</div><h1>{"EMY and Kazakhstan\u2019s digital legislation"}</h1><p className="lead">{"How do digital objects, data provenance, human rights and verifiable event history connect? Explore official sources and the questions EMY studies in this context."}</p><p className="legal-date">{"Published "}<time dateTime="2026-10-21">{"21 October 2026"}</time>{" \u00B7 Sources and information checked "}<time dateTime="2026-10-21">{"21 October 2026"}</time></p></div></section>
