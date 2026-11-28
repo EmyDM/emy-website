@@ -1,0 +1,95 @@
+<svg width="497pt" height="304pt"
+ viewBox="0.00 0.00 497.28 304.28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 295.64)">
+<g id="clust1" class="cluster">
+<title>cluster_0</title>
+<polygon fill="transparent" stroke="#aac4b2" points="8,-170 8,-243 472,-243 472,-170 8,-170"/>
+<text text-anchor="middle" x="240" y="-229.4" font-family="Arial" font-size="12.00">1. Naturaleza tecnológica</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_1</title>
+<polygon fill="transparent" stroke="#aac4b2" points="207,-89 207,-162 441,-162 441,-89 207,-89"/>
+<text text-anchor="middle" x="324" y="-148.4" font-family="Arial" font-size="12.00">2. Naturaleza económica y jurídica</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_2</title>
+<polygon fill="transparent" stroke="#aac4b2" points="128,-8 128,-81 424,-81 424,-8 128,-8"/>
+<text text-anchor="middle" x="276" y="-67.4" font-family="Arial" font-size="12.00">3. Naturaleza informativa y aplicada</text>
+</g>
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#e5f1e8" stroke="#006342" d="M275.5,-287C275.5,-287 210.5,-287 210.5,-287 204.5,-287 198.5,-281 198.5,-275 198.5,-275 198.5,-263 198.5,-263 198.5,-257 204.5,-251 210.5,-251 210.5,-251 275.5,-251 275.5,-251 281.5,-251 287.5,-257 287.5,-263 287.5,-263 287.5,-275 287.5,-275 287.5,-281 281.5,-287 275.5,-287"/>
+<text text-anchor="middle" x="243" y="-265.9" font-family="Arial" font-size="12.00">Activo virtual</text>
+</g>
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#e5f1e8" stroke="#006342" d="M451.5,-214C451.5,-214 268.5,-214 268.5,-214 262.5,-214 256.5,-208 256.5,-202 256.5,-202 256.5,-190 256.5,-190 256.5,-184 262.5,-178 268.5,-178 268.5,-178 451.5,-178 451.5,-178 457.5,-178 463.5,-184 463.5,-190 463.5,-190 463.5,-202 463.5,-202 463.5,-208 457.5,-214 451.5,-214"/>
+<text text-anchor="middle" x="360" y="-192.9" font-family="Arial" font-size="12.00">Activo virtual de registro distribuido</text>
+</g>
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#275142" d="M271.02,-250.99C287.4,-241.06 308.2,-228.43 325.57,-217.89"/>
+<polygon fill="#275142" stroke="#275142" points="326.95,-220 331.8,-214.11 324.34,-215.69 326.95,-220"/>
+</g>
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#e5f1e8" stroke="#006342" d="M226.5,-214C226.5,-214 27.5,-214 27.5,-214 21.5,-214 15.5,-208 15.5,-202 15.5,-202 15.5,-190 15.5,-190 15.5,-184 21.5,-178 27.5,-178 27.5,-178 226.5,-178 226.5,-178 232.5,-178 238.5,-184 238.5,-190 238.5,-190 238.5,-202 238.5,-202 238.5,-208 232.5,-214 226.5,-214"/>
+<text text-anchor="middle" x="127" y="-192.9" font-family="Arial" font-size="12.00">Activo virtual de registro no distribuido</text>
+</g>
+<g id="edge2" class="edge">
+<title>a&#45;&gt;c</title>
+<path fill="none" stroke="#275142" d="M215.22,-250.99C198.98,-241.06 178.36,-228.43 161.14,-217.89"/>
+<polygon fill="#275142" stroke="#275142" points="162.42,-215.72 154.96,-214.11 159.79,-220.02 162.42,-215.72"/>
+</g>
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#e5f1e8" stroke="#006342" d="M421,-133C421,-133 361,-133 361,-133 355,-133 349,-127 349,-121 349,-121 349,-109 349,-109 349,-103 355,-97 361,-97 361,-97 421,-97 421,-97 427,-97 433,-103 433,-109 433,-109 433,-121 433,-121 433,-127 427,-133 421,-133"/>
+<text text-anchor="middle" x="391" y="-111.9" font-family="Arial" font-size="12.00">Criptoactivo</text>
+</g>
+<g id="edge3" class="edge">
+<title>b&#45;&gt;d</title>
+<path fill="none" stroke="#275142" d="M366.73,-177.86C371.07,-166.78 376.79,-152.21 381.59,-139.99"/>
+<polygon fill="#275142" stroke="#275142" points="384,-140.73 384.29,-133.11 379.31,-138.89 384,-140.73"/>
+</g>
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e5f1e8" stroke="#006342" d="M318.5,-133C318.5,-133 227.5,-133 227.5,-133 221.5,-133 215.5,-127 215.5,-121 215.5,-121 215.5,-109 215.5,-109 215.5,-103 221.5,-97 227.5,-97 227.5,-97 318.5,-97 318.5,-97 324.5,-97 330.5,-103 330.5,-109 330.5,-109 330.5,-121 330.5,-121 330.5,-127 324.5,-133 318.5,-133"/>
+<text text-anchor="middle" x="273" y="-111.9" font-family="Arial" font-size="12.00">Activo tokenizado</text>
+</g>
+<g id="edge4" class="edge">
+<title>b&#45;&gt;e</title>
+<path fill="none" stroke="#275142" d="M341.12,-177.86C328.24,-166.16 311.06,-150.56 297.18,-137.95"/>
+<polygon fill="#275142" stroke="#275142" points="298.87,-136.08 291.84,-133.11 295.48,-139.81 298.87,-136.08"/>
+</g>
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#e5f1e8" stroke="#006342" d="M404.5,-52C404.5,-52 339.5,-52 339.5,-52 333.5,-52 327.5,-46 327.5,-40 327.5,-40 327.5,-28 327.5,-28 327.5,-22 333.5,-16 339.5,-16 339.5,-16 404.5,-16 404.5,-16 410.5,-16 416.5,-22 416.5,-28 416.5,-28 416.5,-40 416.5,-40 416.5,-46 410.5,-52 404.5,-52"/>
+<text text-anchor="middle" x="372" y="-30.9" font-family="Arial" font-size="12.00">Activo digital</text>
+</g>
+<g id="edge5" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#275142" d="M297.66,-96.94C304.66,-91.94 312.21,-86.36 319,-81 328.57,-73.44 338.76,-64.76 347.61,-57"/>
+<polygon fill="#275142" stroke="#275142" points="349.5,-58.7 353.23,-52.04 346.16,-54.92 349.5,-58.7"/>
+</g>
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#e5f1e8" stroke="#006342" d="M297.5,-52C297.5,-52 248.5,-52 248.5,-52 242.5,-52 236.5,-46 236.5,-40 236.5,-40 236.5,-28 236.5,-28 236.5,-22 242.5,-16 248.5,-16 248.5,-16 297.5,-16 297.5,-16 303.5,-16 309.5,-22 309.5,-28 309.5,-28 309.5,-40 309.5,-40 309.5,-46 303.5,-52 297.5,-52"/>
+<text text-anchor="middle" x="273" y="-30.9" font-family="Arial" font-size="12.00">Poliactivo</text>
+</g>
+<g id="edge6" class="edge">
+<title>e&#45;&gt;g</title>
+<path fill="none" stroke="#275142" d="M273,-96.86C273,-85.88 273,-71.48 273,-59.33"/>
+<polygon fill="#275142" stroke="#275142" points="275.52,-59.31 273,-52.11 270.48,-59.31 275.52,-59.31"/>
+</g>
+<g id="node8" class="node">
+<title>h</title>
+<path fill="#e5f1e8" stroke="#006342" d="M206,-52C206,-52 148,-52 148,-52 142,-52 136,-46 136,-40 136,-40 136,-28 136,-28 136,-22 142,-16 148,-16 148,-16 206,-16 206,-16 212,-16 218,-22 218,-28 218,-28 218,-40 218,-40 218,-46 212,-52 206,-52"/>
+<text text-anchor="middle" x="177" y="-30.9" font-family="Arial" font-size="12.00">Monoactivo</text>
+</g>
+<g id="edge7" class="edge">
+<title>e&#45;&gt;h</title>
+<path fill="none" stroke="#275142" d="M248.84,-96.97C241.99,-91.96 234.61,-86.38 228,-81 218.83,-73.54 209.12,-64.96 200.66,-57.24"/>
+<polygon fill="#275142" stroke="#275142" points="202.03,-55.08 195.02,-52.07 198.62,-58.79 202.03,-55.08"/>
+</g>
+</g>
+</svg>

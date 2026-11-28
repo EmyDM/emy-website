@@ -1,0 +1,482 @@
+{
+  "file": "07_Digital_rights_assets_ecosystems_2024.pdf",
+  "author": "Svetlana Vladimirovna Romanenko, Daulet Laikovich Baideldinov, Aiman Bekmuratovna Omarova y Ainur Kazybekovna Kusainova",
+  "authorProfile": "https://orcid.org/0009-0003-4585-2653",
+  "section": "Artículo de investigación",
+  "context": "Edición en español de Contemporary Readings in Law and Social Justice, vol. 16, n.º 1, 2024, pp. 1036–1051. Recibido el 13 de marzo, revisado el 19 de mayo y aceptado el 16 de junio de 2024. La regulación y el diseño de EMY corresponden al período documentado por el estudio.",
+  "classification": "ISSN 1948-9137 · e-ISSN 2162-2752",
+  "keywords": [
+    "digital",
+    "datos",
+    "token",
+    "activos digitales",
+    "datos digitales",
+    "ecosistemas",
+    "código EMY",
+    "token EMY",
+    "metaverso"
+  ],
+  "sections": [
+    {
+      "title": "Resumen",
+      "paragraphs": [
+        "Uno de los objetivos del desarrollo sostenible es un entorno digital seguro, accesible y respetuoso de los derechos y libertades, que permita desarrollarse a cada persona. La transformación digital facilita la participación de las personas en sistemas interoperables del espacio jurídico internacional. La revisión de normas sobre derechos, activos y ecosistemas digitales identifica problemas de regulación nacionales e internacionales.",
+        "La investigación precisa los conceptos de activo digital y plataforma digital en el marco de las relaciones civiles. Propone una clasificación de objetos digitales y sistematiza varios tipos de contratos inteligentes. Como aplicación práctica presenta EMY, un sistema para gestionar procesos socioeconómicos y derechos patrimoniales y no patrimoniales. El caso muestra cómo aplicar las definiciones y la clasificación a la gestión de esos derechos."
+      ]
+    },
+    {
+      "title": "1. Introducción",
+      "paragraphs": [
+        "Stephen Hawking comparó la conexión de las personas mediante internet con las neuronas de un gran cerebro [1]. El progreso tecnológico ofrece nuevas formas de interacción, confianza institucional, almacenamiento de información y ejecución de operaciones sociales y económicas. La inteligencia artificial, el internet de las cosas, la computación en la nube, las tecnologías inmersivas, el análisis de datos y las aplicaciones móviles hacen posible transformar la arquitectura financiera mundial. También alteran relaciones políticas, económicas, sociales y tecnológicas, con efectos jurídicos, éticos y ambientales. La realidad virtual abre espacios de trabajo, comunicación, aprendizaje, negocios y creación. Las tecnologías inmersivas dan lugar al metaverso, un espacio tridimensional descentralizado.",
+        "El rápido desarrollo tecnológico exige adaptar las normas sobre identidad y derechos patrimoniales y no patrimoniales a nuevas formas de dinero y activos. Los sistemas socioeconómicos digitales basados en redes neuronales e IA aparecen en estas relaciones jurídicas. Las ciudades inteligentes ilustran tanto las posibilidades como el riesgo de control por parte de quienes dirigen los sistemas, si se prescinde de los Objetivos de Desarrollo Sostenible (ODS) y de los criterios ambientales, sociales y de gobernanza (ESG). El derecho debe responder a estos riesgos, también al regular la verificación de la identidad digital.",
+        "Los activos digitales ofrecen alternativas a los medios tradicionales de financiación. Entre ellas figuran las ofertas iniciales de monedas (ICO) y las ofertas de tokens de valores (STO). Estos proyectos emplean redes descentralizadas y cadenas de bloques. Los autores describen la posibilidad de unificar datos en un registro, con igualdad de oportunidades de acceso, titularidad y participación. En el modelo que exponen, los bloques están protegidos criptográficamente y llevan marcas de tiempo. Los nodos actualizan copias del registro y preservan su consistencia. Un registro común reduciría la necesidad de intermediarios para operar o formalizar acuerdos y permitiría seguir cadenas de valor desde la producción hasta la entrega, comprobar la autenticidad y la calidad y automatizar verificaciones jurídicas. El texto remite a trabajos anteriores sobre integridad de transmisión y fraude [2, 41]. También reclama verificar la exactitud de la información en línea y proteger el acceso a internet.",
+        "La transformación financiera digital podría sustentar el respeto de derechos patrimoniales y no patrimoniales y el acceso a la justicia mediante mecanismos eficaces que rindan cuentas tanto en línea como fuera de ella. Las medidas de cuarentena adoptadas durante la pandemia de COVID-19 aceleraron parte del traslado de las interacciones al entorno virtual. Mientras los conflictos físicos suelen asociarse con el control de recursos, en el entorno digital el texto destaca la disputa por la información y la visibilidad. La facilidad de acceso a la información también plantea retos para la ciencia. Formular preguntas precisas y explorar otros enfoques permite complementar las estadísticas agregadas y la segmentación con el estudio de necesidades y capacidades individuales.",
+        "La exactitud de un dato no acredita por sí sola una identidad, en particular cuando la identidad se representa mediante credenciales digitales. Los autores consideran necesario limitar el anonimato cuando la seguridad de información sensible depende de autenticar a la persona. También advierten del riesgo de financiarización perjudicial y de concentración de influencia en quienes controlan los datos. La protección de la información personal y de los secretos comerciales convive con la necesidad de aprovechar tecnologías para resolver problemas comunes. El principio de apertura y accesibilidad de la información puede contribuir a la igualdad digital y a revisar la arquitectura financiera mundial.",
+        "El objetivo principal es analizar normas y conceptos sobre la producción y la circulación de activos digitales y sobre los ecosistemas que los utilizan. El estudio considera el sentido objetivo y el subjetivo del derecho digital e identifica características y tendencias de la regulación de datos, información y activos en los ecosistemas actuales."
+      ]
+    },
+    {
+      "title": "2. Materiales y métodos",
+      "paragraphs": [
+        "Se analizaron publicaciones sobre la circulación de distintos activos digitales, materiales informativos, estadísticos, de referencia y analíticos, precedentes judiciales y documentos de organismos internacionales. Se combinaron métodos generales y especializados. El método dialéctico-materialista orientó el examen de la regulación de los objetos digitales. El enfoque sistémico permitió estudiar la naturaleza de los derechos y objetos digitales y su posición en el ordenamiento. El análisis y la síntesis sustentaron propuestas frente a contradicciones en la regulación de datos y activos. El método jurídico comparado permitió contrastar la legislación kazaja y extranjera sobre circulación de activos digitales."
+      ]
+    },
+    {
+      "title": "3. Resultados",
+      "paragraphs": [
+        "La cadena de bloques, el análisis de grandes datos, la automatización robótica, la IA y el internet de las cosas difuminan la distinción entre lo físico y lo digital. Los autores consideran necesario desarrollar un marco que proteja estas relaciones y contribuya al desarrollo sostenible.",
+        "Vasiliev et al. observan la formación de una rama normativa y de investigación denominada derecho digital o derecho de internet. En sentido objetivo reúne normas que atienden problemas sistémicos de internet y regulan el uso de IA, registros distribuidos y tecnologías transversales por personas y organizaciones. En sentido subjetivo comprende facultades para aprovechar información y otros bienes en internet. El contenido y el ejercicio de derechos contractuales y de otras clases pueden depender de las reglas de un sistema de información. Comprende buscar, usar, conservar y compartir información digital, acceder a servicios y proteger datos en línea [3–5]. El artículo examina la subjetividad como posible principio doctrinal para la labor legislativa y judicial cuando circunstancias objetivas impiden aplicar el método jurídico formal [6].",
+        "La tecnología digital cambia modelos empresariales, procesos y experiencias de uso. Los datos, como activo y acelerador de la transformación, aportan información para decidir y permiten desarrollar productos, simplificar operaciones y generar valor. Michael Grieves ilustra la evolución del gemelo digital mediante la creciente dificultad de distinguir entre imágenes de un producto real y su equivalente virtual. Un gemelo digital es la representación virtual de un objeto o proceso real que emplea grandes volúmenes de datos para optimizar operaciones [7].",
+        "La digitalización obliga a revisar el sistema tradicional de objetos del derecho y la posición de los derechos y objetos digitales. Incorporar categorías de bienes inmateriales como tokens y criptomonedas plantea cuestiones de derecho privado sobre macrodatos, celebración y ejecución de contratos inteligentes, contratación pública digital, cadenas de bloques, política de competencia y propiedad intelectual.",
+        "La iniciativa de la ONU para acelerar los ODS reclama una transformación digital inclusiva. La infraestructura pública digital (DPI) cobró relevancia tras el respaldo del G20 en Nueva Delhi. Entre las cuestiones planteadas están las identidades interoperables entre países y la gestión de información personal conforme a legislaciones distintas [8].",
+        "Las dificultades para delimitar el espacio digital soberano llevan a los Estados a aplicar mecanismos nacionales fuera de sus fronteras. El FMI propone un modelo de plataforma de activos digitales (DAP) de cuatro capas. En el esquema ASAP figuran acceso, servicio, activo y plataforma. La plataforma puede usar una cadena de bloques, el activo puede ser una moneda digital de banco central (CBDC) o un bono, el servicio puede consistir en un protocolo de crédito y el acceso se realiza mediante interfaces. El modelo, basado en la industria informática y en pruebas de bancos centrales, considera prometedora la normalización de la interoperabilidad en las capas de activos y servicios [9].",
+        "La Unión Europea desarrolla normas e infraestructura para proteger a los usuarios y regular el uso y la circulación de objetos digitales. El Convenio 108 del Consejo de Europa, de 1981, establece garantías para los datos personales. La Directiva 2000/31/CE trata derechos y obligaciones en el comercio electrónico [10, 11]. La estrategia de 2020 identifica tres ámbitos: tecnología al servicio de las personas, economía digital competitiva y sociedad abierta, democrática y sostenible [12]. El Programa Europa Digital, aprobado en 2021, se apoya en centros europeos de innovación digital (EDIH) y en la coordinación con InvestEU y la Enterprise Europe Network (EEN) [13, 14].",
+        "El Parlamento Europeo aprobó el Reglamento de Inteligencia Artificial el 13 de marzo de 2024. El artículo destaca su enfoque transversal, las reglas armonizadas sobre operadores y la reducción de riesgos. Cita restricciones relativas a la detección de emociones, la categorización biométrica, la manipulación de imágenes y la vigilancia de sonido o video [15]. El análisis aborda también la gobernanza de datos y las normas sobre servicios y mercados digitales, situadas en el original en junio y noviembre de 2022 [16–18]. La Declaración Europea sobre los Derechos y Principios Digitales, adoptada el 15 de diciembre de 2022 (2023/C 23/01), destaca la protección de datos, la igualdad de trato, la neutralidad tecnológica y de la red y la inclusión [19].",
+        "El texto sitúa el 20 de abril de 2023 la aprobación parlamentaria de MiCA. Sus fines incluyen la estabilidad financiera, la protección de inversores y consumidores, la equidad e integridad del mercado y la cobertura de lagunas normativas. Regula emisores, incluidas las monedas estables, plataformas y custodia. El artículo destaca requisitos de reservas en instrumentos de bajo riesgo y reglas de responsabilidad para custodios. Identifica el reto de equilibrar protección e innovación en mercados que evolucionan con rapidez [20].",
+        "La cartera europea de identidad digital (EUDI) facilita compartir datos de identidad para acceder a servicios. El artículo señala el inicio de pruebas el 1 de abril de 2023, respaldadas con 46 millones de euros de la Comisión Europea. La iniciativa vincula las carteras con las identidades nacionales y busca proteger los datos personales y facilitar el acceso a servicios y transacciones hacia los objetivos de 2030 [21].",
+        "Los autores describen un enfoque estadounidense que relaciona ciertos datos digitales con la categoría de mercancía y con el soporte físico donde se registran. Wyoming distingue activos digitales de consumo, monedas virtuales y valores digitales. En la clasificación reseñada corresponden a bienes intangibles, dinero y valores, respectivamente. La Comisión de Negociación de Futuros de Productos Básicos regula relaciones sobre criptomercancías y plataformas. El artículo también señala funciones del Tesoro en materia de criptomonedas y de la Comisión de Bolsa y Valores (SEC) respecto de valores digitales y su registro. La práctica de los órganos ejecutivos y de los tribunales en casos de ICO ha influido en la evolución desde las normas estatales hacia el ámbito federal.",
+        "Quienes ofrecen, venden, revenden o distribuyen un activo digital deben examinar si la operación implica un contrato de inversión que se trate como valor. Las ofertas y ventas de valores deben registrarse o acogerse a una exención. El registro obliga a divulgar datos completos que no induzcan a error, incluidos los esfuerzos de gestión relevantes para el éxito de la empresa. La divulgación obligatoria reduce asimetrías entre la dirección y los inversores [22].",
+        "La Ley Federal rusa n.º 236-FZ de 1 de julio de 2021 define criterios para aplicar la legislación a actividades de entidades extranjeras. Un recurso informativo puede ser un sitio o una página web, un sistema o un programa, incluidas las aplicaciones móviles. El artículo recoge un criterio cuantitativo, más de 500.000 usuarios en Rusia en un día, y uno funcional que puede cumplirse mediante información en una lengua oficial federal, republicana o de los pueblos de Rusia [23].",
+        "La naturaleza y la función de los objetos digitales condicionan su regulación. Vasilevskaya examina el token como unidad digital de valor, equivalente de valores desmaterializados o equivalente de otros objetos de derechos civiles. El artículo relaciona este análisis con las categorías de tokens de pago, de utilidad y representativos de activos [24]. Una cuenta, insuficientemente definida en las leyes rusas analizadas, puede entenderse como base de datos, registro en un servidor o perfil de usuario. Según su función, puede plantear cuestiones de propiedad intelectual, comunicación, plataforma, licencias o transmisión comercial [25].",
+        "En las relaciones patrimoniales, la privacidad comprende la protección de bienes personales inmateriales. Imágenes, nombres y datos de la vida privada pueden tener valor comercial. El Código Civil ruso protege el carácter intransferible e inalienable de esos bienes. Los contratos de uso de datos pueden combinar prestaciones y vincular al responsable del tratamiento con quien ayudó a producir o recabar los datos. La persona a la que se refieren los datos no los controla automáticamente por el hecho de que reflejen su realidad social.",
+        "La Ley Federal rusa n.º 259-FZ de 31 de julio de 2020 regula los activos financieros digitales (AFD), su emisión y circulación y la actividad de los operadores de sistemas y de intercambio [26]. El Banco de Rusia aprueba las reglas de los sistemas y supervisa su interacción y el mercado. El artículo describe exigencias sobre capital, experiencia y cualificación de la dirección, reglas del sistema, control interno, gestión de riesgos y fiabilidad operativa [27].",
+        "La infraestructura combina funciones tradicionales de compensación y registro de derechos con su anotación en cadena de bloques y con la automatización de operaciones. El operador verifica a emisores e identifica a inversores. El inversor opera desde su cuenta y el contrato inteligente ejecuta las condiciones aplicables. La transferencia queda registrada. Los emisores pueden admitir el fraccionamiento y el acceso de inversores minoristas, facilitando la diversificación. La ventaja señalada frente a la criptomoneda es la relación jurídicamente regulada entre emisor e inversor. La automatización reduce trámites, tiempo, costos y participación de intermediarios [28]. El artículo 8 de la Ley n.º 259-FZ se cita respecto de operaciones con derechos digitales de utilidad y activos financieros digitales mediante plataformas y operadores de intercambio [26].",
+        "En el marco kazajo analizado, personas que trabajan por cuenta propia y entidades jurídicas podían emitir activos digitales respaldados u operar plataformas de intercambio y custodia. La emisión y circulación requerían autorización del Ministerio de Desarrollo Digital, Innovación e Industria Aeroespacial. Los emisores se inscribían en el registro y quedaban sujetos a seguimiento financiero conforme a las normas de prevención del blanqueo y la financiación del terrorismo. La supervisión se regía por el Código Empresarial [29–31]. El artículo 5 de la Ley de Activos Digitales exigía identificar al emisor, acreditar derechos sobre prestaciones o bienes materiales o intelectuales, contar con decisión de emisión, probar derechos patrimoniales o intelectuales previos y registrar el movimiento del activo o del derecho en la cadena de bloques [32].",
+        "El estudio recoge la licencia para minería digital y la acreditación de los grupos que reúnen potencia de equipos y distribuyen los activos resultantes [33, 34]. También menciona la comercialización de al menos el 75 % de los activos extraídos a través de plataformas habilitadas por el Centro Financiero Internacional de Astaná (AIFC) en el marco estudiado. La emisión y circulación de activos sin respaldo se restringía, con un régimen específico de negociación en el AIFC. Una bolsa digital facilita emisión, negociación, circulación y custodia. El estudio cita las reglas AFSA-F-PC-2019-0001 y describe la clasificación de inversores minoristas, acreditados y profesionales, los límites por tipo de cliente y las exigencias de auditoría financiera y tecnológica, cumplimiento y prevención del blanqueo y la financiación del terrorismo [32, 35].",
+        "Una taxonomía facilita la clasificación, búsqueda, análisis e intercambio de información. También permite fijar principios de nomenclatura. El artículo cita el concepto de criptoactivo como representación digital de valor en un registro distribuido protegido criptográficamente o con tecnología similar [36]. La guía no vinculante de Stacey Ferris, de 1 de julio de 2023, ayuda a identificar activos, gestionar cuentas contables, definir controles internos y preparar conciliaciones y divulgaciones. Participaron Government Blockchain Association, CryptoCFO, Peter Rehm y revisores de AICPA [37].",
+        "Las CBDC se distinguen de otros activos interoperables y de los NFT por su emisión y control por un banco central estatal. Los restantes pueden ser emitidos por entidades o desarrolladores privados, con distintos grados de descentralización. Esta diferencia afecta a su regulación, contabilidad y uso. DATS, de Wilshire Advisors, ordena activos de cadenas de bloques públicas por sector y subsector según la función. Excluye empresas de cadenas privadas. Sus sectores son monedas digitales, plataformas de cómputo e instrumentos financieros. Las monedas reproducen funciones de reserva de valor, medio de cambio y unidad de cuenta. Las plataformas de cómputo permiten ejecutar contratos inteligentes [38].",
+        "El Milken Institute clasifica monedas digitales y virtuales por convertibilidad, intercambiabilidad, tecnología y condición de medio legal de pago, entre otras características. Su esquema permite partir de un activo como ether y remontarse a sus atributos o identificar activos a partir de un atributo [39]. Kud examina las dimensiones tecnológica, económico-jurídica, informativa y aplicada de los activos virtuales. El componente informativo depende del subyacente. Si el activo procede de un recurso informativo asociado, el activo tokenizado puede pertenecer a una plataforma descentralizada. El titular del subyacente genera ese recurso, cuya utilidad depende del conjunto de derechos y obligaciones del titular del activo digital [40].",
+        "Los ordenamientos clasifican de forma distinta los activos digitales, aunque comparten su forma digital y la posibilidad de realizar operaciones económicas. Clasificar un token permite identificar su finalidad, su régimen de circulación y el organismo competente. La aplicación de ciertas normas depende de si el token es de pago, de utilidad o representativo de un activo."
+      ]
+    },
+    {
+      "title": "4. Discusión",
+      "paragraphs": [
+        "La expansión de la economía digital exige perfeccionar el marco jurídico de los sistemas que crean y utilizan activos digitales. El estudio recomienda precisar el estatuto de los activos, proteger los derechos patrimoniales y establecer responsabilidades efectivas. Armonizar el derecho nacional con estándares y prácticas internacionales favorecería la compatibilidad y la competitividad de las soluciones.",
+        "El estudio define el activo digital como un elemento del sistema de información que existe en formato digital y está sujeto a un derecho de uso o a una autorización específica. Un dato digital puede formar parte de un activo. La clasificación depende de los derechos asociados y de que el activo pueda conferir un beneficio económico, un interés patrimonial o una facultad sobre un valor determinado. Algunos activos, como criptomonedas y datos a los que se asocian derechos, son objeto de compra, venta o intercambio. En términos jurídicos son objetos representados mediante registros digitales que acreditan derechos y valor. El estudio subraya su efecto en las operaciones empresariales y el intercambio, al facilitar transacciones transparentes, seguras y accesibles.",
+        "Una plataforma digital es una infraestructura de software en línea que facilita interacciones y operaciones. Puede agregar información y facilitar su búsqueda, intermediar en transacciones, como un mercado digital, o permitir la creación colaborativa de contenidos en comunidades en línea. Una plataforma puede combinar varias funciones.",
+        "La investigación propone métodos de identificación y una taxonomía detallada que sirva para informar sobre activos presentes y futuros. Identificar qué clase de activo se utiliza permite determinar el tratamiento contable y qué datos deben comunicarse a los usuarios. Los criterios propuestos figuran en la tabla 1.",
+        "El estudio describe los contratos inteligentes como acuerdos basados en cadenas de bloques cuyos términos se expresan en código autoejecutable, con el que pueden automatizarse la contratación y la supervisión de la ejecución. La tabla 2 identifica los principales tipos que propone el artículo.",
+        "Los autores consideran preferible partir del control exclusivo de la información en el registro digital y desarrollar acciones y remedios jurídicos adecuados. Este enfoque evita extender mecánicamente el concepto de posesión física a los activos digitales. El 27 de marzo de 2024, el Instituto Nacional de Propiedad Intelectual del Ministerio de Justicia de Kazajistán expidió el certificado de derechos de autor n.º 43998 para el «Sistema EMY de gestión de procesos socioeconómicos, incluidos los derechos patrimoniales y no patrimoniales».",
+        "El ecosistema EMY parte de que las personas deberían poder obtener beneficios de sus datos y defender sus derechos sobre sus objetos digitales. Se propone orientar el ecosistema por los ODS y los criterios ESG, sin discriminación. En esta publicación, EMY se denomina Ecosystem Metaverse Yakamoz. La propuesta prevé registrar objetos y sujetos mediante un código EMY único y emitir activos digitales EMY. Cuando se vincula un objeto digital con un sujeto, los datos pueden adquirir la condición de activo y permitir gestionar sus derechos y obligaciones.",
+        "La disponibilidad y la transparencia de los datos favorecen su fiabilidad, según el estudio, y los entornos descentralizados admiten distintas perspectivas. La propuesta consiste en un registro privado centralizado para consignar derechos y verificar datos en sistemas públicos y privados externos. En la arquitectura del artículo, los datos registrados pueden convertirse en información y dar lugar a activos digitales representados mediante el token EMY.",
+        "El código EMY es un código interoperable para registrar objetos y sujetos en un entorno digital. El estudio contempla variantes para personas físicas y jurídicas, información digital, activos y propiedad intelectual, entre otras categorías. El ecosistema se dirige al registro de objetos y derechos patrimoniales y no patrimoniales a escala mundial.",
+        "La cadena de bloques y los contratos inteligentes pueden reforzar la transparencia de las transacciones y la confianza entre participantes. Las herramientas analíticas y los enfoques personalizados permiten atender necesidades concretas. El sistema propuesto también abarca licencias, resolución de controversias y cumplimiento en el comercio de propiedad intelectual."
+      ],
+      "visuals": [
+        {
+          "afterParagraph": 4,
+          "table": 0
+        },
+        {
+          "afterParagraph": 5,
+          "table": 1
+        },
+        {
+          "afterParagraph": 8,
+          "diagram": true
+        }
+      ]
+    },
+    {
+      "title": "Funcionamiento del sistema EMY",
+      "paragraphs": [
+        "El estudio describe un sistema integrado de gestión de procesos empresariales, derechos de autor, patentes y marcas. Utiliza integración automatizada de datos, tokenización y contratos ejecutados con apoyo de la cadena de bloques. Pretende mejorar la eficiencia, la funcionalidad, la seguridad y la fiabilidad del almacenamiento de información sobre titularidad. Propone soluciones de software y equipos para facilitar la redistribución, la transferencia, el registro y la gestión de derechos.",
+        "En primer lugar, el sistema identifica y digitaliza obras de arte, obras literarias, patentes y marcas. Los identificadores únicos permiten seguir la titularidad y el uso. Un módulo integra y analiza datos de ventas para la contabilidad y la toma de decisiones. Otro aplica aprendizaje automático para ajustar inventarios y costos.",
+        "La tokenización convierte derechos de propiedad intelectual en tokens que pueden representar cuotas de titularidad o derechos a percibir ingresos. Esto abre posibilidades de inversión y facilita ventas y licencias. Los contratos inteligentes pueden ejecutar obligaciones pactadas, distribuir ingresos y gestionar derechos. Un mecanismo de acreditación permite registrar los derechos, comprobar su uso y protegerlos contra usos indebidos. El estudio menciona el derecho de las personas autoras de obras de arte a percibir parte de los ingresos de reventas posteriores de sus pinturas, conforme a la legislación kazaja.",
+        "Las bases de datos abarcan clientes, plataformas comerciales, distribuidores, socios, proveedores y normativa. Los módulos financieros y contables automatizan la contabilidad y la gestión de almacenes. Los de procesos, publicidad y marca apoyan las operaciones internas y las campañas. Los módulos de seguros y pagos protegen inversiones y activos y simplifican transacciones, incluidas las efectuadas en monedas digitales.",
+        "El módulo de tokens y capital permite contabilizar y gestionar tokens y recursos financieros, agilizar inversiones y dar transparencia a los flujos. Una base centraliza la información de inversores externos y la interacción con autoridades para facilitar el cumplimiento. El módulo de emergencias facilita la respuesta a incidentes y crisis y contribuye a la continuidad de negocio y la protección de datos y activos. En conjunto, los elementos buscan proteger derechos, simplificar operaciones y ampliar las posibilidades de obtener ingresos de la propiedad intelectual."
+      ]
+    },
+    {
+      "title": "5. Conclusiones",
+      "paragraphs": [
+        "La identidad digital es un activo destacado en el análisis. Comprende características y atributos asociados a un objeto o sujeto que puede identificarse de forma unívoca. Las tecnologías digitales se utilizan en transacciones, interacciones y formas de presencia en internet. Las plataformas de los ecosistemas públicos y privados contienen datos sobre la ciudadanía, activos, divisas digitales, criptomonedas y personas relacionadas con hechos delictivos. La identidad digital requiere un uso seguro y responsable.",
+        "La titularidad sobre datos, información y activos digitales se relaciona con el control exclusivo en un registro y con sus correspondientes remedios jurídicos. Los derechos y obligaciones concretos dependen de cada interacción. Los autores reclaman métodos de identificación más precisos para que los usuarios conozcan qué activos se representan y piden revisar periódicamente la taxonomía al aparecer nuevas tecnologías.",
+        "Erradicar la pobreza, sostener el crecimiento y atender problemas sociales y ambientales exige apertura, transparencia y respeto de los derechos humanos. La transformación digital puede contribuir a que más personas participen en decisiones de interés social. El registro público y permanente de operaciones en cadena de bloques ayuda a identificar actuaciones desleales. Cuando los datos se guardan en una base descentralizada y se procesan en distintas jurisdicciones, se requiere regulación internacional coordinada."
+      ]
+    },
+    {
+      "title": "Financiación",
+      "paragraphs": [
+        "El Comité de Ciencia del Ministerio de Ciencia y Educación Superior de Kazajistán financió el estudio mediante la subvención BR21882302, «La sociedad kazaja ante la transformación digital: perspectivas y riesgos»."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Tabla 1. Clasificación de los activos digitales",
+      "headers": [
+        "Tipo de criterio",
+        "Categorías y ejemplos"
+      ],
+      "page": 9,
+      "rows": [
+        [
+          "Función o caso de uso",
+          "Monedas digitales, plataformas de cómputo e instrumentos financieros."
+        ],
+        [
+          "Estructura",
+          "Centralizada (control de una autoridad central) o descentralizada (sin control central)."
+        ],
+        [
+          "Ámbito de aplicación",
+          "Financiero (criptomonedas y monedas estables) o no financiero (contratos inteligentes e identidades digitales)."
+        ],
+        [
+          "Tecnología",
+          "Con cadena de bloques o sin cadena de bloques."
+        ],
+        [
+          "Función económica",
+          "Medio de cambio, reserva de valor o instrumento para contratar mediante contratos inteligentes."
+        ],
+        [
+          "Divisibilidad",
+          "Divisibles, como bitcoin y ether, que pueden dividirse en satoshis o wei. Indivisibles, como identificadores únicos (NFT) o determinadas participaciones en un activo íntegro."
+        ],
+        [
+          "Interoperabilidad",
+          "Interoperables (funcionan en distintas plataformas) o no interoperables (funcionan en una sola plataforma)."
+        ]
+      ]
+    },
+    {
+      "title": "Tabla 2. Tipos de contratos inteligentes",
+      "headers": [
+        "N.º",
+        "Tipo de contrato",
+        "Descripción"
+      ],
+      "page": 10,
+      "rows": [
+        [
+          "1",
+          "Contrato cuyo objeto es un token",
+          "Adquisición mediante un token de derechos en fondos de inversión."
+        ],
+        [
+          "2",
+          "Contrato cuyo objeto es una inversión",
+          "Inversión en línea."
+        ],
+        [
+          "3",
+          "Contrato de supervisión del transporte y del precio de los bienes",
+          "Seguimiento en línea y en tiempo real de la ejecución del transporte, cualquiera que sea el medio, y del precio de los bienes."
+        ],
+        [
+          "4",
+          "Contrato con NFT para supervisar el transporte y el precio de los bienes",
+          "Misma finalidad anterior, con empleo de tokens no fungibles para el seguimiento en tiempo real."
+        ]
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "[1] Schwartz J. Questions and answers with Stephen Hawking” // USA Today. 02.12.2014.",
+      "urls": [
+        "https://www.usatoday.com/story/tech/2014/12/02/stephen-hawking-intel-technology/18027597/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[2] Romanenko S.V. Digital fraud as a new method of criminal activity // Themis. No. 11. 2023. pp. 33- 37.",
+      "urls": [
+        "https://zanmedia.kz/wp-content/uploads/2023/11/%D0%A4%D0%B5%D0%BC%D0%B8%D0%B4%D0%B0-11-2023.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[3] Vasiliev A., Ibragimov Zh., Nasyrov R., Vasev I. The term “digital law” in doctrine and legal texts // Jurislinguistics. 2019. No. 11.",
+      "urls": [
+        "https://cyberleninka.ru/article/n/termin-tsifrovoe-pravo-v-doktrine-i-pravovyh-tekstah"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[4] Arkhipov V.V.Subjectivity as the main scientific problem of digital law: towards the formulation of a hypothesis // Legal World No. 04/2023. WITH. 14-18.",
+      "urls": [
+        "https://lawinfo.ru/articles/1907/subektnost-kak-osnovnaya-naucnaya-problema-cifrovogo-prava-k-postanovke-gipotezy"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[5] Kuznetsov P. U. Phenomena and legal fictions of the digital sphere // Journal Russian law: education, practice, science. 2019, No. 6. WITH. 72-81.",
+      "urls": [
+        "https://cyberleninka.ru/article/n/fenomeny-i-yuridicheskie-fiktsii-tsifrovoy-sfery"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[6] The concept of general regulation of the activities of groups of companies developing digital services based on one “ecosystem [text] / Ministry of Economic Development of the Russian Federation. - 2021, May.",
+      "urls": [
+        "https://www.economy.gov.ru/material/file/cb29a7d08290120645a871be41599850/koncepciya_21052021.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[7] Carlos M. Gonzalez “6 Questions with Michael Grieves on the Future of Digital Twins” - The American Society of Mechanical Engineers, Jan 5, 2021.",
+      "urls": [
+        "https://www.asme.org/topics-resources/content/6-question-with-michael-grieves-on-the-future-of-digital-twins"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[8] 2024 UN Development Program,“Digital Public Infrastructure (DPI)",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "[9] ASAP: A conceptual model for Digital Asset Platforms Working Paper No. WP/2024/019",
+      "urls": [
+        "https://www.imf.org/-/media/Files/Publications/WP/2024/English/wpiea2024019-print-pdf.ashx"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[10] Council of Europe Convention 108 + Convention for the protection of individuals with regard to the processing of personal data",
+      "urls": [
+        "https://www.europarl.europa.eu/meetdocs/2014_2019/plmrep/COMMITTEES/LIBE/DV/2018/09-10/Convention_108_EN.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[11] European Union Directive on Electronic Commerce (2000/31/EC)",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32000L0031"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[12] 2020 Strategy \"Shaping the Future of Europe\"",
+      "urls": [
+        "https://commission.europa.eu/system/files/2020-02/communication-shaping-europes-digital-future-feb2020_en_4.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[13] Digital Europe program",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/activities/work-programmes-digital"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[14] European Digital Innovation Hubs",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/activities/edihs"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[15] EU AI Act: first regulation on artificial intelligence, 14-06-2023",
+      "urls": [
+        "https://www.europarl.europa.eu/news/en/headlines/society/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[16] REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on harmonised rules on fair access to and use of data (Data Act)",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2022%3A68%3AFIN"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[17] EU Digital Services Act 2000/31/EC",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32022R2065"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[18] EU Digital Markets Act",
+      "urls": [
+        "http://data.europa.eu/eli/reg/2022/1925/oj"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[19] EU Declaration on Digital Rights and Principles (2023/K 23/01)",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:JOC_2023_023_R_0001"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[20] Markets in Crypto assets (MiCА)",
+      "urls": [
+        "https://data.consilium.europa.eu/doc/document/PE-54-2022-INIT/en/pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[21] European Digital Identity, An official website of the European Union",
+      "urls": [
+        "https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/europe-fit-digital-age/european-digital-identity_en"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[22] Framework for “Investment Contract” Analysis of Digital Assets// U.S. SECURITIES AND EXCHANGE COMMISSION",
+      "urls": [
+        "https://www.sec.gov/corpfin/framework-investment-contract-analysis-digital-assets"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[23] Federal Law of July 1, 2021 No. 236-FZ",
+      "urls": [
+        "http://www.kremlin.ru/acts/bank/46991"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[24] Vasilevskaya L. Yu. Token as a new object of civil rights: problems of legal qualification of digital law // Current problems of Russian law. 2019. No. 5 (102).",
+      "urls": [
+        "https://cyberleninka.ru/article/n/token-kak-novyy-obekt-grazhdanskih-prav-problemy-yuridicheskoy-kvalifikatsii-tsifrovogo-prava"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[25] Concept and types of digital assets / A. A. Navalny, E. V. Alekseeva. — Text: direct // New Legal Bulletin. — 2021. — No. 4 (28). — P. 10-12. —",
+      "urls": [
+        "https://moluch.ru/th/9/archive/194/6149/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[26] “On digital financial assets, digital currency and on amendments to certain legislative acts of the Russian Federation” // Federal Law of July 31, 2020 No. 259-FZ",
+      "urls": [
+        "http://publication.pravo.gov.ru/Document/View/0001202007310056"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[27] Central Bank of Russia, Digital financial assets and their operators",
+      "urls": [
+        "https://www.cbr.ru/finm_infrastructure/digital_oper/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[28] A short guide to Digital Financial Assets in Russia",
+      "urls": [
+        "https://vc.ru/money/734213-kratkiy-gid-po-cifrovym-finansovym-aktivam-v-rossii"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[29] Order of the Minister of Digital Development, Innovation and Aerospace Industry of the Republic of Kazakhstan dated June 1, 2023 No. 130/НК // On approval of the Rules for the provision of public services “Issue of permission to issue and circulate secured digital assets”",
+      "urls": [
+        "https://online.zakon.kz/Document/?doc_id=32946325"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[30] Law of the Republic of Kazakhstan // “On combating the legalization (laundering) of income, obtained by criminal means, and the financing of terrorism” (as amended and supplemented as of March 25, 2024)",
+      "urls": [
+        "https://online.zakon.kz/Document/?doc_id=30466908"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[31] CODE OF THE REPUBLIC OF KAZAKHSTAN ENTREPRENEURSHIP CODE OF THE REPUBLIC OF KAZAKHSTAN (as amended and supplemented as of April 19, 2024)",
+      "urls": [
+        "https://online.zakon.kz/Document/?doc_id=38259854"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[32] Law of the Republic of Kazakhstan dated February 6, 2023 No. 193-VII “On digital assets in the Republic of Kazakhstan”",
+      "urls": [
+        "https://online.zakon.kz/Document/?doc_id=33689356&pos=3;-106#pos=3;"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[33] On approval of the Rules for licensing activities for digital mining Order of the Minister of Digital Development, Innovation and Aerospace Industry of the Republic of Kazakhstan dated April 28, 2023 No. 169/НК. Registered with the Ministry of Justice of the Republic of Kazakhstan on May 4, 2023 No. 32431.",
+      "urls": [
+        "https://adilet.zan.kz/rus/docs/V2300032431"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[34] By Order of the Minister of Digital Development, Innovation and Aerospace Industry of the Republic of Kazakhstan dated April 11, 2023 No. 142/НК.",
+      "urls": [
+        "https://adilet.zan.kz/rus/docs/V2300033412"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[35] Astana International Financial Center (AIFC), “FinTech Rules” (AIFC Financial technology rules (fintech rules) AIFC rules NO. AFSA-F-PC-2019- 0001 (as amended on July 23, 2020, which came into force on July 23, 2020))",
+      "urls": [
+        "https://aifc.kz/files/legals/29/file/fintech_v3_afsa-f-pc-2019-0001_23.07.2020.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[36] OECD (2022), Crypto-Asset Reporting Framework and Amendments to the Common Reporting Standard, OECD, Paris,",
+      "urls": [
+        "https://www.oecd.org/tax/exchange-of-tax-information/crypto-asset-reporting-framework-and-amendments-tothe-common-reporting-standard.htm"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[37] A taxonomy for classifying digital assets // By Stacey Ferris, CPA, July 1, 2023",
+      "urls": [
+        "https://www.journalofaccountancy.com/issues/2023/jul/a-taxonomy-for-classifying-digital-assets.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[38] Digital Asset Taxonomy System (DATS) Methodology // December 2023 Global investment consulting company Wilshire Advisors LLC",
+      "urls": [
+        "https://assets.website-files.com/64fb375e1ab9b8856c8102ee/6570e0baec03ac1083944ea6_2023-Digital-Asset-Taxonomy-System-DATS%20Methodology%2012-2023.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[39] KATE GOLDMAN AND ARNAV KUMAR // A Taxonomy of Digital Assets // 2021 Milken Institute",
+      "urls": [
+        "https://milkeninstitute.org/sites/default/files/2021-10/A%20Taxonomy%20of%20Digital%20Assets.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[40] Kud AA // Comprehensive Classification of Virtual Assets // International Journal of Education and Science print ISSN: 2618-0553; online ISSN: 2618-0561; DOI: 10.26697/ijes // Published: 25.12.2021",
+      "urls": [
+        "https://culturehealth.org/ijes_archive/ijes.2021.3.6.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "[41] S.V. Romanenko // Issues of regulating legal relations in the sphere of production and circulation of digital assets, combating commercial fraud. // Bulletin of KazNU named after. Al- Farabi. ZAN series. No. 2 (106). 2023.",
+      "urls": [],
+      "lang": "en"
+    }
+  ]
+}

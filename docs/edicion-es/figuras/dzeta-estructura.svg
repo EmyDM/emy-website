@@ -1,0 +1,100 @@
+<svg width="593pt" height="410pt"
+ viewBox="0.00 0.00 593.28 410.28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 401.64)">
+<g id="node1" class="node">
+<title>g</title>
+<path fill="#e5f1e8" stroke="#006342" d="M273.5,-393C273.5,-393 102.5,-393 102.5,-393 96.5,-393 90.5,-387 90.5,-381 90.5,-381 90.5,-365 90.5,-365 90.5,-359 96.5,-353 102.5,-353 102.5,-353 273.5,-353 273.5,-353 279.5,-353 285.5,-359 285.5,-365 285.5,-365 285.5,-381 285.5,-381 285.5,-387 279.5,-393 273.5,-393"/>
+<text text-anchor="middle" x="188" y="-376.4" font-family="Arial" font-size="12.00">Grupo Dzeta, Compañía 5</text>
+<text text-anchor="middle" x="188" y="-363.4" font-family="Arial" font-size="12.00">Singapur, Dubái e Islas Vírgenes</text>
+</g>
+<g id="node2" class="node">
+<title>a</title>
+<path fill="#e5f1e8" stroke="#006342" d="M270.5,-320C270.5,-320 105.5,-320 105.5,-320 99.5,-320 93.5,-314 93.5,-308 93.5,-308 93.5,-292 93.5,-292 93.5,-286 99.5,-280 105.5,-280 105.5,-280 270.5,-280 270.5,-280 276.5,-280 282.5,-286 282.5,-292 282.5,-292 282.5,-308 282.5,-308 282.5,-314 276.5,-320 270.5,-320"/>
+<text text-anchor="middle" x="188" y="-303.4" font-family="Arial" font-size="12.00">Compañía 1</text>
+<text text-anchor="middle" x="188" y="-290.4" font-family="Arial" font-size="12.00">República de Corea · titular: TD</text>
+</g>
+<g id="edge1" class="edge">
+<title>g&#45;&gt;a</title>
+<path fill="none" stroke="#275142" d="M188,-352.97C188,-345.09 188,-335.82 188,-327.31"/>
+<polygon fill="#275142" stroke="#275142" points="190.52,-327.28 188,-320.08 185.48,-327.28 190.52,-327.28"/>
+</g>
+<g id="node4" class="node">
+<title>c</title>
+<path fill="#e5f1e8" stroke="#006342" d="M344.5,-247C344.5,-247 233.5,-247 233.5,-247 227.5,-247 221.5,-241 221.5,-235 221.5,-235 221.5,-223 221.5,-223 221.5,-217 227.5,-211 233.5,-211 233.5,-211 344.5,-211 344.5,-211 350.5,-211 356.5,-217 356.5,-223 356.5,-223 356.5,-235 356.5,-235 356.5,-241 350.5,-247 344.5,-247"/>
+<text text-anchor="middle" x="289" y="-225.9" font-family="Arial" font-size="12.00">Acuerdo entre TD y P</text>
+</g>
+<g id="edge3" class="edge">
+<title>a&#45;&gt;c</title>
+<path fill="none" stroke="#275142" d="M215.87,-279.96C228.93,-271.04 244.54,-260.37 257.98,-251.19"/>
+<polygon fill="#275142" stroke="#275142" points="259.46,-253.23 263.98,-247.09 256.62,-249.07 259.46,-253.23"/>
+</g>
+<g id="node3" class="node">
+<title>b</title>
+<path fill="#e5f1e8" stroke="#006342" d="M469.5,-320C469.5,-320 312.5,-320 312.5,-320 306.5,-320 300.5,-314 300.5,-308 300.5,-308 300.5,-292 300.5,-292 300.5,-286 306.5,-280 312.5,-280 312.5,-280 469.5,-280 469.5,-280 475.5,-280 481.5,-286 481.5,-292 481.5,-292 481.5,-308 481.5,-308 481.5,-314 475.5,-320 469.5,-320"/>
+<text text-anchor="middle" x="391" y="-303.4" font-family="Arial" font-size="12.00">Compañía 2</text>
+<text text-anchor="middle" x="391" y="-290.4" font-family="Arial" font-size="12.00">República de Corea · titular: P</text>
+</g>
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#275142" d="M362.86,-279.96C349.66,-271.04 333.9,-260.37 320.33,-251.19"/>
+<polygon fill="#275142" stroke="#275142" points="321.64,-249.04 314.26,-247.09 318.82,-253.21 321.64,-249.04"/>
+</g>
+<g id="node5" class="node">
+<title>d</title>
+<path fill="#e5f1e8" stroke="#006342" d="M272.5,-178C272.5,-178 89.5,-178 89.5,-178 83.5,-178 77.5,-172 77.5,-166 77.5,-166 77.5,-150 77.5,-150 77.5,-144 83.5,-138 89.5,-138 89.5,-138 272.5,-138 272.5,-138 278.5,-138 284.5,-144 284.5,-150 284.5,-150 284.5,-166 284.5,-166 284.5,-172 278.5,-178 272.5,-178"/>
+<text text-anchor="middle" x="181" y="-161.4" font-family="Arial" font-size="12.00">Compañía 3 · Kazajistán</text>
+<text text-anchor="middle" x="181" y="-148.4" font-family="Arial" font-size="12.00">D: fundador y director · U: fundador</text>
+</g>
+<g id="edge4" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#275142" d="M262.3,-210.94C248.64,-202.21 231.81,-191.46 217.01,-182.01"/>
+<polygon fill="#275142" stroke="#275142" points="218.24,-179.8 210.81,-178.05 215.52,-184.05 218.24,-179.8"/>
+</g>
+<g id="node6" class="node">
+<title>e</title>
+<path fill="#e5f1e8" stroke="#006342" d="M499,-178C499,-178 335,-178 335,-178 329,-178 323,-172 323,-166 323,-166 323,-150 323,-150 323,-144 329,-138 335,-138 335,-138 499,-138 499,-138 505,-138 511,-144 511,-150 511,-150 511,-166 511,-166 511,-172 505,-178 499,-178"/>
+<text text-anchor="middle" x="417" y="-161.4" font-family="Arial" font-size="12.00">Compañía 4 · Kazajistán, AIFC</text>
+<text text-anchor="middle" x="417" y="-148.4" font-family="Arial" font-size="12.00">TD y P: fundadores · D: director</text>
+</g>
+<g id="edge5" class="edge">
+<title>c&#45;&gt;e</title>
+<path fill="none" stroke="#275142" d="M320.64,-210.94C337.12,-202.06 357.49,-191.08 375.25,-181.5"/>
+<polygon fill="#275142" stroke="#275142" points="376.52,-183.68 381.67,-178.05 374.13,-179.25 376.52,-183.68"/>
+</g>
+<g id="node7" class="node">
+<title>f</title>
+<path fill="#e5f1e8" stroke="#006342" d="M270,-105C270,-105 12,-105 12,-105 6,-105 0,-99 0,-93 0,-93 0,-81 0,-81 0,-75 6,-69 12,-69 12,-69 270,-69 270,-69 276,-69 282,-75 282,-81 282,-81 282,-93 282,-93 282,-99 276,-105 270,-105"/>
+<text text-anchor="middle" x="141" y="-83.9" font-family="Arial" font-size="12.00">Depositantes de Kazajistán, la CEI y otros países</text>
+</g>
+<g id="edge6" class="edge">
+<title>d&#45;&gt;f</title>
+<path fill="none" stroke="#275142" d="M169.86,-137.78C165.14,-129.64 159.6,-120.09 154.65,-111.54"/>
+<polygon fill="#275142" stroke="#275142" points="156.78,-110.2 150.99,-105.23 152.42,-112.73 156.78,-110.2"/>
+</g>
+<g id="node8" class="node">
+<title>h</title>
+<path fill="#e5f1e8" stroke="#006342" d="M564,-105C564,-105 312,-105 312,-105 306,-105 300,-99 300,-93 300,-93 300,-81 300,-81 300,-75 306,-69 312,-69 312,-69 564,-69 564,-69 570,-69 576,-75 576,-81 576,-81 576,-93 576,-93 576,-99 570,-105 564,-105"/>
+<text text-anchor="middle" x="438" y="-83.9" font-family="Arial" font-size="12.00">Plataforma de criptomonedas · Kazajistán, AIFC</text>
+</g>
+<g id="edge7" class="edge">
+<title>e&#45;&gt;h</title>
+<path fill="none" stroke="#275142" d="M422.85,-137.78C425.25,-129.88 428.06,-120.65 430.61,-112.29"/>
+<polygon fill="#275142" stroke="#275142" points="433.07,-112.86 432.75,-105.23 428.25,-111.39 433.07,-112.86"/>
+</g>
+<g id="node9" class="node">
+<title>i</title>
+<path fill="#e5f1e8" stroke="#006342" d="M418,-36C418,-36 160,-36 160,-36 154,-36 148,-30 148,-24 148,-24 148,-12 148,-12 148,-6 154,0 160,0 160,0 418,0 418,0 424,0 430,-6 430,-12 430,-12 430,-24 430,-24 430,-30 424,-36 418,-36"/>
+<text text-anchor="middle" x="289" y="-14.9" font-family="Arial" font-size="12.00">Depositantes de Kazajistán, la CEI y otros países</text>
+</g>
+<g id="edge9" class="edge">
+<title>f&#45;&gt;i</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M178.73,-68.92C198.82,-59.82 223.65,-48.58 244.66,-39.07"/>
+<polygon fill="#275142" stroke="#275142" points="245.82,-41.31 251.34,-36.05 243.74,-36.72 245.82,-41.31"/>
+</g>
+<g id="edge8" class="edge">
+<title>h&#45;&gt;i</title>
+<path fill="none" stroke="#275142" d="M400.02,-68.92C379.79,-59.82 354.79,-48.58 333.64,-39.07"/>
+<polygon fill="#275142" stroke="#275142" points="334.52,-36.7 326.92,-36.05 332.45,-41.3 334.52,-36.7"/>
+</g>
+</g>
+</svg>

@@ -1,8 +1,9 @@
+import { pageAlternates } from '@/lib/site-languages';
 import BlockPhoto from "@/components/block-photo";
 import type { Metadata } from "next";
 import Link from "@/components/site-link";
 import { V2Header, V2Footer } from "../v2/chrome";
-export const metadata: Metadata = {title: "Svetlana Romanenko \u2014 author of EMY",description: "Svetlana Romanenko, author of EMY: education, professional experience, digital law and research commercialisation.",openGraph: { title: "Svetlana Romanenko \u2014 author of EMY", images: [{ url: "/images/svetlana-romanenko-portrait.jpg", width: 1536, height: 1536, alt: "Svetlana Romanenko" }] },alternates:{canonical:"/en/author",languages:{ru:"/author",en:"/en/author",kk:"/kk/author"}}};
+export const metadata: Metadata = {title: "Svetlana Romanenko \u2014 author of EMY",description: "Svetlana Romanenko, author of EMY: education, professional experience, digital law and research commercialisation.",openGraph: { title: "Svetlana Romanenko \u2014 author of EMY", images: [{ url: "/images/svetlana-romanenko-portrait.jpg", width: 1536, height: 1536, alt: "Svetlana Romanenko" }] },alternates: pageAlternates("/en/author")};
 export default function AuthorPage() {
     return <><V2Header /><main>
     <section className="v2-subhero photo-author-hero"><div className="wrap author-profile"><div className="author-intro"><div className="eyebrow">{"Author of EMY"}</div><h1>{"Svetlana Vladimirovna Romanenko"}</h1><p className="lead">{"Author of EMY, researcher and specialist in finance, auditing, risk management and digital law."}</p><p className="author-credentials">{"Master of Laws \u00B7 Economist and accountant"}</p><div className="author-actions"><Link className="btn" href="/en/research/publications">{"Academic publications"}</Link><a className="btn ghost" href="https://orcid.org/0009-0003-4585-2653" target="_blank" rel="noopener noreferrer">ORCID ↗</a></div></div><figure className="author-portrait"><img src="/images/svetlana-romanenko-portrait.jpg" width="1536" height="1536" alt="Svetlana Vladimirovna Romanenko — author of EMY" fetchPriority="high"/></figure></div></section>

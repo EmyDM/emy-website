@@ -1,0 +1,756 @@
+{
+  "file": "02_International_financial_architecture_2023.pdf",
+  "author": "Svetlana Vladimirovna Romanenko",
+  "affiliation": "Academia Jurídica Euroasiática D. A. Kunaev, Almaty, Kazajistán.",
+  "authorProfile": "https://orcid.org/0000-0002-0946-1669",
+  "section": "Artículo de investigación",
+  "context": "Edición en español de Copernicus Political and Legal Studies, vol. 2, n.º 2, junio de 2023, pp. 7–21. Las fechas, cifras y referencias jurídicas corresponden al estudio original y a su período de análisis.",
+  "classification": "ISSN 2720-6998",
+  "keywords": [
+    "cadena de bloques",
+    "sistema financiero descentralizado",
+    "arquitectura financiera internacional",
+    "metaverso",
+    "criptomoneda",
+    "fraude comercial",
+    "token",
+    "delincuencia organizada transnacional",
+    "activos digitales",
+    "transformación digital"
+  ],
+  "sections": [
+    {
+      "title": "Resumen",
+      "paragraphs": [
+        "La inteligencia artificial, el internet de las cosas, la computación en la nube, las tecnologías inmersivas y el análisis de datos han propiciado la transformación digital de las relaciones sociales. Estas tecnologías permiten concebir un metaverso que amplíe el acceso a la comunicación, el aprendizaje, el trabajo, los negocios, la inversión y la creación.",
+        "El artículo analiza el marco jurídico e institucional de la arquitectura financiera internacional en el contexto de la transformación digital. Examina los mecanismos de regulación y las tendencias de los sistemas jurídicos y financieros de la Unión Europea y de Polonia. A partir de casos de fraude comercial con activos digitales, estudia las consecuencias para el sistema financiero tradicional.",
+        "En el entorno virtual, el mercado de capitales rebasa las fronteras y las jurisdicciones. Los operadores utilizan información falsa o poco fiable para manipular a otros participantes. El sistema financiero tradicional pierde parte del control que ejercía, en particular al convertir dinero fiduciario en activos digitales. La autora plantea que las finanzas descentralizadas articuladas mediante criptomonedas podrían sustituir al sistema de Bretton Woods. La cadena de bloques ofrece, en su expresión, «una tecnología de máxima honestidad» en la transmisión de datos. La sociedad debe atender a criterios éticos, sociales, morales y ambientales al incorporar la información de origen. La eficacia de la regulación digital exige que las legislaciones nacionales incorporen los reglamentos, reglas y recomendaciones de los organismos internacionales. Un principio común de regulación contribuiría a un orden más justo y a un desarrollo sostenible."
+      ]
+    },
+    {
+      "title": "Introducción",
+      "paragraphs": [
+        "El progreso tecnológico abre nuevas posibilidades de interacción, confianza institucional, almacenamiento de información y transacciones financieras. La inteligencia artificial, el internet de las cosas, la computación en la nube, las tecnologías inmersivas, el análisis de datos y las aplicaciones móviles han hecho posible transformar la arquitectura financiera mundial. También cambian las relaciones políticas, económicas, sociales y tecnológicas, con consecuencias legislativas, éticas, morales y ambientales. La realidad virtual amplía el acceso a información para el trabajo, la comunicación, el aprendizaje, los negocios y la creación. Las tecnologías inmersivas permiten configurar espacios tridimensionales descentralizados, agrupados bajo el concepto de metaverso.",
+        "El rápido cambio tecnológico obliga a desarrollar y perfeccionar las normas sobre identidad, propiedad, monedas y activos digitales. La noción de activo digital abarca bienes intangibles en formato digital. Incluye videos, música e imágenes, cuentas de correo electrónico, dominios y tokens criptográficos, entre ellos los no fungibles (NFT) y criptomonedas como bitcoin o ether, así como monedas digitales de bancos centrales, como el yuan digital, y acciones electrónicas.",
+        "Las plataformas centralizadas y otros servicios permiten convertir criptomonedas en dinero fiduciario. La emisión de tokens mediante ofertas iniciales de monedas (ICO) u ofertas de tokens de valores (STO) ofrece vías de financiación alternativas. Estos proyectos se apoyan en redes descentralizadas y cadenas de bloques. La autora prevé que estas permitan vincular registros nacionales en un registro común, con igualdad de oportunidades de acceso, titularidad, participación y desarrollo. En el modelo que describe, cada bloque se protege criptográficamente, lleva una marca de tiempo y conserva su integridad. La red actualiza sus copias distribuidas. Un registro común reduciría la necesidad de intermediarios en transacciones o acuerdos jurídicos. Una aplicación posible sería una cadena mundial de valor que abarcara la producción, la entrega, la comprobación de autenticidad y calidad, y la automatización de controles jurídicos. La autora considera que el sector financiero debe reconocer el alcance de estas innovaciones y formular una estrategia normativa que responda a ellas.",
+        "Los desastres humanitarios y los conflictos armados también ponen de manifiesto las limitaciones del sistema político y económico tradicional. La crisis mundial de 2008 cuestionó la eficacia del sistema financiero. Según el Global Wealth Report de Credit Suisse de 2015, la crisis redujo la proporción de la riqueza mundial en manos de la clase media. En 2023, 1.200 millones de personas vivían en pobreza multidimensional, sin acceso suficiente a alimentación, vivienda, electricidad, agua potable, atención médica o educación (Índice mundial de pobreza multidimensional, 2023). En la cumbre de París del 22 de junio de 2023, el secretario general de la ONU, António Guterres, advirtió que 52 países estaban en impago o peligrosamente cerca, y que decenas más corrían el mismo riesgo. Para la autora, el diagnóstico exige una respuesta internacional coordinada.",
+        "La pandemia de COVID-19 sometió a la comunidad mundial a un aislamiento sin precedentes y, en la descripción del original, a una amenaza para la supervivencia colectiva. Con la pérdida de los medios tradicionales de interacción se expandieron las actividades virtuales. Las administraciones emplearon tecnologías digitales para prestar asistencia social y focalizada. Aparecieron oportunidades de negocio y las transacciones financieras migraron a medios en línea. La pandemia también agravó la desigualdad digital y planteó problemas de regulación.",
+        "En la reunión de primavera del Fondo Monetario Internacional y el Banco Mundial del 13 de abril de 2023, la vicesecretaria general de la ONU, Amina Mohammed, señaló que las dificultades evidenciaban una arquitectura financiera concebida para un mundo que ya no existe y pidió cambiar de rumbo y construir un nuevo sistema de Bretton Woods. El artículo interpreta ese llamamiento como la necesidad de replantear la regulación internacional. La erradicación de la pobreza, el crecimiento económico y la atención a los problemas sociales y ambientales orientan los Objetivos de Desarrollo Sostenible (ODS). La transformación digital de la arquitectura financiera podría aportar una infraestructura de acceso universal a la justicia mediante instituciones eficaces, responsables y participativas en todos los niveles.",
+        "La arquitectura financiera mundial comprende las leyes, normas, reglas e instituciones que organizan la constitución, distribución y uso de fondos entre Estados, empresas, entidades financieras y particulares (Nuestra Agenda Común, informe de política n.º 6, 2023). Se funda en acuerdos internacionales y normas nacionales que establecen principios comunes de desarrollo sostenible. La estabilidad depende de estándares internacionales de evaluación y supervisión bancaria y financiera.",
+        "Entre los organismos centrales se encuentran el Fondo Monetario Internacional (FMI), la Organización Mundial del Comercio (OMC), el Banco de Pagos Internacionales (BPI) y el Banco Internacional de Reconstrucción y Fomento (BIRF). El Convenio Constitutivo del FMI prevé evaluaciones periódicas de las economías y las finanzas de los miembros. Contempla políticas cambiarias, gestión de deuda, supervisión, recursos del Fondo y asistencia financiera para países con dificultades de solvencia. Los derechos especiales de giro (DEG) sirven para ajustar la balanza de pagos, atender déficits, reforzar reservas y liquidar préstamos del FMI. Son un activo internacional de reserva que devenga intereses, creado en 1969 para complementar las reservas de los países miembros.",
+        "Las uniones políticas y económicas también intervienen en esta regulación. La Unión Europea (UE), integrada por 27 Estados, entre ellos Polonia, se apoya en la integración económica, el mercado único y la libre circulación de capitales, pagos y transferencias. El Sistema Monetario Europeo (SME) se estableció para coordinar las políticas económicas y financieras y reducir las fluctuaciones monetarias, según las fuentes europeas citadas.",
+        "La autora distingue tres niveles de fuentes del derecho de la UE. El derecho primario comprende los tratados constitutivos, de máxima autoridad jurídica, y el texto señala los trabajos hacia una constitución común. El derecho derivado reúne los actos de las instituciones y otros instrumentos adoptados en virtud de los tratados. La autora incluye las resoluciones del Tribunal de Justicia y otros órganos judiciales en una tercera categoría empleada como jurisprudencia (Fichas temáticas sobre la Unión Europea, 2023).",
+        "Para proteger a usuarios e inversores, la UE desarrolla un marco jurídico y una infraestructura para la circulación y el uso de tecnologías y activos digitales. El Convenio 108 de 1981 establece reglas de protección de los datos personales en el entorno de las tecnologías de la información y la comunicación. La Directiva 2000/31/CE reconoce derechos y obligaciones en materia de comercio electrónico. La estrategia de 2020 para configurar el futuro digital de Europa identifica tres ejes: tecnología al servicio de las personas, una economía digital competitiva y una sociedad abierta, democrática y sostenible. En 2021 se aprobó el Programa Europa Digital. El artículo vincula su despliegue con los centros europeos de innovación digital (EDIH), la Enterprise Europe Network (EEN) y el ecosistema de InvestEU.",
+        "La propuesta europea en materia de inteligencia artificial se presentó en abril de 2021. Establecía reglas armonizadas y un enfoque transversal para los sistemas y sus operadores, con el fin de mitigar riesgos. El artículo recoge los requisitos de transparencia y las restricciones discutidas en 2023 sobre detección de emociones, clasificación biométrica, manipulación de imágenes y monitorización mediante sonido o video. Examina también la Ley de Gobernanza de Datos, que sitúa en junio de 2022, y las leyes de Servicios Digitales y de Mercados Digitales, que sitúa en noviembre de 2022. En conjunto, observa un esfuerzo por delimitar el uso de la tecnología y favorecer la transparencia y los criterios éticos.",
+        "El 15 de diciembre de 2022 la UE adoptó la Declaración Europea sobre los Derechos y Principios Digitales (2023/C 23/01). Entre sus principios figuran la protección de datos, la igualdad de trato, la neutralidad tecnológica y de la red y la inclusión. El artículo señala el 20 de abril de 2023 como fecha de aprobación del marco de supervisión y protección de los consumidores en los mercados de criptoactivos (MiCA). En los ámbitos de aplicación del derecho de la UE, la autora subraya su primacía frente al derecho nacional, sin perjuicio de la existencia de ordenamientos y jurisdicciones propios de los Estados miembros.",
+        "Polonia firmó el Tratado de Adhesión en abril de 2003, celebró un referéndum en junio e ingresó en la UE el 1 de mayo de 2004. Los inversores obtuvieron acceso al mercado único, que el original cifra en 500 millones de consumidores. La Constitución polaca, aprobada por referéndum el 25 de mayo de 1997, garantiza la libertad de actividad económica y exige una base legal para limitarla. La Ley de Presupuestos de 15 de diciembre de 2022 regula la formación y ejecución del presupuesto de 2023. La Ley de Impuestos y Tasas Locales de 12 de enero de 1991 forma parte del sistema tributario. El artículo cita la Ley de 1 de diciembre de 2022 sobre el Sistema de Información Financiera en el marco de las instituciones financieras, y la Ley Concursal de 28 de febrero de 2003 en relación con personas físicas y jurídicas.",
+        "La legislación bancaria y la Ley del Banco Nacional de Polonia establecen las bases del sistema. En abril de 2023, junto al banco central operaban 30 bancos comerciales y 492 cooperativos (Comisión de Supervisión Financiera de Polonia, 2023). La pertenencia a la OCDE facilita, según el artículo, el establecimiento de sucursales extranjeras. La Constitución y las leyes de 29 de agosto de 1997 sobre el Banco Nacional de Polonia y sobre la actividad bancaria fijan las funciones del banco central. La función fundamental señalada es promover la estabilidad financiera. Los bancos comerciales procuran beneficios y crecimiento sostenible. Los cooperativos surgieron para combatir la pobreza y asumir responsabilidades sociales, y se rigen por el derecho bancario y cooperativo. El estudio refiere el 1 de enero de 2008 al examinar la Ley de 7 de diciembre de 2000 sobre bancos cooperativos, sus asociaciones y bancos de agrupación.",
+        "La Bolsa de Varsovia (WSE) es una de las mayores de Europa central y oriental. Su mercado NewConnect se creó el 30 de agosto de 2007 para empresas jóvenes y en crecimiento, en particular las tecnológicas. La Ley de Supervisión del Mercado Financiero de 21 de julio de 2006 encomienda el control de los bancos y del mercado de valores a la Comisión Polaca de Supervisión Financiera (KNF). Según el artículo, la Comisión responde ante la Comisión Europea en el ámbito del mercado de capitales regulado. Su cometido es favorecer un mercado estable, seguro, transparente y operativo, preservar la confidencialidad de las transacciones y proteger los intereses de sus participantes. El estudio indica que la presidencia de la KNF puede intervenir en determinados procesos civiles relacionados con valores, banca, pensiones y seguros. El ordenamiento contiene además normas sobre mercados financieros, arrendamiento financiero e inversiones.",
+        "Como Estado miembro, Polonia regula los activos digitales mediante disposiciones nacionales y de la UE. El artículo sitúa en 2018 la incorporación de los conceptos de «moneda digital» y «proveedor de servicios relacionados con moneda digital» en la legislación sobre transferencias electrónicas y cita la Ley de Servicios de Pago de 19 de agosto de 2011. También describe el requisito de autorización para efectuar operaciones con criptomonedas en el marco que analiza.",
+        "La transformación digital es uno de los cinco ejes del Plan Nacional de Recuperación y Resiliencia polaco aprobado por la UE en junio de 2022. El artículo cifra en 3.400 millones de dólares la asignación digital. El Ministerio de Digitalización aspira a mejorar la vida de las personas con estas herramientas. Para ello se necesitan infraestructura, contenidos web, servicios electrónicos y competencias digitales. Google, Amazon y Microsoft ya habían abierto oficinas regionales para reducir los retrasos en el tratamiento de datos de empresas de Polonia y de Europa central y oriental. El texto señala la revisión en curso de más de cincuenta normas sobre ciberseguridad, privacidad electrónica, comercio electrónico, innovación, internet, telecomunicaciones, propiedad intelectual y gestión de datos.",
+        "La autora considera que las normas de la UE y Polonia contribuyen a configurar la arquitectura financiera mundial, aunque aún no aseguran su sostenibilidad ni eficacia. La siguiente etapa sería la descentralización del mercado financiero internacional. Los gobiernos y las organizaciones internacionales deberían coordinar la regulación de las tecnologías para proteger a los operadores y la estabilidad del mercado.",
+        "Los nuevos activos digitales han ampliado el acceso a instrumentos financieros a menudo complejos y poco intuitivos. La posibilidad de obtener rendimientos elevados convive con nuevas formas de abuso y fraude. Algunos sistemas descentralizados de pago prescinden de intermediarios profesionales y de parte del control regulatorio. Los reguladores de los mercados de capitales y los bancos centrales de la UE advierten de que la depreciación de un activo y la pérdida del capital forman parte del riesgo empresarial.",
+        "Según la Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC), el blanqueo en moneda fiduciaria se sitúa entre 800.000 millones y dos billones de dólares al año, entre el 2 % y el 5 % del PIB mundial. Afecta tanto a la arquitectura financiera internacional como a la estabilidad de los sistemas nacionales. El informe anual citado de la unidad de investigación penal del Servicio de Impuestos Internos de Estados Unidos (IRS-CI) cifra en 7.000 millones de dólares los activos digitales de origen delictivo incautados, el doble del importe de 2021.",
+        "Los inversores pueden verse expuestos a proyectos involucrados en el blanqueo transnacional. El Grupo de Acción Financiera Internacional (GAFI) recomienda registrar o autorizar a los proveedores de servicios de activos virtuales, identificar a los clientes (KYC) y socios comerciales (KYB), y vigilar las transacciones. Las plataformas deben proporcionar información y colaborar con las autoridades competentes en investigaciones sobre operaciones o incidentes sospechosos. El estudio destaca la importancia de cumplir los estándares contra el blanqueo de capitales y la financiación del terrorismo (AML/CFT), incluidas las declaraciones aplicables al cruzar fronteras. El GAFI revisa sus recomendaciones ante nuevas amenazas. Según los datos que cita el artículo, en abril de 2023 solo 16 de los 150 países consultados y comprometidos con sus estándares habían aplicado el estándar sobre activos virtuales. Cada país determina cómo incorporarlos a su legislación.",
+        "Las lagunas normativas de numerosos países han favorecido proyectos fraudulentos con tecnologías nuevas, criptomonedas y NFT. Para examinarlos, la autora revisó fuentes de prensa y la información disponible de reguladores, supervisores y autoridades de investigación penal.",
+        "La cadena de bloques facilita la identificación de operaciones sospechosas gracias al registro público y persistente de las transacciones. Las conversiones a dinero fiduciario se realizan mediante plataformas centralizadas, mercados entre particulares y otros servicios. Después de la conversión, el proveedor puede ser el único que sepa a qué cuentas se transfirió el dinero fiduciario o a quién se entregó el efectivo. Para reconstruir el resto del recorrido se requieren métodos tradicionales de investigación financiera. Las organizaciones delictivas aprovechan los servicios de conversión con controles de diligencia debida insuficientes.",
+        "El artículo examina OneEcosystem, proyecto que anunciaba una modalidad de «minería» independiente. Sus promotores sostenían que, a diferencia de las monedas emitidas por los gobiernos, OneCoin tenía una oferta limitada a 120.000 millones de unidades. Presentaban esa limitación como argumento para describirla como una de las mayores monedas de reserva. También afirmaban que su valor dependía de la oferta y la demanda, al margen de un Estado o banco central, y que permitiría pagar y transferir fondos en cualquier país (ONECOIN–Onelife). La autora interpreta OneEcosystem como un cambio de marca posterior a la apertura de investigaciones penales sobre OneCoin y OneLife.",
+        "Las marcas pertenecían a un grupo creado en 2014 que incluía OneCoin Ltd., OnePayments Ltd. y OneNetwork Services Ltd. Su fundadora, Ruja Ignatova, afirmaba haber levantado una empresa de mil millones de euros presente en más de 190 países y seis continentes, con ambiciones que iban más allá de la criptomoneda. Entre octubre de 2014 y diciembre de 2016, la publicación cifra las ventas de OneCoin en 4.037 millones de euros. El precio del token subió de 0,50 a 29,95 euros, según las fuentes citadas.",
+        "El portal OneCoin y la plataforma OneLife se presentaban como un ecosistema de herramientas sociales que daba acceso a la formación en línea de OneAcademy. Se anunciaban alternativas de pago y formación financiera accesible en todo el mundo. El paquete introductorio ofrecía información básica y el libro Piense y hágase rico sin costo. Había siete niveles de paquetes de formación, con precios de 110 a 118.000 euros. Las ventas se realizaban a través de una red de comercialización multinivel, OneLife. Su distribuidor general, Karl Sebastian Greenwood, percibía unos 20 millones de euros al mes, según las fuentes citadas. Los inscritos podían incorporar a otros participantes y recibir una comisión.",
+        "Personas de distintos países depositaban dinero para adquirir paquetes que daban derecho a un número determinado de OneCoin. Las operaciones se realizaban desde cuentas personales, y One Coin Limited efectuaba las operaciones que presentaba como minería. OneCoin carecía de un mercado externo. La plataforma de negociación prevista nunca llegó a operar y la fundadora desapareció. Los miembros comenzaron a denunciar presuntos fraudes de los representantes del grupo.",
+        "Desde 2017, las autoridades de investigación de diversos países confiscaron servidores, documentos y otras pruebas. Pese a ello, el proyecto siguió operando. Reguladores de Bulgaria, Hungría, Tailandia, Austria, el Reino Unido, Italia, Kazajistán, Belice, Vietnam, Alemania y otros países advirtieron de la ilegalidad de las actividades o prohibieron la circulación de OneCoin. Ante esos avisos, el grupo cerraba sus operaciones locales y se desplazaba a otras jurisdicciones.",
+        "El artículo sitúa el 12 de octubre de 2017 la declaración del carácter fraudulento del proyecto por el Tribunal Federal del Distrito Sur de Nueva York. La investigación fue llevada a cabo por el IRS-CI y el FBI. Se emitió una orden federal de detención contra Ignatova. A la fecha del artículo figuraba en las listas de búsqueda del FBI y Europol. La autora añade que en 2012 ya tenía antecedentes por fraude.",
+        "La Policía Real de Tailandia detuvo a Greenwood en julio de 2018 en Samui. En octubre fue extraditado a Estados Unidos. Se declaró culpable de fraude electrónico y blanqueo en concierto con otras personas. Según la causa que cita la autora, la pena máxima para el delito señalado era de 20 años de prisión, con medidas de decomiso en virtud del título 18, secciones 981 y 982, el título 21, sección 853, y el título 28, sección 2461, del Código de Estados Unidos. En la fecha analizada permanecía detenido y estaba pendiente de sentencia.",
+        "También fueron detenidos otros directivos. El artículo sitúa la detención de Konstantin Ignatov en el aeropuerto internacional de Los Ángeles el 6 de marzo de 2020, conforme a la fecha que consigna el original. Irina Dilkinska, antigua responsable jurídica y de cumplimiento, fue extraditada de Bulgaria a Estados Unidos. La autora indica que los cargos podían conllevar en conjunto hasta 40 años de prisión.",
+        "Las empresas presentaban su actividad como venta de materiales formativos sobre criptomonedas y sus transacciones, sin asumir obligaciones financieras frente a los participantes de OneCoin. En opinión de la autora, la falta de información sobre la naturaleza del supuesto instrumento dificultaba encuadrar sus operaciones en la regulación financiera, aunque los hechos se calificaran como fraude comercial. La autora sostiene que en caso de insolvencia los inversores europeos quedarían fuera del fondo de compensación. Al hacerlo, el original cita la Directiva 2014/49/UE. Los servicios de cambio con controles débiles atraen fondos de origen delictivo. Las pirámides pueden ocultar el interés de sus responsables tras la captación de numerosos inversores en varios países mediante promesas de rentabilidad extraordinaria.",
+        "El decomiso de bienes y fondos de origen delictivo es una vía para restituir pérdidas. La facilidad para trasladar activos de una jurisdicción a otra complica la investigación. La autora describe transacciones simuladas que pueden obstaculizar la recuperación. En Sofía, OneProperty compró un inmueble en el centro. La sociedad había sido fundada por Risk Ltd., representada por Ruja Ignatova. El inmueble pasó a la gestora Pergaon, filial de Artefix, de la madre de Ignatova, y en 2017 figuró una venta simulada a un tercero desconocido. En el análisis, la protección del adquirente de buena fe limita el decomiso.",
+        "Numerosos ordenamientos obligan a identificar públicamente la propiedad y sus titulares reales. Según el artículo, las sociedades de OneCoin no facilitaron esa información y presentaron estados financieros sin datos sobre su actividad. Los representantes del grupo pueden responder por las pérdidas si se acredita su participación. La supervisión financiera alemana ordenó a IMS International Marketing Services GmbH devolver fondos a inversores y decretó la inmovilización de 29 millones de euros. Por la compañía habían pasado más de 300 millones de euros, pero solo pudo inmovilizarse parte del saldo.",
+        "Además de crear activos fraudulentos, algunos operadores emplean prácticas desleales al negociarlos. El estudio analiza a Next Trade Ltd., registrada en Vanuatu, que promovía operaciones en divisas a través de Aspen Holding y Olympus Markets con unos 260 pares. En medios digitales y redes sociales prometía estrategias personalizadas de alta rentabilidad en poco tiempo. Anunciaba diferenciales menores que los de la competencia y un apalancamiento que permitía abrir posiciones elevadas con poco capital. Olympus Webtrader y la aplicación Olympus Markets para Android se ofrecían para operar las 24 horas.",
+        "A los interesados se les pedían datos personales y de contacto. Un supuesto asesor los contactaba para abrir una cuenta individual, con verificación mediante copias del pasaporte y de la tarjeta bancaria. Se exigía un mínimo de 250 dólares para ingresar. Los pagos se dirigían a cuentas de terceros o a billeteras sin identificar. A quienes carecían de fondos se les recomendaba recurrir al crédito bancario o al microcrédito. También se ofrecían consultas de analistas de inversión por 1.700 euros (Horbaczewski, 2021). Los consultores afirmaban enseñar a operar en la plataforma mediante AnyDesk o TeamViewer. Las llamadas procedían de números de Sudáfrica, Luxemburgo, el Reino Unido, Malasia, Australia y Rusia, entre otros lugares.",
+        "El estudio indica que la negociación solo se realizaba en Aspen Holding y Olympus Markets. Después de las primeras operaciones con ganancias, los clientes tendían a aumentar sus depósitos. Cuando intentaban retirar fondos, se les pedían anticipos por impuestos o se demoraba el trámite al remitirlos a otros empleados y entidades que exigían nuevas verificaciones y pagos. Las cuentas terminaban en cero por supuestas operaciones deficitarias. La atención al cliente no explicaba la pérdida o dejaba de responder. Los inversores se quedaban sin acceso a su cuenta y sin una vía de retiro.",
+        "Por su registro en Vanuatu, la actividad de inversión de Next Trade Ltd. estaba sujeta a autorización de la Comisión de Servicios Financieros de Vanuatu. La falta de certificado y de un contrato accesible a los clientes motivó actuaciones de organismos de otros países. La Autoridad Monetaria de Singapur alertó en 2018, y la Organización Internacional de Comisiones de Valores (IOSCO) lo hizo en 2019. La Comisión Australiana de Valores e Inversiones (ASIC) advirtió que la entidad carecía de licencia de servicios financieros o de crédito válida. Desde el 1 de junio de 2021 el Banco de Rusia incluía a Next Trade Ltd. en su lista de operadores que actuaban como intermediarios financieros ilegales.",
+        "El artículo estima en más de 200 las víctimas en Polonia y en varios millones de eslotis el daño. Olympus Markets y Aspen Holding operaban sin registrar una persona jurídica en el país. Desde enero de 2021, la división de ciberdelincuencia de la policía del voivodato en Rzeszów investigaba a operadores relacionados con Aspen Holding conforme al artículo 178 de la Ley de Negociación de Instrumentos Financieros, por realizar actividades sujetas a autorización sin disponer de ella. El tribunal determina la multa, cuyo máximo era de cinco millones de eslotis. La KNF incluyó a Next Trade Ltd. en su lista de advertencias.",
+        "La autora describe proyectos empleados por redes transnacionales como si fueran franquicias con un plan de negocio preparado, bajo entidades de jurisdicciones con exigencias de capital meramente formales y escasa supervisión. Relaciona OlympusMarkets con Orion Service (Bulgaria) y TLC Consulting (Islas Marshall). Estas compañías utilizaban anteriormente WiseBanc.com, que la Financial Conduct Authority británica incluyó en su lista de advertencias en 2018. El capital autorizado de Orion Service era de un euro y su beneficiaria, TLC Consulting Ltd. En la red WiseBanc figuraban Green Tree Profits, Indicator Pro y BTC News Trader, señalados también como fraudulentos. En una billetera de bitcoin para pagar depósitos se registraron 397 operaciones y se recibieron más de 1,5 millones de dólares, equivalentes a 111 BTC (Wasilewska-Śpioch, 2019). Las mismas empresas operaban mediante primecfds.com, frente al que alertaron el Banco Central de Irlanda en octubre de 2018 y la FMA de Nueva Zelanda en diciembre. El artículo identifica más de 18 partes vinculadas (Misiura, 2022).",
+        "Las operaciones fraudulentas en internet dependen de personas y equipos situados en una o varias jurisdicciones. Aunque estén sujetas a las normas de cada país, el almacenamiento descentralizado y el tratamiento simultáneo en varios territorios plantean un problema de coordinación internacional. La acción penal nacional pierde eficacia cuando víctimas y responsables están en países distintos. Según el análisis, las organizaciones internacionales intervienen sobre todo cuando peligra el sistema financiero internacional, en particular si se movilizan fondos ilícitos para su posterior blanqueo.",
+        "El estudio trata a continuación las plataformas BTC-E y WEX. En las investigaciones se examinaron operaciones con activos sustraídos a otras plataformas y denuncias de apropiación del dinero de inversores. Participaron autoridades de Kazajistán, Rusia, China y otros países.",
+        "BTC-E se creó en 2011. A. Vinnik supervisaba las operaciones financieras y A. Bilyuchenko dirigía el área técnica. En julio de 2017 Vinnik fue detenido, BTC-E cerró y el FBI incautó servidores y activos en Estados Unidos. Según la acusación citada, pasaron por BTC-E, para su blanqueo, 530.000 bitcoins sustraídos a la plataforma japonesa Mt. Gox, estimados en 1.500 millones de dólares. En documentos remitidos a autoridades europeas, el Departamento de Justicia estadounidense señaló sanciones de 110 millones de dólares para BTC-E y de 12 millones para Vinnik. La defensa sostenía que Estados Unidos había compartido con Francia información sobre las pruebas sin entregarlas, lo que, a su juicio, dificultaba comprobar su autenticidad (Zakharov, 2019).",
+        "En agosto de 2017, D. Vasiliev, uno de los principales clientes de BTC-E, propuso a Bilyuchenko abrir otra plataforma. Para entonces, el FBI ya había intervenido las cuentas de BTC-E. El 30 de agosto se anunció en BitcoinTalk el traslado a WEX, que inició operaciones el 15 de septiembre de 2017. Vasiliev quedó como titular de World Exchange Services, una sociedad de Singapur. WEX recibió los datos de registro y de saldo de los clientes de BTC-E. Se acreditó un 61,79 % del saldo anterior en dinero y criptomonedas y el 38,21 % en tokens de bonificación. Según la autora, los clientes perdieron parte de sus fondos.",
+        "En abril de 2018 Bilyuchenko estudió crear Vladex sobre la plataforma WEX. La iniciativa proponía una infraestructura de liquidación destinada a preservar la soberanía financiera y económica rusa. En el verano de 2018, WEX se vendió a Dmitry Khavchenko y su hija Daria figuró como propietaria. Según la fuente citada, se quería utilizar la plataforma para apoyar financieramente a repúblicas sin reconocimiento internacional y disputar el predominio del dólar (Zakharov, 2019).",
+        "Desde septiembre de 2018, un grupo de operadores de WEX se organizó para representar a quienes habían perdido dinero, divulgar el problema en los medios e identificar a las personas responsables de la presunta apropiación. El grupo reunió datos para una demanda colectiva y orientó a los perjudicados para presentar denuncias individuales.",
+        "En mayo de 2022, Vasiliev fue detenido en Croacia mediante una orden de Interpol a petición de Kazajistán. La causa le atribuía la presunta apropiación, mediante WEX, de 20.000 dólares recibidos de un residente de Almaty en septiembre de 2018. El artículo señala que fue la tercera detención en Europa, tras las de Italia en el verano de 2019 y Polonia en agosto de 2021. Los tribunales no encontraron fundamentos para su entrega a Kazajistán. Según los investigadores citados, se sustrajeron fondos de inversores de la UE, Rusia, Bielorrusia y Kazajistán, por un total estimado de unos 450 millones de dólares.",
+        "Estos casos, a juicio de la autora, muestran diferencias entre los ordenamientos al incorporar las nuevas tecnologías. Las autoridades suelen intervenir cuando el problema llega a un punto crítico y afecta a intereses estatales. Las lagunas normativas atraen a organizaciones transnacionales. Para prevenir y perseguir el fraude se necesitan marcos sólidos y coordinados a escala mundial. El avance tecnológico exige actualizar las normas para mejorar la seguridad y la eficiencia de las transacciones financieras. La transformación digital de esta arquitectura debe procurar transparencia, decisiones justas, supervisión y rendición de cuentas en cada etapa de una operación."
+      ]
+    },
+    {
+      "title": "Conclusiones",
+      "paragraphs": [
+        "Las catástrofes, epidemias y guerras aceleran la digitalización de datos relevantes. La inestabilidad geopolítica y las sanciones económicas afectan al sistema financiero mundial. Los problemas del desarrollo sostenible se agudizaron con la crisis de 2008 y se agravaron durante la pandemia de COVID-19.",
+        "La inflación, las devaluaciones y los impagos erosionan la confianza mundial en la arquitectura financiera y monetaria. El crecimiento del PIB de los países en desarrollo y la actuación de las uniones económicas han modificado los pagos internacionales. El Sistema Monetario Europeo, por ejemplo, se asentó sobre la integración de Europa occidental para constituir un centro propio de liquidación monetaria. Las finanzas descentralizadas abrieron otras posibilidades para el mercado de capitales.",
+        "El sistema tradicional sirve para distribuir recursos y mantener el poder. En el período analizado, la mayoría de Estados se mantenía a la expectativa ante un sistema descentralizado basado en monedas virtuales. La autora condiciona la eficacia de la regulación digital a la incorporación nacional de los reglamentos, reglas y recomendaciones internacionales.",
+        "En una economía integrada, los activos cruzan jurisdicciones con facilidad, lo que dificulta la labor investigadora. Los servicios de conversión entre criptomonedas y dinero fiduciario con controles débiles pueden utilizarse para el blanqueo. Las pirámides y las redes multinivel permiten ocultar intereses y atraer participantes de varios países con promesas de rendimientos extraordinarios. La autora advierte de su utilización como franquicias ilícitas en jurisdicciones con requisitos de capital formales y supervisión insuficiente. En estas condiciones, las finanzas descentralizadas pueden añadir inestabilidad al sistema mundial.",
+        "Los registros públicos y persistentes de una cadena de bloques facilitan la identificación de operadores desleales. Si los datos se almacenan de forma descentralizada y se tratan en distintas jurisdicciones, se requiere regulación internacional. Las medidas nacionales pierden eficacia cuando las víctimas y los responsables operan desde países distintos. En el análisis, los supervisores suelen intervenir primero para proteger intereses estatales y los organismos internacionales actúan cuando se amenaza el sistema financiero mundial.",
+        "El desarrollo de las tecnologías en línea permitiría modificar la arquitectura financiera. La autora plantea que las finanzas descentralizadas, articuladas mediante criptomonedas sin vínculo con un banco central o país determinado y con capacidad de pago internacional, podrían llegar a sustituir al sistema de Bretton Woods.",
+        "La cadena de bloques podría ampliar el acceso público a los datos sin intermediarios. Sus aplicaciones pueden promover el ejercicio de derechos y también entrañar riesgos para ellos. Asegurar la fiabilidad de la información que se introduce inicialmente en un bloque es una responsabilidad colectiva.",
+        "La comunidad internacional debe erradicar la pobreza, sostener el crecimiento y responder a problemas sociales y ambientales. La apertura, la transparencia y el respeto de los derechos humanos son esenciales para el desarrollo sostenible. La transformación digital puede contribuir a un espacio más justo, en el que las personas puedan participar en las decisiones que afectan a la sociedad."
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "A Singapore Government Agency Website. How to identify Investor. Alert List. (n.d.).",
+      "urls": [
+        "https://www.mas.gov.sg/investor-alert-list?page=1&q=Next%20Trade%20Ltd"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of August 19, 2011 on payment services.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20111991175/U/D20111175Lj.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of August 29, 1997. Banking Law.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19971400939/U/D19970939Lj.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of February 28, 2003. Bankruptcy Law.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20030600535/U/D20030535Lj.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of January 12, 1991 on local taxes and fees.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19910090031/U/D19910031Lj.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of 1 December 2022 on the Financial Information System.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20230000180/T/D20230180L.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of 21 July 2006 on financial market supervision. Retrieved from:",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20061571119/U/D20061119Lj.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Act of 7 December 2000 on the functioning of cooperative banks, their associations and banks.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20001191252/U/D20001252Lj.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Announcement of the National Electoral Commission of May 26, 1997 on the results of the vote and the result of the constitutional referendum held on May 25, 1997.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970540353/O/D19970353.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Aspen Holding review. Divorce? (n.d.).",
+      "urls": [
+        "https://fxidea.com/obzor-aspen-holding-otzyvy-razvod.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Bangkok Post. BoT warns public about OneCoin currency (n.d.).",
+      "urls": [
+        "https://www.bangkokpost.com/business/finance/1239954/bot-warns-public-about-onecoin-currency"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Behind MLM. OneCoin Vietnamese regulatory document forged, govt says (n.d.).",
+      "urls": [
+        "https://behindmlm.com/companies/onecoin/onecoin-vietnamese-regulatory-document-forged-govt-says/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Budget Act for 2023 of 15/12/2022.",
+      "urls": [
+        "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20230000256/O/D20230256.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Council of Europe (n.d.). Convention 108 + Convention for the protection of individuals with regard to the processing of personal data.",
+      "urls": [
+        "https://www.europarl.europa.eu/meetdocs/2014_2019/plmrep/COMMITTEES/LIBE/DV/2018/09-10/Convention_108_EN.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Cryptoqueen: How this woman scammed the world, then vanished (2019).",
+      "urls": [
+        "https://www.bbc.com/news/stories-50435014?"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Cvok, W. (2022). A crypto-thief ‘fell’ in Zagreb: He is suspected of stealing millions, and he claims to be a political activist.",
+      "urls": [
+        "https://www.24sata.hr/news/u-zagrebu-pao-kripto-lopov-sumnjice-ga-za-kradu-milijuna-a-on-tvrdi-da-je-politicki-aktivist-838155"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "D. Vasiliev was arrested for the third time in Europe. He has already been taken into custody in Italy and Poland, but the courts did not find grounds for deporting the former head of the Wex crypto exchange to Kazakhstan (n.d.).",
+      "urls": [
+        "https://www.rbc.ru/finances/30/05/2022/6294b59a9a7947be57938cc7"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Digital Europe program (n.d.).",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/activities/work-programmes-digital"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Economy and digital transformation in the National Reconstruction Plan (2021).",
+      "urls": [
+        "https://www.gov.pl/web/planodbudowy/gospodarka-oraz-transformacja-cyfrowa-w-krajowym-planie-odbudowy"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "EU AI Act: first regulation on artificial intelligence (2023).",
+      "urls": [
+        "https://www.europarl.europa.eu/news/en/headlines/society/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "EU Declaration on Digital Rights and Principles (2023/K 23/01).",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:JOC_2023_023_R_0001"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "EU Digital Markets Act (n.d.).",
+      "urls": [
+        "http://data.europa.eu/eli/reg/2022/1925/oj"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "EU Digital Services Act 2000/31/EC (n.d.).",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32022R2065"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "European Digital Innovation Hubs (n.d.).",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/activities/edihs"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "European Union Directive on Electronic Commerce (2000/31/EC).",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32000L0031"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Exchange BTC-E.com (2011).",
+      "urls": [
+        "https://archive.md/POpCd"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "FATF (2023). Targeted Upate on Implementation of the FATF Standards on Virtual Assets/VASPs, FATF, Paris, France.",
+      "urls": [
+        "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Fatfrecommendations/targeted-update-virtualassets-vasps-2023.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Fathi, A. (2023). Onecoin Legal Officer Faces Decades in Jail for Laundering Proceeds.",
+      "urls": [
+        "https://financefeeds.com/onecoin-legal-officer-faces-decades-in-jail-for-laundering-proceeds/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "FinCEN Fines BTC-e Virtual Currency Exchange $110 Million for Facilitating Ransomware, Dark Net Drug Sales. Steve Hudak 703-905-3770 (2017).",
+      "urls": [
+        "https://www.fincen.gov/news/news-releases/fincen-fines-btc-e-virtual-currency-exchange-110-million-facilitating-ransomware"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Global Financial Architecture Has Failed Mission to Provide Developing Countries with Safety Net, Secretary-General Tells Summit, Calling for Urgent Reforms, SG/SM/21855 (2023).",
+      "urls": [
+        "https://press.un.org/en/2023/sgsm21855.doc.htm"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Global multidimensional poverty index (2023).",
+      "urls": [
+        "https://ophi.org.uk/wp-content/uploads/G-MPI_Report_2023_Unstacking.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Horbaczewski, R. (2021). Victims of “Bitcoin” scams lose their life savings Read more on Praw.pl.",
+      "urls": [
+        "https://www.prawo.pl/prawo/oszustwa-na-kryptowaluty-nowa-metoda-przestepcow,508164.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "IFSC. One Life Network Limited (n.d.).",
+      "urls": [
+        "https://web.archive.org/web/20170908174358/http://www.ifsc.gov.bz/one-life-network-limited/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Ignatova, R. (n.d.). Conspiracy to Commit Wire Fraud; Wire Fraud; Conspiracy to Commit Money Laundering; Conspiracy to Commit Securities Fraud; Securities Fraud.",
+      "urls": [
+        "https://www.fbi.gov/wanted/topten/ruja-ignatova/@@download.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Ignatova, R. (2022). FBI Most Wanted. The Crypto Queen. True Crime Story.",
+      "urls": [
+        "https://www.linkedin.com/pulse/fbi-most-wanted-ruja-ignatova-crypto-queen-true-crime-david-mauro/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "IMS International Marketing Services GmbH: account freezing and winding-down of unauthorised money remittance business (n.d.).",
+      "urls": [
+        "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2017/vm_170410_IMS_International_Marketing_Services_en.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Investor Alerts Portal (n.d.).",
+      "urls": [
+        "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "IRS Criminal Investigation Division’s annual report (n.d.).",
+      "urls": [
+        "https://www.irs.gov/pub/irs-pdf/p3583.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Justice.gov (n.d.). U.S. Attorneys Northern District of California . Press Releases. Russian National And Bitcoin Exchange Charged In 21-Count Indictment For Operating Alleged International Money Laundering Scheme And Allegedly Laundering Funds From Hack Of Mt. Gox.",
+      "urls": [
+        "https://www.justice.gov/usao-ndca/pr/russian-national-and-bitcoin-exchange-charged-21-count-indictment-operating-alleged"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Korovin, F. (n.d.). OneCoin / OneLife.",
+      "urls": [
+        "https://trader-rating.ru/onecoin-otzyvy/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Laundering of money, United Nations Office on Drugs and Crime (UNODC) (n.d.).",
+      "urls": [
+        "https://www.unodc.org/unodc/en/money-laundering/overview.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "List of companies with identified signs of illegal activity in the financial market. Counteracting unfair practices. Bank of Russia (n.d.).",
+      "urls": [
+        "https://www.cbr.ru/inside/warning-list/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "List of the KNF’s public warnings Public warnings. (n.d.). Retrieved from:",
+      "urls": [
+        "https://www.knf.gov.pl/en/CONSUMERS/Information_for_the_financial_market_consumers/Public_warnings?warningName=Next+Trade+Ltd&warningTypeId=all"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "London Police Investigate OneCoin Cryptocurrency Scheme (n.d.).",
+      "urls": [
+        "https://www.coindesk.com/markets/2016/09/27/london-police-investigate-one-coin-cryptocurrency-scheme/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Maciejewski, M. (2023). Fact Sheets on the European Union, European Parliament. Sources and scope of European Union law, Udo Bux.",
+      "urls": [
+        "https://www.europarl.europa.eu/factsheets/en/sheet/6/sources-and-scope-of-european-union-law"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Manhattan U.S. Attorney Announces Charges Against Leaders Of “OneCoin,” A Multibillion-Dollar Pyramid Scheme Involving The Sale Of A Fraudulent Cryptocurrency (2019).",
+      "urls": [
+        "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-charges-against-leaders-one-coin-multibillion-dollar"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Markets in Crypto assets (MiCА) (n.d.).",
+      "urls": [
+        "https://data.consilium.europa.eu/doc/document/PE-54-2022-INIT/en/pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Marszałek-Kawa, J., Plecka, D., Daśko, N. (2021). The Dictionary of Public Institutions. Odessa: Publishing House “Helvetica”.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "MESSAGE – OneCoin // Financial Supervision Commission (2015).",
+      "urls": [
+        "http://www.fsc.bg/bg/novini/saobshtenie-onecoin-7726.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Microsoft headquarters in Poland, Microsoft (n.d.).",
+      "urls": [
+        "https://news.microsoft.com/pl-pl/locations/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Ministry of Digitization (n.d.).",
+      "urls": [
+        "http://archiwum.mc.gov.pl/o-nas"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Misiura, M. (2020). SCAM of the year’19 – the worst scams in 2019.",
+      "urls": [
+        "https://cryps.pl/artykul/scam-roku-19-najgorsze-oszustwa-w-2019-roku/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "National Recovery and Resilience Plan (KPO) (n.d.). Retrieved from:",
+      "urls": [
+        "https://www.gov.pl/attachment/fe169a37-c5d2-4cf1-8e72-2fb87c610e11"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Next Trade Limited (n.d.). ASIC advises this company could be involved in a scam.",
+      "urls": [
+        "https://moneysmart.gov.au/companies-you-should-not-deal-with/next-trade-limited"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "NewConnect (n.d.).",
+      "urls": [
+        "https://newconnect.pl/o-rynku"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "New technologies law – the most important legislative developments in 2023 in EU and Poland (2023).",
+      "urls": [
+        "https://www.traple.pl/en/new-technologies-law-the-most-important-legislative-developments-in-2023-in-eu-and-poland/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "News of Kazakhstan (2021). In Poland, the ex-head of the Wex crypto exchange was detained at the request of Kazakhstan.",
+      "urls": [
+        "https://tengrinews.kz/kazakhstan_news/polshe-zaderjan-eks-glava-kriptobirji-wex-za-prosu-kazahstana-449016/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Office of the Financial Supervision Commission: Situation of cooperative and associating banks after the first quarter of 2023.",
+      "urls": [
+        "https://www.knf.gov.pl/knf/pl/komponenty/img/Sytuacja_bankow_spoldzielczych_i_zrzeszajacych_po_I_kwartale_2023_83362.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Olympus Markets (n.d.).",
+      "urls": [
+        "https://rating-market.com/rejting-foreks-brokerov/detalnyj-obzor-foreks-brokera-olympus-markets-otzyvy-klientov"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "OneCoin is a Revolution in the World of Cryptocurrencies! (n.d.).",
+      "urls": [
+        "https://newcryptoera.com/news/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "OneCoin Ltd. Investor Warning (n.d.).",
+      "urls": [
+        "https://www.fma.gv.at/en/onecoin-ltd/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "OneCoin Was a Fraudulent Cryptocurrency Marketed and Sold to Millions of Victims Around the World, Resulting in Billions of Dollars in Losses (2022).",
+      "urls": [
+        "https://www.justice.gov/usao-sdny/pr/co-founder-multi-billion-dollar-cryptocurrency-pyramid-scheme-one-coin-pleads-guilty#_ftn1"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "ONECOIN-Onelife (n.d.).",
+      "urls": [
+        "https://m.facebook.com/OnelifeOnecoinunoffical?locale2=ms_MY"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Organisation for Economic Co-operation and Development, OECD (n.d.).",
+      "urls": [
+        "https://www.oecd.org/poland/poland-and-oecd.htm"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Our Common Agenda Policy Brief 6: Reforms to the International Financial Architecture (2023).",
+      "urls": [
+        "https://www.un.org/sites/un2.un.org/files/our-common-agenda-policy-brief-international-finance-architecture-en.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Partnership for the accession of Poland (n.d.).",
+      "urls": [
+        "https://eur-lex.europa.eu/EN/legal-content/summary/partnership-for-the-accession-of-poland.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "PS10550 – Pyramid sales: the promotion of the cryptocurrency OneCoin suspended as a precautionary measure (n.d.).",
+      "urls": [
+        "https://web.archive.org/web/20161231081106"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Regulation of the European Parliament and of the Council on harmonised rules on fair access to and use of data (n.d.). Retrieved from:",
+      "urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2022%3A68%3AFIN"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "RIA Novosti (2020). The French prosecutor’s office demanded ten years in prison for Vinnik.",
+      "urls": [
+        "https://ria.ru/20201023/vinnik-1581173021.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Robinson, R. (2022). The former president of the Polish ­cryptocurrency exchange Wex revealed – Bitcoin News. Retrieved from:",
+      "urls": [
+        "https://czasebiznesu.pl/byly-prezes-polskiej-gieldy-kryptowalut-wex-ujawnil-bitcoin-news/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Sinclair, S. (2020). Alleged Leader of OneCoin Ponzi Has Sentencing for Money Laundering Adjourned Konstantin Ignatov has again had his sentencing date adjourned while he continues to cooperate with U.S. prosecutors.",
+      "urls": [
+        "https://www.coindesk.com/business/2022/06/30/fbi-adds-onecoin-founder-ruja-ignatova-to-its-most-wanted-list/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Subcarpathian Police (2021). Active activity of the Aspen Holding investment platform, identified.",
+      "urls": [
+        "https://podkarpacka.policja.gov.pl/rze/aktualnosci/101969%2CPonad-200-osob-oszukanych-przy-inwestowaniu-w-kryptowaluty.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Sustainable Development Goals (SDGs) (n.d.).",
+      "urls": [
+        "https://www.un.org/sustainabledevelopment/ru/sustainable-development-goals/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Tassev, L. (2021). Ex-Head оf Wex Crypto Exchange Reportedly Arrested in Poland, Faces Extradition to Kazakhstan. NEWS.",
+      "urls": [
+        "https://news.bitcoin.com/ex-head-%D0%BEf-wex-crypto-exchange-reportedly-arrested-in-poland-faces-extradition-to-kazakhstan/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "The Act on Narodowy Bank Polski of 29 August 1997. Retrieved from:",
+      "urls": [
+        "https://nbp.pl/wp-content/uploads/2022/10/the_act_on_the_nbp.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "The Credit Suisse Global Wealth Report (2015).",
+      "urls": [
+        "https://www.credit-suisse.com/media/assets/corporate/docs/about-us/research/publications/global-wealth-report-2015.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "The European Union (n.d.).",
+      "urls": [
+        "https://european-union.europa.eu/easy-read_en"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "The Financial Action Task Force (FATF) (n.d.). Virtual Assets: Targeted Update on Implementation of the FATF Standards on Virtual Assets and Virtual Asset Service Providers.",
+      "urls": [
+        "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/targeted-update-virtual-assets-vasps-2023.html"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "The operation scheme of the pseudo-cryptocurrency pyramid was explained in the State Revenue Committee (n.d.). Retrieved from:",
+      "urls": [
+        "https://tengrinews.kz/kazakhstan_news/shemu-rabotyi-psevdokriptovalyutnoy-piramidyi-ra-zyyasnili-320933/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "The Prosecutor’s Office, the Ministry of the Interior and the State Customs Service hit a gang that laundered money through cryptocurrency. The order came from Germany with the assistance of Europol (2018).",
+      "urls": [
+        "https://breaking.bg/zakon-i-red/%D0%BF%D1%80%D0%BE%D0%BA%D1%83%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0%D1%82%D0%B0-%D0%BC%D0%B2%D1%80-%D0%B8-%D0%B4%D0%B0%D0%BD%D1%81-%D1%83%D0%B4%D0%B0%D1%80%D0%B8%D1%85%D0%B0-%D0%B1%D0%B0%D0%BD%D0%B4/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Tulczyńska, S., Starnawski, S. (2020). Google showed an office in Warsaw. This is what the headquarters of the technological giant looks like. No one in Poland has such a workplace.",
+      "urls": [
+        "https://warszawa.naszemiasto.pl/google-pokazalo-biuro-w-warszawie-tak-wyglada-siedziba/ar/c13-4978036"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "UN chief in Paris: global financial system is outdated and needs reform (2023).",
+      "urls": [
+        "https://news.un.org/ru/story/2023/06/1442277"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "U.S. v Greenwood information (n.d.).",
+      "urls": [
+        "https://www.justice.gov/d9/press-releases/attachments/2022/12/16/u.s._v._greenwood_information_0.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Vasiliev Dmitry. Biography (n.d.).",
+      "urls": [
+        "https://www.tadviser.ru/index.php/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0:%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_(Wex)"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Virtual means of payment available on the World Wide Web carry an increased risk (n.d.).",
+      "urls": [
+        "https://www.mnb.hu/sajtoszoba/sajtokozlemenyek/2016-evi-sajtokozlemenyek/fokozott-kockazatot-hordoznak-a-vilaghalon-elerheto-virtualis-fizetoeszkozok"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Viskalin, V. (2017). BTC-E, a popular cryptocurrency exchange in Russia, announced the launch of trading on the new WEX platform. Rusbase.",
+      "urls": [
+        "https://rb.ru/news/btc-e-new/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Warsaw Stock Exchange (n.d.).",
+      "urls": [
+        "https://www.gpw.pl/strategy-and-mission"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Wasilewska-Śpioch, A. (2019). WiseBanc – investment scam with bitcoins in the background.",
+      "urls": [
+        "https://zaufanatrzeciastrona.pl/post/wisebanc-inwestycyjne-oszustwo-z-bitcoinami-w-tle/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Wex Scam – Wex Scammers.Our Actions. Application template to the Presidential Administration for Individual Appeal (2019).",
+      "urls": [
+        "https://wex-scam.com/adm-president-letter-template/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Wróblewski, P. (2022). Amazon office in Warsaw. The American giant has created a technology center. He’s working on Alexa and Future TV here.",
+      "urls": [
+        "https://warszawa.naszemiasto.pl/biuro-amazon-w-warszawie-amerykanski-gigant-stworzyl/ar/c3-8843781"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Zakharov, A. (2021). BBC: In Poland, the former head of the largest Russian crypto exchange Wex, Dmitry Vasiliev, was detained.",
+      "urls": [
+        "https://www.bbc.com/russian/news-58597472"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "Zakharov, A. (2019).",
+      "urls": [
+        "https://www.bbc.com/russian/features-50420738"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "2020 Strategy “Shaping the Future of Europe” (n.d.). Retrieved from:",
+      "urls": [
+        "https://commission.europa.eu/system/files/2020-02/communication-shaping-europes-digital-future-feb2020_en_4.pdf"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "30 Next Trade Ltd. (Aspen Holding). (n.d.).",
+      "urls": [
+        "https://dzen.ru/media/betop/aspen-holding-moshennik-otzyvy-i-vyvod-deneg-5f6dfb2763b25d04cd57c20a?utm_referer=www.google.com"
+      ],
+      "lang": "en"
+    }
+  ]
+}

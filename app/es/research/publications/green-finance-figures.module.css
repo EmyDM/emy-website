@@ -1,0 +1,64 @@
+.figure {
+  margin: 1.6rem 0;
+  padding: clamp(0.75rem, 2.5vw, 1.25rem);
+  border: 1px solid var(--line, #ccd9d3);
+  border-radius: 0.5rem;
+}
+
+.figure figcaption {
+  margin-bottom: 0.9rem;
+}
+
+.figure small {
+  display: block;
+  margin-top: 0.9rem;
+}
+
+.center {
+  display: block;
+  margin-bottom: 0.55rem;
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0.65rem;
+  margin: 0;
+}
+
+.groups > div {
+  padding: 0.65rem;
+  border: 1px solid var(--line, #ccd9d3);
+  border-radius: 0.35rem;
+}
+
+.groups dt {
+  font-weight: 700;
+}
+
+.groups dd {
+  margin: 0.3rem 0 0;
+}
+
+.steps {
+  padding-inline-start: 1.45rem;
+}
+
+.diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.7rem;
+}
+
+.criteria {
+  font: 700 13px system-ui, sans-serif;
+}
+
+.labels {
+  fill: #202827;
+  stroke: white;
+  stroke-width: 3px;
+  paint-order: stroke;
+  font: 600 12px system-ui, sans-serif;
+}

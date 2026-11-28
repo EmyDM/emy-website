@@ -1,0 +1,334 @@
+{
+  "file": "05_Digital_future_green_finance_2024.pdf",
+  "author": "K. A. Kurbanova, S. V. Romanenko y G. K. Mukhanova",
+  "section": "Artículo de investigación",
+  "context": "Edición en español de Journal of Economic Research & Business Administration, vol. 147, n.º 1, 2024, pp. 104–117. Recibido el 14 de noviembre de 2023 y aceptado el 12 de febrero de 2024.",
+  "classification": "IRSTI 06.73.02 · ISSN 1563-0358 · eISSN 2617-7161",
+  "keywords": [
+    "economía verde",
+    "taxonomía",
+    "blanqueo ecológico (greenwashing)",
+    "silencio ecológico (greenhushing)",
+    "bonos tokenizados",
+    "objetivos de desarrollo sostenible",
+    "activos financieros digitales"
+  ],
+  "sections": [
+    {
+      "title": "Resumen",
+      "paragraphs": [
+        "La digitalización ofrece instrumentos y soluciones que favorecen el desarrollo sostenible de la economía verde. Los autores revisan estudios sobre la digitalización de instrumentos financieros y el uso de criterios ambientales, sociales y de gobernanza (ESG) para evaluar la sostenibilidad y la responsabilidad social de las empresas. El artículo examina la capacidad y las necesidades de financiación verde de Kazajistán y de Asia Central.",
+        "El desarrollo de unas finanzas verdes sostenibles en Kazajistán coincide con los objetivos regionales. El estudio propone establecer un Centro Unificado de Finanzas Verdes que coordine los esfuerzos y recursos destinados a un desarrollo ambientalmente sostenible. Los ecosistemas financieros que incorporen monedas digitales de bancos centrales, activos digitales y contratos inteligentes podrían transformar tanto el sistema financiero de la región como la arquitectura de las finanzas verdes, contribuyendo así a los objetivos de desarrollo sostenible."
+      ]
+    },
+    {
+      "title": "Introducción",
+      "paragraphs": [
+        "António Guterres, secretario general de las Naciones Unidas, señaló que las generaciones futuras juzgarán si la actual supo aprovechar las posibilidades de la interdependencia digital y llamó a actuar [1].",
+        "Kazajistán, como país en desarrollo, afronta retos y oportunidades ambientales que invitan a estudiar la influencia de los criterios ESG en el desarrollo sostenible. Su crecimiento económico se ha apoyado en la abundancia de recursos naturales, en particular petróleo y gas. Ese crecimiento también ha traído emisiones elevadas de gases de efecto invernadero, contaminación del agua y degradación de tierras. En diciembre de 2022, Kazajistán presentó un informe sobre sus medidas contra el cambio climático. Según los datos citados en el artículo, las emisiones aumentaron desde 2000 hasta alcanzar en 2018 los 392,755 millones de toneladas de CO₂ equivalente sin contabilizar el uso de la tierra, el cambio de uso de la tierra y la silvicultura (UTCUTS), y los 401,662 millones al incluirlos. Kazajistán era así la principal fuente regional de emisiones (Naciones Unidas, 2022).",
+        "El plan de transición de Kazajistán a una economía verde y el proyecto nacional «Kazajistán Verde» prevén una financiación considerable. Las áreas prioritarias requieren, según la estimación citada, 3.300 millones de dólares al año y unos 119.000 millones en total hasta 2050. Para 2021–2025 se preveía asignar al proyecto nacional 1,4 billones de tenges de fondos estatales, locales y extrapresupuestarios. El Estado también buscaba financiación de entidades financieras y crediticias [6].",
+        "El presidente del consejo del Banco Euroasiático de Desarrollo advirtió que la transición sostenible de Asia Central presionaría los presupuestos nacionales sin financiación externa. Las iniciativas verdes, las tecnologías bajas en carbono y las soluciones digitales para la protección ambiental y el clima exigen inversiones considerables. Según los estudios citados, alcanzar la neutralidad de carbono podría costar el equivalente al 100 % del PIB nacional en la República Kirguisa y hasta el 300 % en Kazajistán [14].",
+        "La degradación ambiental, el calentamiento global, la lucha contra la pobreza y el aumento de la prosperidad en los países desarrollados abren espacio para nuevos instrumentos financieros y referencias no financieras. Inger Andersen, directora del Programa de las Naciones Unidas para el Medio Ambiente (PNUMA), recalcó que existen soluciones y que las transformaciones justas de la economía, las finanzas, los estilos de vida y la gobernanza deben apoyarse en la ciencia. A su juicio, la ciencia permite convertir las intenciones en medidas concretas y orientarlas hacia cambios significativos (Naciones Unidas, 2022).",
+        "El Consejo Científico Internacional (ISC), constituido en 2018, dedicó especial atención a la revolución digital en su informe anual de 2020. Formuló un objetivo de largo plazo: un planeta digital al servicio del desarrollo sostenible. El ISC debatió esa agenda con la Agencia Alemana de Medio Ambiente (UBA), el PNUD, el PNUMA y Future Earth. De ese trabajo nació en 2021 la Coalición para la Sostenibilidad Ambiental Digital (CODES). La coalición propone integrar la sostenibilidad en la digitalización mediante procesos internacionales inclusivos que definan estándares y marcos de gobernanza, asignación de recursos e infraestructura.",
+        "La Organización Mundial de la Salud estudia el uso de cadenas de bloques para mejorar los historiales clínicos y combatir los medicamentos falsificados. El proyecto BRIGHT (Blockchain and the Rise of Humanity and Technology) creó una plataforma de cadena de bloques para reforzar la transparencia y la rendición de cuentas de organizaciones locales que participan en proyectos de las Naciones Unidas. En febrero de 2023, el Gobierno de Hong Kong colocó su primer bono verde tokenizado por 800 millones de dólares de Hong Kong, equivalentes a 101 millones de dólares estadounidenses. La emisión supuso un hito para los mercados financieros y la inversión sostenible."
+      ]
+    },
+    {
+      "title": "Revisión de la literatura",
+      "paragraphs": [
+        "Crece la investigación sobre la relación entre la economía digital y la inversión verde. Tian et al. (2022) emplearon datos de panel de provincias chinas para estudiar el efecto de la economía digital sobre la eficiencia de estas inversiones. Usaron mínimos cuadrados ordinarios con panel estático y un modelo de umbral. La escala industrial regional y la auditoría financiera verde fueron las variables de umbral. El análisis examinó relaciones no lineales y sugirió que integrar la economía digital en las finanzas verdes puede reducir los desequilibrios regionales.",
+        "Dubrova et al. (2021) vinculan la financiación verde con el apoyo financiero, la eficiencia en el uso de recursos y la mitigación de impactos ambientales y climáticos. Song et al. (2023) estudian cómo los servicios financieros digitales favorecen la economía verde y generan efectos positivos en otras regiones. Destacan la contribución de la competencia regional en los dos ámbitos.",
+        "Lin y Ma (2022), Liu et al. (2022) y Feng et al. (2022) analizan cómo las finanzas digitales pueden facilitar la innovación tecnológica verde. Su bajo costo, rapidez y alcance reducen las barreras de acceso a los servicios. La información facilita decisiones que atenúan las asimetrías e incrementan la eficiencia del mercado.",
+        "Feng et al. (2022) observan que las finanzas digitales pueden aliviar las restricciones financieras, ampliar la producción y elevar la capacidad regional de innovación verde. El artículo recoge efectos de red e inclusión atribuidos a Han et al. a través de Feng et al. La digitalización facilita la recopilación, el almacenamiento, la transmisión y la identificación de la información. Permite a las empresas analizar grandes volúmenes de datos. La mayor disponibilidad de financiación también puede aumentar el riesgo.",
+        "El artículo recoge una estimación según la cual el crecimiento del 1 % de las finanzas digitales se asocia con un aumento del 9,5 % de la innovación tecnológica verde. Las autoras la relacionan con los resultados de Pangarso et al. (2022). Rao et al. (2022) proponen promover las finanzas digitales para facilitar esa innovación. El crecimiento de la tecnología digital ofrece a las empresas más oportunidades de innovar. Yang et al. (2022) encuentran una influencia positiva de la digitalización en la economía verde. Nguyen y Chuc (2018) examinan la tecnología financiera y la financiación verde en Vietnam. Zhang y Yin (2023) estudian la coordinación de las dos economías en China. Manta (2022) analiza cómo se adapta el mercado financiero europeo mediante instrumentos como los bonos verdes.",
+        "Su et al. (2022) estudian la relación entre el yuan digital y la economía digital china. Analizan la transformación de la moneda, el papel del yuan digital y su posible impacto en las finanzas y el comercio internacionales. Bertayeva et al. (2023) caracterizan la financiación verde por su orientación hacia el uso eficiente de recursos naturales y la conservación ambiental. La economía verde comprende también la gestión de recursos líquidos para un desarrollo social con objetivos ecológicos.",
+        "Kurbanova et al. (2021) y Nurgaliyeva et al. (2022) señalan que el Estado debe asegurar la recaudación ante cambios en la actividad empresarial y las transacciones. La aplicación de principios ESG apoya el cumplimiento del Acuerdo de París y los Objetivos de Desarrollo Sostenible (ODS) de la ONU. El artículo plantea identificar oportunidades para utilizar bonos verdes en Kazajistán, mejorar la gestión territorial y fomentar los proyectos ambientales. La revisión menciona métodos empíricos como el índice de Theil, la clasificación por rupturas naturales y el índice de Moran. Los resultados reseñados muestran disparidades y variaciones en el tiempo en los niveles de desarrollo de la economía verde y digital, incluso entre ciudades de una misma aglomeración."
+      ]
+    },
+    {
+      "title": "Metodología",
+      "paragraphs": [
+        "El estudio aplica una metodología integrada a la inversión en activos financieros digitales, con atención a factores no financieros. El análisis de sistemas reúne distintos enfoques de las finanzas digitales para estudiar la decisión de invertir desde varias perspectivas. El análisis histórico permite seguir la evolución de conceptos y tendencias de inversión digital en la economía verde. El análisis comparativo identifica coincidencias y diferencias entre los enfoques y modelos. La investigación examina la capacidad y la demanda de financiación verde en Kazajistán y Asia Central.",
+        "En 2022, el Gobierno de Kazajistán informó de una entrada récord de inversión extranjera directa (IED) de 28.000 millones de dólares, un 17,7 % más que en 2021. La minería recibió el 43 %. Las manufacturas captaron el 20 %, el comercio mayorista y minorista el 18 %, y las actividades profesionales, científicas y técnicas el 4 %. La deuda externa de Kazajistán ascendía a 161.800 millones de dólares el 1 de julio de 2023, 1.200 millones más que a comienzos de año [6]. El estudio señala la presión que esto supone para el presupuesto y la atención a los problemas ambientales.",
+        "Yakup Beris, representante residente del PNUD en Kazajistán, destacó problemas reseñados en el informe de los Objetivos de Desarrollo del Milenio de UNICEF. Mencionó la contracción del mar de Aral, la contaminación por heptilo cerca del cosmódromo de Baikonur, las secuelas de las detonaciones en el polígono nuclear de Semipalátinsk, las emisiones de plantas metalúrgicas y centrales alimentadas con carbón de Ekibastuz, la mortandad de focas en el Caspio y los grandes vertederos. Subrayó la urgencia de asegurar agua limpia, financiación sostenible, gestión de residuos y educación ambiental para avanzar en los ODS [31].",
+        "Asia Central afronta una brecha importante de inversión para transitar a una economía de bajas emisiones. Según la estimación reseñada, descarbonizar la región podría requerir hasta un billón de dólares en total, en proporción a las emisiones de CO₂ de partida. Para atraer capital privado y desarrollar instrumentos verdes hay que sostener el interés de los inversores con mecanismos transparentes y fiables en un mercado regional de financiación ESG. El artículo recomienda continuar desarrollando políticas nacionales con apoyo internacional e introducir una taxonomía verde, aprovechando la experiencia de Kazajistán y Uzbekistán.",
+        "En 2023, el estudio cifra la capacidad del mercado kazajo de financiación sostenible en 228.900 millones de tenges. Identifica 11 emisiones de bonos verdes por 114.900 millones, seis emisiones de bonos sociales por 76.700 millones y cuatro préstamos verdes por 37.300 millones. Los porcentajes respectivos son 50 %, 34 % y 16 %. Entre los principales actores figuran el Banco Asiático de Desarrollo, el Banco Euroasiático de Desarrollo y el Banco de Desarrollo de Kazajistán [2].",
+        "Los criterios ESG permiten evaluar las actividades empresariales relacionadas con la inversión sostenible. También pueden reducir riesgos, fortalecer la reputación y dar a los fondos de inversión mejores elementos para decidir.",
+        "En 2007, el Banco Europeo de Inversiones lanzó sus Climate Awareness Bonds. Al año siguiente, el Banco Internacional de Reconstrucción y Fomento emitió títulos denominados formalmente bonos verdes. En 2013 entraron en el mercado grandes empresas con bonos etiquetados como verdes. Desde entonces, el volumen de emisiones ha crecido sostenidamente.",
+        "Kazajistán fue el primer país de Asia Central que emitió bonos verdes. La creación en 2018 del Centro de Finanzas Verdes del Centro Financiero Internacional de Astaná (AIFC) y la divulgación voluntaria de información ESG muestran el compromiso del país. El Centro desarrolla estándares y taxonomías, como las reglas de la Bolsa Internacional de Astaná (AIX) para los bonos verdes, y apoya a otros países de Asia Central. Con principios de transparencia y participación pública, colabora con reguladores y contribuye a las políticas regionales. La colaboración con AIX, la Asociación Internacional de Mercados de Capitales (ICMA) y Climate Bonds Initiative permite adoptar prácticas y estándares acordes con los requisitos internacionales.",
+        "La Estrategia de Desarrollo del Mercado Financiero recoge la agenda de descarbonización y desarrollo sostenible. Prevé integrar los principios ESG en el mercado, fomentar las finanzas verdes e introducir estándares para divulgar información sobre los riesgos ESG.",
+        "El programa de bonos ESG preveía en 2024 una primera emisión de bonos de desarrollo sostenible en AIX para Asia Central, por hasta 236.800 millones de tenges [13]. El 30 de noviembre de 2023, Almaty Power Plants JSC (AlES) y el Banco Euroasiático de Desarrollo firmaron el acuerdo en el AIFC. Además de este banco como inversor principal, podrían participar instituciones de desarrollo y bancos de segundo nivel.",
+        "El Centro de Finanzas Verdes asesoró a AlES y emitió una opinión independiente sobre la conformidad de sus bonos con los principios de desarrollo sostenible. El AIFC preveía seguir impulsando instrumentos innovadores para captar inversión en proyectos ambientalmente sostenibles."
+      ],
+      "figures": [
+        {
+          "number": 1,
+          "afterParagraph": 6
+        },
+        {
+          "number": 2,
+          "afterParagraph": 9
+        },
+        {
+          "number": 3,
+          "afterParagraph": 10
+        }
+      ]
+    },
+    {
+      "title": "Resultados y discusión",
+      "paragraphs": [
+        "Por la escala de los problemas, la transición hacia una economía verde requiere acción internacional y regional. El estudio considera que ya existen condiciones legislativas y que la infraestructura está en desarrollo. Un Centro de Finanzas Verdes de ventanilla única en el AIFC podría servir de base al desarrollo sostenible de los países de Asia Central.",
+        "Las normas comunes de información sobre sostenibilidad son especialmente pertinentes frente a los problemas ambientales y sociales. Facilitan informes transparentes y comparables sobre los efectos de las organizaciones. La divulgación no financiera ha evolucionado a medida que se reconoce la importancia de incorporar lo ambiental y social a la información corporativa. Las iniciativas voluntarias han dado paso a esquemas más estructurados y obligatorios.",
+        "El 26 de junio de 2023, el Consejo de Normas Internacionales de Sostenibilidad (ISSB) publicó la NIIF S1, Requerimientos Generales para la Información Financiera a Revelar relacionada con la Sostenibilidad, y la NIIF S2, Información a Revelar relacionada con el Clima. Se aplican a los períodos anuales que comienzan a partir del 1 de enero de 2024. El 31 de julio de 2023, la Comisión Europea adoptó las Normas Europeas de Información sobre Sostenibilidad (NEIS o ESRS).",
+        "El cambio hacia la economía verde en Kazajistán requiere contemplar infraestructura, presupuesto, datos estadísticos e instrumentos financieros. El estudio examina las fuentes de financiación previstas y las razones para asignar beneficios a las entidades y bancos participantes.",
+        "A partir de la literatura nacional e internacional y de la taxonomía de proyectos verdes de Kazajistán (Adilet, 2021), las autoras distinguen cuatro conceptos. La economía verde favorece una producción ambientalmente responsable mediante tecnologías avanzadas de ahorro y fuentes alternativas y renovables. Las finanzas verdes aportan recursos al desarrollo ambiental sostenible, fortalecen la responsabilidad social y el crecimiento, reducen los riesgos y atienden problemas ecológicos críticos. Los riesgos ESG son amenazas al crecimiento sostenible de una organización derivadas del incumplimiento de estos principios. Los instrumentos ESG combinan criterios ambientales, sociales y de gobernanza y evaluaciones de desempeño para que los inversores responsables analicen sus opciones. Los criterios ambientales permiten evaluar el cumplimiento de normas ecológicas. Los sociales permiten estudiar cómo se atrae al personal cualificado y se fomenta la productividad. Los de gobernanza permiten evaluar la eficacia de la dirección.",
+        "Los préstamos, bonos, arrendamientos y fideicomisos verdes funcionan mejor cuando los recursos se asignan a iniciativas ambientalmente sostenibles. Las autoras proponen plataformas digitales que faciliten el acceso a estas inversiones, como InvestEU. Ese programa prioriza actuaciones alineadas con el Pacto Verde Europeo, la economía digital y la cohesión social y económica.",
+        "Según el estudio citado sobre China, el banco central emplea el yuan digital para la regulación macroeconómica y el seguimiento de operaciones individuales. Los pagos directos en yuanes digitales facilitan las operaciones transfronterizas en tiempo real. El anonimato controlado permite detectar operaciones de blanqueo a la vez que protege la privacidad de las partes, en los términos que expone el estudio.",
+        "En febrero de 2023, el Gobierno de Hong Kong emitió un bono verde tokenizado con tecnología de registro distribuido (DLT). Tokenizar el bono supone registrar el derecho económico del titular en el registro distribuido, a diferencia de los asientos contables informatizados tradicionales. Reunir en una plataforma bonos, instrumentos relacionados, partes y operaciones permite mejorar la interoperabilidad y automatizar procesos, con reducciones considerables de costos. Esto podría transformar las formas de operar y ampliar las oportunidades para inversores individuales.",
+        "Los tokens monetarios empleados son comparables a las monedas digitales de bancos centrales para uso mayorista. La emisión y el rescate utilizaron un mecanismo similar al de mBridge, plataforma de pagos transfronterizos con monedas digitales de bancos centrales en la que colabora la Autoridad Monetaria de Hong Kong con el Centro de Innovación del Banco de Pagos Internacionales y bancos centrales de China continental, Tailandia y Emiratos Árabes Unidos [5].",
+        "En el momento del estudio, el mercado kazajo de plataformas de activos financieros digitales estaba en una fase inicial. Las autoras plantean explorar plataformas que canalicen inversión a sectores estratégicos. El marco jurídico citado se apoyaba en la Constitución, la Ley Constitucional n.º 438-V de 7 de diciembre de 2015 sobre el Centro Financiero Internacional de Astaná, la Ley n.º 193-VII de 6 de febrero de 2023 sobre activos digitales y otras disposiciones. La definición que recoge el artículo se refiere a bienes creados en formato electrónico digital y dotados de un código, incluso mediante criptografía y cálculo informático, cuyo registro e integridad se aseguran en una plataforma de datos distribuida.",
+        "En septiembre de 2023, el Banco Nacional de Kazajistán constituyó la Corporación Nacional de Pagos para implantar el tenge digital. El artículo prevé establecer por ley su estatuto. Esa moneda reúne características del dinero en efectivo y del dinero escritural y admite operaciones con y sin conexión.",
+        "El estudio propone definir y repartir la responsabilidad por la continuidad y la sostenibilidad del sistema por el que circulará la moneda digital del banco central. Identificar los fondos presupuestarios con un destino específico puede facilitar el gasto público, la fiscalización y la transparencia. Para 2023 se preveían dos entornos de la plataforma del tenge digital (DT), uno de producción y otro de experimentación e I+D. El informe final previsto para diciembre de 2023 reuniría los resultados y serviría para determinar los parámetros de la arquitectura objetivo.",
+        "El desarrollo sostenible requiere tecnologías innovadoras. Vincular los principios científicos y los objetivos empresariales, colaborar con especialistas en ingeniería financiera y someter los resultados a evaluaciones independientes por etapas amplía la participación profesional en las finanzas verdes.",
+        "Algunas empresas de financiación verde recurren a ofertas iniciales de monedas (ICO) u ofertas de tokens de valores (STO). Los inversores reciben tokens para respaldar proyectos verdes. También pueden invertir y operar con activos digitales vinculados a proyectos ambientalmente sostenibles, con lo que contribuyen a financiar infraestructura y tecnologías verdes. El estudio atribuye un potencial económico importante a los bancos cooperativos basados en cadenas de bloques, a la reducción de intermediarios y a la cooperación local e internacional.",
+        "La integración de activos digitales está modificando el sistema financiero internacional. Las redes permiten intercambiar activos y monedas digitales entre sí. Para los pagos transfronterizos, el estudio señala que una red común de liquidación con registros distribuidos podría reducir el plazo de dos o tres días a menos de 10 minutos y el costo del 6 % a menos del 1 % del importe. En financiación comercial cita una reducción de cinco a diez días a menos de 24 horas para tramitar cartas de crédito mediante registros con seguimiento de operaciones. En mercados de capitales, señala que la compensación de operaciones con valores podría pasar de dos días a menos de 30 minutos. El mercado de activos financieros digitales emerge como competidor del mercado tradicional de valores. Amplía los activos subyacentes y las oportunidades de invertir y captar capital, reduce las barreras de entrada y simplifica y abarata la emisión y circulación.",
+        "Las autoras plantean que las finanzas descentralizadas articuladas mediante criptomonedas podrían sustituir al sistema de Bretton Woods. Atribuyen a la cadena de bloques una alta integridad en la transmisión de datos. La incorporación inicial de la información debe atender a aspectos éticos, sociales, morales y ambientales, y su tratamiento posterior debe incorporar los criterios ESG. El ecosistema necesita un medio tokenizado de transacción. Entre las opciones señalan criptomonedas, monedas estables y monedas digitales de bancos centrales.",
+        "La tokenización permite fraccionar la titularidad de un activo, como sucede con las participaciones en una empresa, y facilita su negociación e intercambio directo. Según las autoras, la transformación digital podría reorientar recursos de la inversión financiera hacia la inversión real y mitigar la financiarización perjudicial.",
+        "Un activo digital es un objeto de valor cuya titularidad se representa en formato digital. El estudio distingue tres elementos del ecosistema. Mediante la tokenización, el software representa la titularidad con un token que se puede conservar, negociar o aportar como garantía. El registro distribuido o cadena de bloques mantiene un historial inmutable de la titularidad y las transferencias. La criptografía protege las transacciones con tokens.",
+        "La cadena de bloques puede generar certificados digitales de titularidad para bosques, instalaciones solares y suelos de producción ecológica, ayudando a combatir la tala ilegal y otras infracciones. También se pueden tokenizar proyectos energéticos o recursos hídricos para facilitar la inversión. Los contratos inteligentes pueden comprobar el cumplimiento de criterios ambientales definidos en el proyecto y ejecutar automáticamente desembolsos cuando se alcanzan ciertos umbrales.",
+        "El Banco Nacional de Kazajistán se centró inicialmente en la moneda digital minorista. Más adelante amplió el estudio a usos mayoristas, como la liquidación de valores, las aplicaciones con monedas estables y los pagos transfronterizos y sociales. El programa de 2023 contemplaba los dos entornos, de producción y de experimentación o I+D. El informe previsto para diciembre definiría parámetros para la arquitectura objetivo.",
+        "El tenge digital combina el efectivo con el dinero escritural y admite operaciones con y sin conexión. Cuenta con respaldo estatal y un único emisor, el Banco Nacional, lo que lo distingue de las criptomonedas. El etiquetado de fondos permite identificar su destino, controlar el gasto público y hacerlo más transparente.",
+        "Un sector financiero dinámico es necesario para captar el capital privado que exige la economía verde. Alcanzar emisiones netas cero en 2060 requerirá inversiones anuales considerables, a la vez que el Estado debe financiar capital humano y protección social. Un sistema financiero sólido mejora la eficacia de la mitigación climática. Para fortalecerlo, el estudio recomienda mejorar la regulación prudencial, aumentar la transparencia del apoyo estatal y pasar de la subvención de intereses y los préstamos dirigidos a mecanismos de influencia indirecta.",
+        "El Gobierno avanzó con la creación en 2018 del Centro de Finanzas Verdes del AIFC, que promueve estos instrumentos. El Centro establece reglas obligatorias para los emisores de bonos verdes que cotizan en AIX y exige una verificación independiente. La Bolsa de Valores de Kazajistán (KASE) también promueve sus emisiones. En Kazajistán, sin embargo, predominan los emisores del sector público, incluidas empresas estatales y entidades financieras internacionales. Se podría ampliar la capacidad facilitando emisiones de bancos locales para reforzar su capacidad de absorción de pérdidas. Una mejor regulación prudencial ayudaría a canalizar capital privado a proyectos que deben poder escalar, generan beneficios a largo plazo y entrañan riesgos o incertidumbres importantes.",
+        "La revisión de la literatura y de la taxonomía verde del AIFC permite precisar las definiciones. Economía verde es la producción limpia mediante tecnologías de ahorro y fuentes alternativas y renovables. Finanzas verdes son los recursos destinados al desarrollo ambiental sostenible, la responsabilidad social, el crecimiento y la reducción de riesgos y problemas ambientales. Los riesgos ESG proceden del incumplimiento de los principios y afectan al crecimiento estable de la organización. Los instrumentos ESG permiten al inversor responsable evaluar desempeño ambiental, social y de gobernanza. El primer criterio examina el cumplimiento de las normas ambientales, el segundo permite evaluar la contratación de personal cualificado y su motivación, y el tercero mide la eficacia de la gestión."
+      ],
+      "figures": [
+        {
+          "number": 4,
+          "afterParagraph": 4
+        },
+        {
+          "number": 5,
+          "afterParagraph": 11
+        },
+        {
+          "number": 6,
+          "afterParagraph": 12
+        },
+        {
+          "number": 7,
+          "afterParagraph": 13
+        }
+      ]
+    },
+    {
+      "title": "Conclusiones",
+      "paragraphs": [
+        "Las regiones tienen historias nacionales, culturas, recursos y retos de desarrollo sostenible distintos. Las autoras atribuyen la ineficacia que observan en algunos programas verdes y normas ambientales y sociales a la corrupción, la falta de supervisión de autoridades y reguladores y la inacción judicial. También relacionan las emergencias en industrias extractivas, las protestas, los disturbios y la morbilidad y mortalidad durante la pandemia con la actuación de los Estados, el sector privado y los organismos internacionales en materia de ODS.",
+        "Las autoras advierten que las políticas pueden concentrarse en remediar consecuencias ambientales y sociales y silenciar sus causas. El objetivo internacional es erradicar la pobreza con crecimiento sostenible y soluciones sociales y ambientales. La economía verde debe identificar e integrar esos fines. Los organismos internacionales pueden proporcionar datos y ejemplos de buenas prácticas. Los programas nacionales y locales dependen de gobiernos electos, empresas y particulares. En Kazajistán, el éxito exige coordinación de las autoridades ambientales y sociales, los reguladores financieros, los supervisores técnicos, las empresas, los inversores, las instituciones de desarrollo y la sociedad civil.",
+        "Los proyectos sostenibles necesitan recursos adicionales. El mercado de capitales se organizó con bancos de segundo nivel, depositarios centrales y bolsas porque entonces no había otra opción. La arquitectura digital mundial permite orientar la financiación, supervisar el uso de presupuestos e identificar la corrupción y el blanqueo ecológico.",
+        "La transformación digital obliga al Estado a mejorar los servicios públicos, facilitar la participación ciudadana y dar transparencia a las decisiones. En las finanzas, las autoras consideran imprescindible afrontar los riesgos ESG de la digitalización para mejorar la sostenibilidad, la responsabilidad social y la gobernanza en una economía más global.",
+        "La transición de Asia Central y Kazajistán exige coordinación. Un Centro Unificado de Finanzas Verdes permitiría sostener y hacer eficaces los esfuerzos regionales. Los países de la región pueden crear con el sector privado y socios internacionales instrumentos digitales que financien proyectos verdes y contribuyan al futuro sostenible de Asia Central.",
+        "A partir de literatura, normativa y colaboración con el Centro de Finanzas Verdes del AIFC (AIFC-GFC, 2023), el estudio desarrolla una taxonomía de economía verde, finanzas verdes, instrumentos ESG y riesgos ESG adaptada a los estándares y principios aplicables a empresas, proyectos verdes y entidades financieras de Kazajistán. Esa clasificación ayuda a los usuarios de servicios financieros a reconocer los conceptos fundamentales."
+      ]
+    },
+    {
+      "title": "Agradecimientos",
+      "paragraphs": [
+        "El Comité de Ciencia del Ministerio de Ciencia y Educación Superior de la República de Kazajistán financió el estudio mediante la subvención AP 19679105, «Transformación de los instrumentos financieros ESG en el contexto del desarrollo de la economía verde de la República de Kazajistán»."
+      ]
+    },
+    {
+      "title": "Sobre las autoras",
+      "paragraphs": [
+        "Karlygash Abdullaevna Kurbanova, autora de correspondencia, es doctoranda en Finanzas (8D04110) y profesora titular del Departamento de Finanzas y Contabilidad en la Universidad Nacional Kazaja Al-Farabi, en Almaty.",
+        "Svetlana Vladimirovna Romanenko es directora de RVD completions LLP, en Almaty.",
+        "Gaini Kazibaevna Mukhanova es candidata en Ciencias Económicas, profesora asociada y directora del Instituto de Investigación de la Academia de Supervisión Financiera «AML Academy», en Astaná."
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "1. António Guterres Secretary-General of the United Nations (from report A/74/821) (date of access: 18.12.2023)",
+      "urls": [
+        "https://documents-dds-ny.un.org/doc/UNDOC/GEN/N20/102/53/PDF/N2010253.pdf?OpenElement"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "2. Digital tenge [Electronic resource]. (access date: 21.10.2023)",
+      "urls": [
+        "https://nationalbank.kz/ru/page/Digital-Tenge/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "3. Dubrova, M. V., Gusarova, L. V., Zhylina, N. N., Shamsutdinova, M. R., & Ignatyev, V. G. (2021). Financial instruments of “green” economy development in Russia. In E3S Web of conferences (Vol. 262, p. 04002). EDP Sciences.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "4. From reputation laundering to silencing: how “greenwashing” gave birth to “greenhashing.” More details on AdIndex. [Electronic resource]. (access date: 25.10.2023)",
+      "urls": [
+        "https://adindex.ru/news/tendencies/2023/02/17/310628.phtml"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "5. HKSAR Government’s Inaugural Tokenised Green Bond Offering. [Electronic resource]. (access date: 20.10.2023)",
+      "urls": [
+        "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2023/02/20230216-3/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "6. In Kazakhstan, at the beginning of November, the first stage of introducing the digital tenge, a new form of national currency, starts [Electronic resource]. (access date: 23.10.2023)",
+      "urls": [
+        "https://mtrk.kz/ru/2023/10/23/v-kazakhstane-s-nachalom-noyabrya-startue"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "7. Kurbanova, K., Annakuliyeva, G., & Zhumadilova, T. (2021). Economic Growth for Sustainable Development: The CO- VID-19 Pandemic and Tax Instruments.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "8. Manta, O. (2022). Digital financial technologies and green finance, support tools for the sustainable development of the economy. In Creşterea economică în condiţiile globalizării (pp. 23-42).",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "9. Michalski, D., Hawranek, P. (Eds.). (2023). Financial instruments of green transition. In internetowy Kwartalnik Antymonopolowy i Regulacyjny, nr 2(12). DOI: 10.7172/2299-5749.IKAR.2.12.1",
+      "urls": [
+        "https://doi.org/10.7172/2299-5749.IKAR.2.12.1"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "10. Bertayeva, K., Onaltayev, D., Kozhakhmetova, M., Bazarbaev, A., & Kurbanova, K. (2023). “Green” finance in Kazakhstan. In E3S Web of Conferences (Vol. 402, p. 08052). EDP Sciences.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "11. Nguyen, T. C., & Chuc, A. T. (2018). Green finance in Viet Nam: barriers and solutions (No. 886). ADBI Working paper.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "12. Petrov, M. V., Tkachev, V. N., & Turuev, I. B. (2023). Development of National Systems of Green Finance in the Context of Industry 4.0. In Current Problems of the Global Environmental Economy Under the Conditions of Climate Change and the Perspectives of Sustainable Development (pp. 131-141). Cham: Springer International Publishing.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "13. Popkova, E. G., & Sergi, B. S. (Eds.). (2023). Current Problems of the Global Environmental Economy Under the Conditions of Climate Change and the Perspectives of Sustainable Development (Vol. 73). Springer Nature.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "14. Secretary-General’s Roadmap for Digital Cooperation. [Electronic resource]. (access date: 20.10.2023)",
+      "urls": [
+        "https://www.un.org/ru/content/digital-cooperation-roadmap/"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "15. Song, C., Qiu, Z., & Yang, L. (2023). How does digital financial inclusion affect green economic development? A perspective from regional competitions. Elementa: Science of the Anthropocene, 11(1).",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "16. Tian, X., Zhang, Y., & Qu, G. (2022). The Impact of digital economy on the efficiency of green financial investment in China’s provinces. International Journal of Environmental Research and Public Health, 19(14), 8884.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "17. What are green bonds? More details on RBC. [Electronic resource]. (access date: 15.10.2023)",
+      "urls": [
+        "https://trends.rbc.ru/trends/green/60ddcae59a79476590c44ef6"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "18. Zhang, M., & Yin, S. (2023). Can China’s Digital Economy and Green Economy Achieve Coordinated Development?. Sustainability, 15(7), 5666.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "19. Nations, U. (2022). Ecology of Kazakhstan: there are many problems, but there are the most pressing ones. Retrieved 6 Hovember 2023, from United Nations Organization:",
+      "urls": [
+        "https://news.un.org/ru/story/2022/05/1424172"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "20. Adilet. (2021). On approval of the classification (taxonomy) of “green” projects to be financed through “green” bonds and “green” loans. Retrieved 6 Hovember 2023, from Information and legal system of normative legal acts of the Republic of Kazakhstan “Adilet”:",
+      "urls": [
+        "https://adilet.zan.kz/rus/docs/P2100000996"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "21. AIFC-GFC. (2023). AIFC documents on sustainable finance. Retrieved 2023, from AIFC Green Finance Centre:",
+      "urls": [
+        "https://gfc.aifc.kz/en/aifc-documents-on-green-finance"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "22. Lin, B., & Ma, R. (2022). How does digital finance influence green technology innovation in China? Evidence from the financing constraints perspective. Journal of environmental management, 320, 115833.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "23. Liu, J., Jiang, Y., Gan, S., He, L., & Zhang, Q. (2022). Can digital finance promote corporate green innovation?. Environmental Science and Pollution Research, 29(24), 35828-35840.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "24. Feng, S., Zhang, R., & Li, G. (2022). Environmental decentralization, digital finance and green technology innovation. Structural Change and Economic Dynamics, 61, 70-83.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "25. Rao, S., Pan, Y., He, J., & Shangguan, X. (2022). Digital finance and corporate green innovation: quantity or quality?. Environmental Science and Pollution Research, 29(37), 56772-56791.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "26. Yang, W., Chen, Q., Guo, Q., & Huang, X. (2022). Towards sustainable development: How digitalization, technological innovation, and green economic development interact with each other. International Journal of Environmental Research and Public Health, 19(19), 12273.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "27. Nguyen, T. C., & Chuc, A. T. (2018). Green finance in Viet Nam: barriers and solutions (No. 886). ADBI Working paper.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "28. Zhang, M., & Yin, S. (2023). Can China’s Digital Economy and Green Economy Achieve Coordinated Development?. Sustainability, 15(7), 5666.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "29. Su, C., Lyu, W., & Liu, Y. (2022). The relationship between digital RMB and digital economy in china. arXiv preprint arXiv:2205.14517.",
+      "urls": [
+        "https://arxiv.org/abs/2205.14517"
+      ],
+      "lang": "en"
+    },
+    {
+      "label": "30. Pangarso, A., Sisilia, K., Setyorini, R., Peranginangin, Y., & Awirya, A. A. (2022). The long path to achieving green economy performance for micro small medium enterprise. Journal of Innovation and Entrepreneurship, 11(1), 1-19.",
+      "urls": [],
+      "lang": "en"
+    },
+    {
+      "label": "31. UNDP Resident Representative in Kazakhstan Yakup Berish SUGET Ecology of Kazakhstan: there are a lot of problems, but there are the most “burning”. May 19, 2022 Climate and Environment (date of reference: 18.12.2023)",
+      "urls": [
+        "https://news.un.org/ru/story/2022/05/1424172"
+      ],
+      "lang": "en"
+    }
+  ]
+}
