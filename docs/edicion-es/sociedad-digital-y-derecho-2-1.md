@@ -2,7 +2,7 @@
 
 Svetlana Vladimirovna Romanenko. Capítulo 2, «Regulación jurídica de la interacción entre el aparato estatal y la sociedad civil en el espacio digital». Monografía colectiva editada por S. T. Seidumanov y D. L. Baideldinov, Almaty, 2024. ISBN 978-601-304-148-3.
 
-Edición en español en curso. Este archivo abarca las páginas impresas 70–155 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
+Edición en español en curso. Este archivo abarca las páginas impresas 70–173 de las 123 páginas del capítulo y el párrafo que continúa al inicio de la página 174. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
 
 ## 2.1. Aspectos jurídicos de la incorporación de tecnologías digitales a la administración pública
 
@@ -780,6 +780,216 @@ En 2007 se abrió en Kazajistán el Centro de Atención a la Población (TsON), 
 
 El artículo 1 de la Ley de Servicios Públicos define la corporación estatal como una persona jurídica creada para prestar servicios públicos a ciudadanos y personas jurídicas conforme a la legislación de Kazajistán. Uno de sus fines principales es garantizar la igualdad de acceso, reducir la burocracia y ofrecer un sistema transparente y sujeto a rendición de cuentas. La igualdad, la eliminación de trabas administrativas, la transparencia, la rendición de cuentas y la mejora continua son principios de la prestación de servicios. Trámites como el registro de bienes inmuebles y el otorgamiento de poderes ya podían realizarse mediante plataformas en la nube, sin intermediarios. La monografía cita como ejemplo un asistente conversacional para agentes privados de ejecución judicial, que permite evitar comisiones adicionales y facilita el acceso y la transparencia.[^servicios-kz]
 
+### Páginas 156–157
+
+El informe A/74/821 del Grupo de Alto Nivel sobre la Cooperación Digital, «Hoja de ruta para la cooperación digital: aplicación de las recomendaciones», propone un enfoque integral y coordinado de la seguridad y la cooperación digitales ante la rápida evolución de la tecnología. Parte de la necesidad de fortalecer la cooperación mundial para obtener beneficios económicos y sociales y reducir los riesgos de las amenazas cibernéticas y la desinformación. Señala que «las tecnologías digitales tienen un gran potencial de transformación constructiva, pero también pueden agudizar las divisiones existentes y aumentar la desigualdad económica y de otro tipo». Una prioridad es el acceso universal a internet, especialmente en los países de ingresos bajos y entre los grupos marginados. En el momento del informe, «solo el 53,6 % de la población mundial utiliza internet, lo que significa que unos 3.600 millones de personas carecen de acceso al mundo digital». Los fines de la regulación jurídica están ligados a sus tareas. En el ámbito digital, una de ellas es establecer un marco que equilibre la protección de los derechos de quienes participan en relaciones jurídicas digitales con la necesidad de regular los procesos tecnológicos, incluido internet.[^hoja-ruta-onu]
+
+La monografía atribuye a V. M. Korelski y V. D. Perevalov la definición de regulación jurídica como «la intervención deliberada del Estado en las relaciones sociales para ordenarlas, protegerlas y estabilizarlas, especialmente en el contexto de la digitalización, donde surgen nuevos desafíos y tareas para el derecho».[^korelski]
+
+La hoja de ruta presta especial atención a la ciberseguridad y los derechos humanos. La inteligencia artificial y el reconocimiento facial pueden mejorar la vida de las personas. Si su aplicación carece de una regulación estricta conforme a estándares internacionales, también pueden facilitar vulneraciones de derechos. El documento subraya que «las decisiones sobre la vida o la muerte no deben delegarse en máquinas». Esta afirmación refuerza la necesidad de normas éticas para diseñar y utilizar la tecnología.[^hoja-ruta-onu]
+
+La cooperación digital mundial debe fundarse en la confianza, la seguridad y la transparencia, e incluir el desarrollo de normas internacionales de conducta en el ciberespacio. Se invita a los Estados miembros a elaborar estándares universales que favorezcan el desarrollo sostenible y protejan las infraestructuras críticas. El documento señala que «proteger eficazmente los datos personales y el derecho a la privacidad conforme a las normas internacionales es una prioridad».[^hoja-ruta-onu] V. E. Volkov advierte que «la infraestructura técnica específica para transmitir información digital exige atribuir derechos y obligaciones particulares a los intermediarios de la información, es decir, a quienes facilitan la transmisión de datos en la red y el acceso a sus recursos. Entre ellos figuran los proveedores de acceso y alojamiento, los buscadores, los agregadores de noticias y las redes sociales».[^volkov]
+
+### Páginas 158–160
+
+La Estrategia Nacional de Ciberseguridad de Estados Unidos de 2023 propone crear un ecosistema digital seguro y resiliente frente a amenazas presentes y futuras. Según la introducción citada, «las tecnologías digitales han transformado nuestro mundo, pero también han abierto oportunidades para los ciberdelincuentes, los Estados autoritarios y otros actores que buscan desestabilizar la democracia, la economía y la vida privada».[^estrategia-ciber-eeuu]
+
+La estrategia sostiene que «una parte excesiva de la responsabilidad por la seguridad recae sobre los usuarios individuales y las organizaciones pequeñas». Las grandes empresas y los organismos públicos deben asumir una parte mayor de la protección de los datos y las infraestructuras críticas. La estrategia añade que «la defensa colectiva no puede depender de la vigilancia constante de los actores más vulnerables del ecosistema digital». Para distribuir las obligaciones de forma más sistemática y equilibrada, prevé requisitos obligatorios para sectores críticos, colaboración con el sector privado y medidas federales de protección más sólidas. Las inversiones a largo plazo buscan construir sistemas resilientes, reducir vulnerabilidades y dificultar que las amenazas se materialicen. El texto sostiene que «la inversión tecnológica debe incorporar la ciberseguridad desde el inicio para reducir riesgos en los sistemas futuros, como los de computación cuántica e inteligencia artificial». Da prioridad a resolver vulnerabilidades sistémicas de las tecnologías existentes y proteger la internet de las cosas (IoT), cada vez más presente en las infraestructuras y en la vida cotidiana.[^estrategia-ciber-eeuu]
+
+La legislación debe promover estándares de seguridad que protejan a las personas usuarias y atribuyan a los fabricantes responsabilidad por sus productos. La cooperación internacional ocupa un lugar central. Según el documento citado, «Estados Unidos colaborará con sus aliados para establecer normas comunes de conducta en el ciberespacio y responder a las amenazas procedentes de Estados autoritarios». La coordinación internacional protege las cadenas de suministro de TIC y facilita la respuesta a las amenazas mundiales. La estrategia destaca la responsabilidad de los Estados por sus actuaciones y llama a «cambiar de raíz la dinámica del entorno digital para favorecer a quienes lo defienden y dificultar de forma sostenida la actuación de quienes intentan atacarlo».[^estrategia-ciber-eeuu]
+
+El uso de criptomonedas por participantes de mala fe es uno de los riesgos de fraude comercial. El análisis comparado de la autora distingue tres grupos de países según el régimen que aplican a las criptomonedas: los que carecen de regulación, los que las prohíben y los que las regulan por ley. En el primer grupo, las autoridades observan provisionalmente la evolución del mercado y advierten a la población de los riesgos. Según la autora, el aumento de operaciones sin supervisión puede favorecer la aparición de actividades fraudulentas.
+
+El fraude comercial con tecnologías y activos digitales es una conducta ilícita que busca engañar y obtener un beneficio indebido en la actividad comercial. Puede implicar el uso o la apropiación ilícita de criptomonedas, tokens, NFT y otros activos. Entre sus formas figuran la suplantación de identidad mediante *phishing*, el fraude con billeteras de criptomonedas y las operaciones fraudulentas con tokens y contratos inteligentes. El alcance va desde la pérdida del control de una billetera hasta tramas complejas de engaño a inversores.
+
+Los riesgos abarcan pérdidas financieras ocasionadas por accesos no autorizados, daño reputacional, amenazas a la seguridad de los datos y consecuencias jurídicas, incluida la responsabilidad penal. También incluyen la pérdida de control sobre los activos, la divulgación de información confidencial, la vulneración de derechos de los consumidores y el incumplimiento de la legislación digital. La pérdida directa de fondos es uno de los riesgos principales para usuarios e inversores. La irreversibilidad de las transacciones en una cadena de bloques dificulta recuperar activos una vez transferidos. El fraude deteriora la percepción pública de los activos digitales y puede reducir el atractivo de la inversión y estancar el mercado.
+
+### Páginas 160–163
+
+La monografía analiza el grupo empresarial «Dzeta» mediante un caso basado en hechos. Los nombres y las denominaciones se han sustituido en el original. El caso sirve para examinar cómo se aplican las normas y cómo actúan las autoridades reguladoras ante un posible supuesto de delincuencia organizada transnacional.
+
+El grupo internacional «Dzeta» tenía su sociedad matriz en la República de Corea, su sede en Singapur y representaciones en Emiratos Árabes Unidos, la India, las Islas Vírgenes Británicas, Vietnam, Camboya y Kazajistán. Operaba en 20 países. Sus actividades incluían el comercio de piedras preciosas, una plataforma de intercambio de criptomonedas, tiendas físicas y en línea, bienes inmuebles, tecnologías de la información, cadenas de bloques y sociedades de inversión.
+
+En mayo de 2020, primer año del caso, TD, director técnico del grupo y ciudadano de la República de Corea, celebró un acuerdo con P, socio de la misma nacionalidad, para promover el plan de marketing del grupo en Kazajistán y Asia. Las partes fueron la Compañía 1, en la que TD ejercía de director técnico, y la Compañía 2, propiedad de P. Las dos sociedades estaban constituidas en la República de Corea. El acuerdo abarcaba la promoción del plan «Dzeta KZ» mediante un NFT denominado DZT. Según la monografía, se eligió Kazajistán por sus requisitos formales de inversión de capital y por la falta de control regulatorio en este ámbito.
+
+P ya tenía experiencia con proyectos en el país y trabajaba con D, director de nacionalidad kazaja, y U, fundador de nacionalidad coreana. Según la cronología de la obra, la Compañía 3 se abrió en marzo de 2020 conforme al acuerdo entre TD y P. D y U eran fundadores de esa sociedad y debían prestar servicios de ejecución del plan en Kazajistán. Se anunciaban a particulares rendimientos de hasta el 900 % anual, en dólares estadounidenses.
+
+**Figura 2.** Estructura de «Dzeta KZ» (p. 162). La imagen original incluye un rótulo interno con el número 1.
+
+```mermaid
+flowchart TB
+  g["Grupo Dzeta, Compañía 5<br/>Singapur, Dubái e Islas Vírgenes"] --> a["Compañía 1<br/>República de Corea · titular: TD"]
+  b["Compañía 2<br/>República de Corea · titular: P"] --> c["Acuerdo entre TD y P"]
+  a --> c
+  c --> d["Compañía 3 · Kazajistán<br/>D: fundador y director · U: fundador"]
+  c --> e["Compañía 4 · Kazajistán, AIFC<br/>TD y P: fundadores · D: director"]
+  d --> f["Depositantes de Kazajistán, la CEI y otros países"]
+  e --> h["Plataforma de criptomonedas · Kazajistán, AIFC"]
+  h --> i["Depositantes de Kazajistán, la CEI y otros países"]
+  f -.-> i
+```
+
+TD, P, D y U representaban al grupo en Kazajistán desde 2020. Según la monografía, TD y la Compañía 1 carecían de documentos que acreditaran sus facultades de representación en el país. En septiembre de 2020, TD y P inscribieron la Compañía 4 como participante del Centro Financiero Internacional de Astaná (AIFC) y nombraron a D en la dirección. Su actividad declarada consistía en prestar servicios informáticos y desarrollar software. Para esas actividades bastaba, según la obra, el certificado de participante. Sin embargo, la Compañía 4 ofrecía servicios de negociación de criptomonedas y gestión de inversiones, sujetos a licencia. Según las declaraciones de testigos que recoge la monografía, las compañías 3 y 4 captaron millones de dólares de depositantes para el plan de marketing, en contravención de la legislación kazaja.
+
+En junio de 2021, segundo año del caso, la Compañía 4 obtuvo en el AIFC una licencia para operar una plataforma de criptomonedas. Por medio de ella se ofrecía a los depositantes la posibilidad de ingresar fondos en las billeteras del plan y retirarlos. La licencia no confería, según la autora, autorización para recibir efectivo del público y constituir depósitos remunerados.
+
+La obra describe como práctica recurrente del grupo cerrar sociedades activas y abrir nuevas con D y P en funciones de fundación y dirección, tras recibir reclamaciones por el bloqueo de depósitos y el impago de rendimientos.
+
+La publicidad presentaba el plan como un proyecto diversificado basado en cadenas de bloques. Prometía rendimientos procedentes de las actividades de Dzeta mediante el token DZT. La primera etapa ofrecía una plataforma en línea para realizar operaciones con ese token.
+
+Empleados del grupo recibían efectivo, explicaban por escrito el modelo de negocio y entregaban folletos que prometían rendimientos. El organizador de la Compañía 3 afirmaba que en Corea del Sur las operaciones se basaban en la confianza y que bastaba «estrecharse la mano», sin entregar documentación. También decía haber recibido allí efectivo como garantía frente a posibles riesgos.
+
+El plan se concibió, según la obra, como una campaña publicitaria cuyos gastos Dzeta estaba dispuesta a asumir durante tres años. La monografía atribuye al abogado de la sociedad, UK, la redacción de un contrato sin garantía de rentabilidad, concebido para evitar un proceso penal. Preveía someter las controversias a un tribunal arbitral permanente en el que el propio abogado ejercía de árbitro. Una segunda versión incluía una cláusula de rendimiento del 900 % anual.
+
+### Páginas 164–165
+
+**Figura 3.** Estructura y servicios anunciados de la plataforma DZT (p. 164). El rótulo interno del original usa el número 2.
+
+| Elemento | Descripción de la figura |
+| --- | --- |
+| Acceso | La plataforma podía utilizarse desde computadoras y dispositivos móviles. |
+| Alta | Requería confirmar un número de teléfono y una dirección de correo electrónico. |
+| Billetera DZT | Permitía consultar el saldo, comprar tokens y retirarlos. |
+| Servicios vinculados | DZT World y el servicio de subastas. |
+| Seguridad | La plataforma anunciaba una tecnología específica para proteger los activos de los usuarios. |
+
+Los participantes entregaban efectivo en dólares a empleados del grupo para comprar bitcoin y constituir depósitos en billeteras electrónicas. Después, el bitcoin se canjeaba por un depósito al tipo que fijaba la empresa, expresado como 1 USD en el original. Cada depositante podía seguir en la aplicación cómo se acumulaba el rendimiento. Los retiros en bitcoin estaban sujetos a una comisión del 5 al 20 % del importe. Los empleados también podían efectuar retiros en efectivo en dólares a petición de los depositantes.
+
+**Figura 4.** Condiciones de rendimiento anunciadas por la plataforma (p. 164, rótulo interno n.º 3, plataforma EKO).
+
+| Concepto | Condiciones que muestra la figura |
+| --- | --- |
+| Compra del paquete | De 500 a 16.000 USD. |
+| Plazo y rendimiento anunciados | De 240 a 300 días, según el paquete. Rendimiento del 200 % en el período y retiros diarios. |
+| Salto de nivel (*upgrade*) | Quienes no retiraban fondos durante el período podían subir de nivel a los 120 o 180 días. Rendimiento anunciado para el período superior en un 200 %. |
+
+La obra describe también un programa de subida de nivel por el que se ofrecía duplicar el depósito. Para participar había que mantener en la billetera los intereses devengados hasta el vencimiento y abrir antes de esa fecha una billetera adicional por al menos 500 USD o atraer nuevos depositantes. En este último caso se calculaban comisiones sobre los depósitos de las personas captadas. El plan abonaba esas comisiones por recomendación conforme a un modelo de comercialización en red.
+
+**Figura 5.** Bonificaciones por recomendación anunciadas (p. 165, rótulo interno n.º 4, plataforma EKO).
+
+| Paquete (USD) | Participantes captados | Nivel y porcentaje indicados |
+| --- | --- | --- |
+| 500 | 1 | I: 15 %. |
+| 1.000 | 2 | I: 15 % · II: 10 %. |
+| 2.000 | 3 | I: 15 % · II: 10 % · III: 5 %. |
+| 4.000 | 4 | I: 15 % · II: 10 % · III: 5 % · IV: 3 %. |
+| 8.000 | 5 | I: 15 % · II: 10 % · III: 5 % · IV: 3 % · V: 2 % · …XII: 1 %. |
+| 16.000 | 6… | I: 15 % · II: 10 % · III: 5 % · IV: 3 % · V: 2 % · …XVI: 1 %. |
+
+En diciembre de 2021 el grupo listó el token en varias plataformas de criptomonedas y trasladó las billeteras del plan a la plataforma de la Compañía 4. Según la obra, la Compañía 3 se cerró después de las reclamaciones por el bloqueo de depósitos y la falta de pago de rendimientos, mientras seguía abierto un procedimiento civil.
+
+| Dato del proyecto de inversión | Valor consignado |
+| --- | --- |
+| Tipo de token | ERC20 en Ethereum. |
+| Precio de colocación | 0,55 USD. |
+| Oferta total | 500.000.000 USD, unidad consignada en el original. |
+
+### Páginas 166–169
+
+El proyecto preveía una plataforma del grupo que pertenecía a la Compañía 5, constituida en las Islas Vírgenes Británicas. El token podía utilizarse como medio de intercambio. Según la documentación que cita la monografía, podía elegirse entre más de 10.000 piedras preciosas y piezas de joyería en la plataforma gestionada por dicha empresa. Los NFT permitían comprobar la información y seguir las operaciones. El grupo presentaba las ventas en consignación y su programa de garantía de precios como elementos que hacían fiables las transacciones.
+
+**Figura 6.** Listado en la plataforma DZT (p. 166). La figura presenta el siguiente esquema de relaciones:
+
+- El participante accede a la plataforma de criptomonedas y a la plataforma DZT. La plataforma DZT se conecta a la plataforma de criptomonedas. El listado vincula DZT con la billetera y el área de servicios.
+- La billetera incluye el token DZT, DZT NFT y la gestión de ventas. Se conecta con el área de *staking*, en la que las recompensas se dividen entre «Available DZT» y «Safe DZT».
+- «Available DZT» se vincula a la billetera y «Safe DZT» al pago en el área de servicios. Esta abarca DZT World y la subasta.
+
+El equipo de desarrollo utilizaba el token propio para la gobernanza. Los responsables y desarrolladores decidían inicialmente cómo evolucionaría el proyecto y preveían transferir esa función a la comunidad. La comunidad DZT podría votar sobre su gestión cotidiana y desarrollo, y los titulares podrían delegar su voto en otros usuarios.
+
+El precio máximo registrado a abril de 2022, tercer año del caso, fue de 1,022 USD. El mínimo se registró en marzo de 2023, cuarto año, y fue de 0,00012111 USD. En el momento de redactarse la obra, los depositantes afirmaban que el grupo había suspendido los pagos. Los sitios oficiales no informaban de las causas de la suspensión. Las personas afectadas presentaron denuncias y reclamaciones ante los organismos encargados de hacer cumplir la ley.
+
+**Figura 6.** Operaciones en la plataforma (p. 167). Se conserva el número repetido en el original; el pie impreso menciona «TAE» y el rótulo de la imagen identifica las operaciones como NFT.
+
+- El participante accede a DZT World y a la subasta. DZT World abarca piedras preciosas, joyas y ventas en consignación. La subasta recibe pujas en tokens DZT. Una puja ganadora se vincula al NFT de la persona participante.
+- El esquema vincula los pagos por los bienes y la utilización del token en la subasta con la billetera DZT. Esta conecta con la billetera de quema de tokens (*Burn*) y con la billetera de ventas.
+
+En diciembre de 2020 se bloqueó el acceso de los depositantes de «Dzeta KZ» a sus billeteras. Según las condiciones, podían retirar cada día la parte correspondiente al tiempo transcurrido a lo largo de un plazo de 120 a 180 días, según el depósito, o mantener los fondos para subir de nivel. Al finalizar el período devengaban intereses diarios, también retirables. Los primeros depósitos se abrieron a principios de agosto de 2020. Solo podían retirarse a finales de diciembre y los intereses podían cobrarse en los 120 días siguientes, hasta finales de abril de 2021 en ese caso. Los demás depósitos se abrieron más tarde y sus titulares no pudieron retirar los fondos.
+
+Los depositantes denunciaron el bloqueo ante la oficina central y los representantes del grupo en Kazajistán. La oficina central remitió las reclamaciones a la oficina kazaja. D, al frente de la Compañía 3, dejó de responder y el personal de la oficina adujo problemas técnicos. Se registraron seis denuncias contra un grupo de personas físicas y jurídicas. La obra cifra en 115.000 USD los fondos aportados por los afectados en Kazajistán y en varios millones de dólares los intereses reflejados en las billeteras durante el período.
+
+**Figura 7.** Organismos de Kazajistán facultados para realizar diligencias de indagación, investigaciones y actividades operativas de búsqueda (p. 168).
+
+| Organismo | Funciones que recoge la figura |
+| --- | --- |
+| Fiscalía General | Proteger y restablecer los derechos y libertades vulnerados y los intereses legítimos de las personas jurídicas, la sociedad y el Estado. |
+| Ministerio del Interior | Coordinar la lucha contra la delincuencia, el mantenimiento del orden y la seguridad públicos. |
+| Agencia de Seguimiento Financiero | Combatir el lavado de activos y la financiación del terrorismo, y prevenir, detectar e investigar infracciones económicas y financieras. |
+| Agencia Anticorrupción | Combatir la corrupción, detectar y detener las infracciones, esclarecerlas e investigarlas. |
+
+La monografía indica que la investigación debía determinar en qué medida participó el personal del grupo en una organización delictiva conforme al artículo 262 del Código Penal de Kazajistán. La autora describe una dirección que elabora el plan de actuación y controla la actividad delictiva. El organizador fija el plan y selecciona las formas y los métodos de actuación ilícita. Los dirigentes distribuyen las funciones y planean actividades adicionales. Los ejecutores realizan los actos, los cómplices colaboran u ocultan sus resultados y los instigadores inducen a otras personas mediante el engaño, información falsa o sobornos, entre otros medios.[^codigo-penal-2023]
+
+Kazajistán combate la delincuencia transnacional conforme a su legislación nacional. La Ley n.º 40-IV, de 4 de junio de 2008, ratificó la Convención de las Naciones Unidas contra la Delincuencia Organizada Transnacional, aprobada el 15 de noviembre de 2000 en la 62.ª sesión plenaria del 55.º período de sesiones de la Asamblea General. Define conceptos como «grupo delictivo organizado», «delito grave» y «grupo estructurado» para distinguir los tipos de asociación delictiva, su complejidad y su grado de organización, y sentar una base para la cooperación internacional. Un grupo delictivo presenta mayor organización y estabilidad que un grupo de personas que actúan de común acuerdo previo.[^convencion-delincuencia]
+
+### Páginas 170–171
+
+**Figura 8.** Funciones y papeles que la autora atribuye a los participantes de «Dzeta KZ» (p. 170).
+
+| Papel en la figura | Personas o funciones descritas |
+| --- | --- |
+| Organización del grupo | TD, director técnico y ciudadano coreano. Presidente de la oficina central, Compañía 5. |
+| Dirección del proyecto | P, socio de nacionalidad coreana, y representante del grupo en Kazajistán por poder, también de nacionalidad coreana. |
+| Dirección local | D, de nacionalidad kazaja, cofundó y dirigió la Compañía 3 y dirigió la Compañía 4. U, de nacionalidad coreana, fundó la Compañía 3. |
+| Intermediación | UK, abogado de nacionalidad kazaja vinculado a una firma jurídica y un tribunal arbitral. Contable de nacionalidad kazaja. Director financiero de nacionalidad coreana. |
+| Ejecución e intermediación con participación en beneficios | Dos personas de nacionalidad kazaja, una de ellas intérprete, captaban participantes y percibían intereses y bonificaciones. En ambos casos se indican 40 personas en diciembre de 2020. |
+| Ejecución | Dos personas de nacionalidad kazaja. Una había captado a 22 personas en noviembre de 2020 y tenía 35.800 seguidores en Instagram. La otra captaba participantes, colocaba depósitos por millones de dólares y tenía 36.100 seguidores en Instagram. |
+| Instigación, según las categorías de la figura | Ciudadanos kazajos que captaban participantes. Depositantes de otros países: más de 100.000 contactos en grupos de WhatsApp, Telegram, Instagram y Facebook, en conjunto. |
+
+La monografía indica que la policía del distrito de Bostandyk, en Almaty, dejó sin examinar una denuncia colectiva en papel de enero de 2021 y una segunda denuncia colectiva presentada por vía electrónica en mayo del mismo año.
+
+Al mismo tiempo, los afectados presentaron una denuncia colectiva ante el Departamento de Investigaciones Económicas de la ciudad de Almaty (DIE), adscrito a la Agencia de Seguimiento Financiero de Kazajistán. El DIE comunicó que la investigación preliminar del fraude competía a los organismos del Ministerio del Interior y remitió el expediente al Departamento de Policía de Almaty. La denuncia registrada se archivó por no apreciarse elementos constitutivos de delito.
+
+En mayo de 2022, ante la inacción de los investigadores de los distritos de Bostandyk y Auezov, los afectados acudieron a la Fiscalía del distrito de Auezov. A finales de ese mes, la policía de Auezov abrió una causa penal e inició la investigación previa al juicio por presunto fraude cometido por un grupo delictivo, con captación de fondos en cuantía especialmente elevada. La calificación citada es la del artículo 190, apartado 4, punto 2, del Código Penal de Kazajistán.[^codigo-penal-2023]
+
+**Figura 9.** Denuncias dirigidas a organismos públicos y remisión de los expedientes (p. 171).
+
+```mermaid
+flowchart TB
+  d(["Denuncias de las personas afectadas"]) --> e["DIE de Almaty<br/>Agencia de Seguimiento Financiero"]
+  d --> b["Policía de Bostandyk, Almaty<br/>Ministerio del Interior"]
+  d --> f["Fiscalía de Auezov, Almaty"]
+  f -.-> e
+  e -.-> p["Departamento de Policía de Almaty<br/>Ministerio del Interior"]
+  p -.-> a["Policía de Auezov, Almaty<br/>Ministerio del Interior"]
+```
+
+En octubre de 2022 se presentó otra reclamación ante la Fiscalía de Auezov por la demora de la investigación y la inacción de los investigadores del distrito. En noviembre, la Fiscalía desestimó la reclamación mediante resolución.
+
+### Páginas 172–173
+
+**Figura 10.** Reclamaciones de las personas afectadas por la inacción de organismos públicos (p. 172).
+
+```mermaid
+flowchart TB
+  q(["Reclamaciones por inacción de organismos públicos"]) --> ad["Administración de la Presidencia de Kazajistán"]
+  q --> af["Agencia de Seguimiento Financiero"]
+  q --> mi["Ministerio del Interior"]
+  ad -.-> mi
+  ad -.-> af
+  af -.-> e["DIE de Almaty<br/>Agencia de Seguimiento Financiero"]
+  mi -.-> p["Departamento de Policía de Almaty<br/>Ministerio del Interior"]
+  p -.-> a["Policía de Auezov, Almaty<br/>Ministerio del Interior"]
+```
+
+En diciembre de 2022 los afectados presentaron ante la Administración de la Presidencia de Kazajistán una reclamación sobre la actividad de Dzeta y la inacción de las autoridades encargadas de investigar el caso. La monografía indica que los funcionarios responsables remitieron las reclamaciones a quienes eran objeto de ellas.
+
+Ese mismo mes, los afectados comunicaron a las instituciones reguladoras del mercado financiero las presuntas actividades ilícitas del grupo. Acudieron a la Agencia de Regulación y Desarrollo del Mercado Financiero, la Agencia de Seguimiento Financiero y el Centro Financiero Internacional de Astaná. Según el relato de la autora, la información no fue atendida. En la fecha de redacción de la monografía, la Fiscalía de Almaty había remitido la causa penal al DIE de esa ciudad.
+
+D y U, representantes oficiales del grupo en Kazajistán, salieron del país. La monografía señala que otros participantes visitaban periódicamente Kazajistán y participaban en foros intergubernamentales de inversión. Sostiene asimismo que la plataforma de criptomonedas que habían inscrito seguía operando con ciudadanos kazajos y captando fondos.
+
+**Figura 11.** Información sobre el presunto fraude comunicada a los reguladores del mercado de activos digitales (p. 173). La figura vincula las comunicaciones de los afectados con tres destinatarios: la Agencia de Seguimiento Financiero, la Agencia de Regulación y Desarrollo del Mercado Financiero y el Centro Financiero Internacional de Astaná.
+
+A partir de la información disponible, la autora plantea tres hipótesis sobre las infracciones que atribuye a los responsables de Dzeta:
+
+- El proyecto entero era una pirámide financiera que, sin otras actividades empresariales, redistribuía el dinero de los depositantes entre sus distintos niveles.
+- Los responsables de Kazajistán se excedieron en sus facultades en interés propio y, por iniciativa propia, hicieron cerrar las billeteras personales de los depositantes a través de la dirección de la sociedad matriz.
+- El proyecto kazajo excedía por completo las facultades concedidas, no formaba parte de Dzeta y utilizaba ese nombre como cobertura para obtener un beneficio económico.
+
+La autora entiende que cualquiera de estas hipótesis implicaría una infracción de la legislación de Kazajistán. A continuación examina las posibles consecuencias para los organizadores, ejecutores, intermediarios e instigadores.
+
+### Páginas 173–174
+
+Los afectados denunciaron la captación de dinero en moneda extranjera con un rendimiento garantizado. La persona jurídica que realizó esas operaciones carecía de la licencia correspondiente. Según la interpretación de la autora, los hechos justificaban abrir una causa penal por actividad empresarial o bancaria ilegal conforme al artículo 214, apartado 2, del Código Penal de Kazajistán, por haber intervenido un grupo de personas y tratarse de una cuantía especialmente elevada.[^codigo-penal-2023]
+
 [^ocde-riesgos]: OCDE. [Recomendación del Consejo sobre la gestión de los riesgos de seguridad digital para la prosperidad económica y social](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415).
 [^govtech]: Banco Mundial. [GovTech Maturity Index: The State of Public Sector Digital Transformation](https://documents1.worldbank.org/curated/en/495831623303257484/pdf/GovTech-Maturity-Index-The-State-of-Public-Sector-Digital-Transformation.pdf), 2021. Fuente de la figura 2 de la monografía.
 [^decreto-621]: Presidencia de Kazajistán. [Decreto n.º 621 de 10 de enero de 2018](https://adilet.zan.kz/rus/docs/U1800000621).
@@ -885,3 +1095,8 @@ El artículo 1 de la Ley de Servicios Públicos define la corporación estatal c
 [^obusheva]: Обушева К. А. [Цифровая трансформация государственного управления](https://moluch.ru/archive/415/91855). Молодой ученый, n.º 20 (415), pp. 490–493, 2022.
 [^matuzov]: Матузов Н. И., Малько А. В. Теория государства и права: Учебник. Moscú, Юристъ, 2004, pp. 230–231. Referencia consignada por la monografía para los criterios de evaluación.
 [^egif-nota]: La nota de la p. 153 remite a la [Recommendation of the Council on Digital Security Risk Management for Economic and Social Prosperity](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415) de la OCDE.
+[^hoja-ruta-onu]: Naciones Unidas. [Hoja de ruta para la cooperación digital: aplicación de las recomendaciones del Grupo de Alto Nivel sobre la Cooperación Digital, A/74/821](https://documents.un.org/doc/undoc/gen/n20/102/53/pdf/n2010253.pdf). Las citas se traducen del pasaje que reproduce la monografía.
+[^korelski]: Теория государства и права, editado por В. М. Корельский y В. Д. Перевалов. Moscú, ИНФРА М-Норма, 1997, 570 pp. ISBN 5-86225-404-4. El original enlaza la hoja de ruta de la ONU en la nota que sigue a esta definición y consigna la referencia al manual en la página siguiente.
+[^estrategia-ciber-eeuu]: [Estrategia Nacional de Ciberseguridad de Estados Unidos, 2023, documento citado](https://docs.google.com/document/d/1UGLmc8cVr1dYhPUhJneHafgSlUFTsmXWICe2YPaL5m8/edit). La misma nota de la monografía remite a la [Estrategia Digital del PNUD 2022–2025, versión abreviada en ruso](https://digitalstrategy.undp.org/documents/Digital-Strategy-2022-2025-ABRIDGED-VERSION-PRINT_RU_Interactive.pdf).
+[^codigo-penal-2023]: República de Kazajistán. [Código Penal, Ley n.º 226-V, de 3 de julio de 2014](https://online.zakon.kz/Document/?doc_id=31575252). La nota de la p. 168 cita la versión con modificaciones a 20 de mayo de 2023.
+[^convencion-delincuencia]: República de Kazajistán. [Ley n.º 40-IV, de 4 de junio de 2008, de ratificación de la Convención de las Naciones Unidas contra la Delincuencia Organizada Transnacional](https://adilet.zan.kz/rus/docs/Z080000040_/links).
