@@ -2,7 +2,7 @@
 
 Svetlana Vladimirovna Romanenko. Capítulo 2, «Regulación jurídica de la interacción entre el aparato estatal y la sociedad civil en el espacio digital». Monografía colectiva editada por S. T. Seidumanov y D. L. Baideldinov, Almaty, 2024. ISBN 978-601-304-148-3.
 
-Edición en español en curso. Este archivo abarca las páginas impresas 70–173 de las 123 páginas del capítulo y el párrafo que continúa al inicio de la página 174. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
+Edición en español del capítulo completo, páginas impresas 70–192, incluidos los cinco anexos. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
 
 ## 2.1. Aspectos jurídicos de la incorporación de tecnologías digitales a la administración pública
 
@@ -990,6 +990,243 @@ La autora entiende que cualquiera de estas hipótesis implicaría una infracció
 
 Los afectados denunciaron la captación de dinero en moneda extranjera con un rendimiento garantizado. La persona jurídica que realizó esas operaciones carecía de la licencia correspondiente. Según la interpretación de la autora, los hechos justificaban abrir una causa penal por actividad empresarial o bancaria ilegal conforme al artículo 214, apartado 2, del Código Penal de Kazajistán, por haber intervenido un grupo de personas y tratarse de una cuantía especialmente elevada.[^codigo-penal-2023]
 
+### Páginas 174–176
+
+En el marco examinado por la autora, solo los bancos comerciales, el operador postal nacional y otras entidades habilitadas pueden captar dinero del público a un tipo de interés fijo. Para ello se exige licencia. Según el apartado 3 del artículo 715 del Código Civil de Kazajistán, se prohíbe a otras personas obtener préstamos de particulares como actividad empresarial. Los contratos correspondientes se consideran nulos desde su celebración.[^civil-kz]
+
+Según la monografía, D, al frente de la Compañía 3, introdujo en Kazajistán un lote de joyas destinado a promocionar el proyecto sin cumplir los trámites aduaneros ni los requisitos de certificación. También se habrían introducido bolsos, ropa y calzado de marcas de lujo sin esos trámites y en perjuicio de sus representantes oficiales. La entrega de bienes y joyas a los depositantes habría vulnerado normas de protección de consumidores y empresarios, prevención del lavado de activos y tributación, entre otras.
+
+La autora sostiene que el grupo cometió infracciones penales de cuantía especialmente elevada en el ámbito económico. Las sociedades habrían perjudicado al Estado al no pagar impuestos ni otros ingresos presupuestarios obligatorios. La plataforma de criptomonedas DZT anunció en los medios de comunicación que su volumen de operaciones previsto era de 200 millones de dólares diarios.
+
+Si se acreditara que existían ingresos empresariales legítimos y que con ellos se financiaba el plan de marketing de Dzeta, correspondería determinar los ingresos ocultos de las personas físicas y jurídicas. Según los materiales entregados a los investigadores, más de 73 personas físicas percibieron rendimientos de los paquetes de inversión durante el primer año. Testigos afirmaron que algunos depósitos llegaban a 1 millón de dólares y que cada depositante podía abrir un número ilimitado de paquetes. El personal recomendaba paquetes de 4.000 USD y el paquete máximo ascendía a 16.000 USD.
+
+Para estimar el perjuicio al Estado, la autora parte de 292 depósitos, cifra que el párrafo atribuye a «73 personas × 3 años». La tabla utiliza un horizonte de cuatro años. La autora considera que el número real de depósitos era mucho mayor por el crecimiento geométrico de la pirámide. Señala que los investigadores podrían obtener información sobre los bitcoins recibidos por los agentes desde la billetera de U. Como los ingresos y retiros del plan se procesaban en bitcoin, estima que el volumen efectivo podría determinarse a partir de la dirección de la billetera.
+
+**Tabla 4.** Ingresos imponibles de personas físicas que la autora considera ocultos en Dzeta y estimación del perjuicio al Estado por impuestos impagados. Se conservan las etiquetas, unidades e importes de la edición impresa.[^dzeta-calculo]
+
+| N.º | Concepto | Importe o valor |
+| --- | --- | ---: |
+| 1 | Número de depositantes al 31 de diciembre de 2020 (personas físicas) | 73 |
+| 2 | Número de depositantes en cuatro años (personas físicas) | 292 |
+| 3 | Importe de los paquetes recomendados por los consultores (USD). La fila indica que el importe puede superar los 16.000 USD. | 4.000 |
+| 4 | Depósitos totales, fila 2 × fila 3 (USD) | 1.168.000 |
+| 5 | Tipo de interés anual | 900 % |
+| 6 | Rendimientos percibidos en tres años, según la etiqueta de la fila. Fórmula impresa: fila 4 × fila 5 × 4 años (USD). | 42.048.000 |
+| 7 | Impuesto sobre la renta de las personas físicas retenido en origen (USD) | 4.204.800 |
+| 8 | Tipo de cambio del Banco Nacional de Kazajistán al 28 de septiembre de 2023 (KZT por USD) | 482,77 |
+| 9 | Impuesto sobre la renta retenido en origen, fila 7 × fila 8 (KZT) | 2.029.951.296 |
+
+En la versión del Código Tributario que cita la monografía, el apartado 1 del artículo 320 fija en el 10 % el impuesto individual sobre la renta retenido en origen. El cálculo arroja algo más de 2.000 millones de tenges de impuestos impagados. Se basa en los datos iniciales de los depositantes, sin incorporar los datos efectivos de quienes invirtieron en la supuesta pirámide. La autora estima que el perjuicio real sería varias veces superior.[^tributario-2024]
+
+La autora sostiene que las compañías 3 y 4 falsearon de forma deliberada los ingresos y gastos declarados y ocultaron bases imponibles. La estimación no incluye los ingresos de ambas sociedades, los salarios del personal ni los rendimientos de los depositantes que quedaron fuera del cálculo. Para estos hechos cita la sanción prevista en el artículo 245, apartado 3, del Código Penal.[^codigo-penal-2023]
+
+### Páginas 176–179
+
+A mediados de diciembre de 2022 se cerró la Compañía 3, que había captado fondos de particulares como parte del grupo. Para la autora, el cierre buscaba eludir la responsabilidad frente a los depositantes mientras seguían abiertos procedimientos penales y civiles. El proceso civil concluyó conforme al artículo 277, punto 8, del Código Procesal Civil. Esta disposición permite poner fin al proceso cuando una organización que es parte se liquida, cesa su actividad y carece de sucesor jurídico. La autora considera que la Compañía 4 sucedió a la Compañía 3. Como fundamento señala el anuncio del traslado de las billeteras del grupo a la plataforma de la Compañía 4 a partir de diciembre de 2021 y las declaraciones de testigos.[^procesal-civil-kz]
+
+La autora atribuye al fundador y a un directivo la ocultación de obligaciones patrimoniales y la destrucción y falsificación de documentos contables que reflejaban la actividad económica. A su juicio, esto causó la insolvencia de la Compañía 3 y un perjuicio importante a los depositantes. La monografía cita el apartado 1 del artículo 239 para las entidades no financieras y, dada la presunta actividad financiera ilegal de las compañías 3 y 4, el apartado 2 del mismo artículo para las actuaciones de los directivos.[^codigo-penal-2023]
+
+A falta de pruebas de una actividad empresarial real, la autora considera que Dzeta presentaba los indicios de pirámide financiera que utiliza la Agencia de Regulación y Desarrollo del Mercado Financiero de Kazajistán:[^indicios-piramide]
+
+- Ofrecía un rendimiento anual del 900 % en dólares, muy superior al que ofrecía el mercado. El sistema de captación ofrecía bonificaciones de hasta el 36 % de los depósitos de los clientes captados.
+- Carecía de licencias para la actividad financiera y de información fiable sobre inversiones reales. Los pagos a los participantes anteriores dependían de los fondos de quienes ingresaban después.
+- La dirección de las compañías 1, 2, 3 y 4 no aportó documentos que acreditaran sus facultades en el proyecto. La Compañía 3 tenía una oficina nominal en el domicilio de D.
+- Por regla general no se entregaban contratos de depósito. Cuando se firmaban a petición del participante, no garantizaban el rendimiento ni informaban de los riesgos. La Compañía 5, entidad matriz del grupo según este pasaje, estaba registrada en las Islas Vírgenes Británicas. El contrato de la Compañía 4 fijaba un rendimiento anual del 900 % en dólares, aunque esa sociedad carecía de licencia para esa actividad.
+
+En la interpretación de la autora, los organizadores ocultaban la verdadera naturaleza de su actividad y el grupo operaba como una pirámide que captaba a numerosas personas. Algunos participantes perdieron sus aportaciones. Tras dejar de pagar rendimientos, el plan pasó a una nueva etapa: el listado del token en plataformas de criptomonedas por un importe total anunciado de 500 millones de dólares. La campaña se amplió a otros países con las mismas promesas de elevada rentabilidad.
+
+El artículo 217 del Código Penal tipifica la creación y dirección de una pirámide financiera o de inversión. La monografía relaciona con su apartado 2 la actuación reiterada, en grupo y mediante acuerdo previo, y la captación de grandes sumas. Vincula con el apartado 3 la captación en cuantía especialmente elevada. Según la nota al artículo 217, quienes declaren voluntariamente su participación en la creación o dirección de una pirámide y colaboren activamente en descubrirla o poner fin a su actividad pueden quedar exentos de responsabilidad penal. La exención excluye a los organizadores y solo se aplica si la conducta no constituye otro delito.[^codigo-penal-2023]
+
+Para publicitar y promover Dzeta se recurrió a socios cuyo personal captaba inversores de forma directa o indirecta. En opinión de la autora, estas actuaciones encajan en el artículo 217-1 del Código Penal. Los artículos citados prevén multas, restricciones o penas privativas de libertad y la inhabilitación temporal o indefinida para ocupar ciertos cargos o ejercer determinadas actividades. El pago voluntario de la deuda no exime de responsabilidad penal al grupo delictivo.[^codigo-penal-2023]
+
+### Páginas 179–182
+
+Cuando la publicidad no reúne los elementos de un delito, la monografía remite al artículo 150 del Código de Infracciones Administrativas. Señala multas de 150 a 600 indicadores mensuales de cálculo y la suspensión de la publicación o emisión del medio de comunicación durante un máximo de tres meses. Antes, proyectos de este tipo se anunciaban en redes sociales, entre otros medios, a través de creadores de contenido y figuras públicas con una audiencia numerosa. La monografía vincula esta práctica con la prohibición de publicidad en medios que recoge el punto 6 del apartado 1 del artículo 13 de la Ley de Publicidad.[^infracciones-kz][^publicidad-kz]
+
+La Ley de Plataformas en Línea y Publicidad en Línea fue firmada el 10 de julio de 2023. Junto con otras normas, regula las relaciones vinculadas a las plataformas en línea que operan en Kazajistán y las derivadas de la producción, publicación, difusión y almacenamiento de publicidad en línea. La obra señala la incorporación al Código de Infracciones Administrativas del artículo 456-2, «Publicación y difusión de información falsa», con multas de 20 a 220 indicadores mensuales de cálculo.[^plataformas-publicidad-kz][^infracciones-kz]
+
+Cuando se redactó la monografía, el investigador del DIE había suspendido los plazos de la investigación porque TD, P, D y U estaban fuera del país. Otros participantes y ejecutores del grupo permanecían en Kazajistán y seguían operando mediante sociedades bajo la jurisdicción general y la del AIFC. En la vía civil, el agente de ejecución judicial privado no había adoptado medidas para realizar los bienes debido a que D había salido del país. En la vía penal, el investigador del DIE no había remitido el expediente ya preparado al tribunal, de modo que, según la autora, no era posible embargar los bienes por esa vía.
+
+Los proyectos fraudulentos se adaptan con rapidez y se expanden a otros países. La autora relaciona esta expansión con el aumento de las infracciones transnacionales en materia de protección de los consumidores, prevención del lavado de activos, corrupción y tributación. La competencia desleal incrementa el riesgo para los empresarios que cumplen la ley y dificulta el desarrollo de la economía digital.
+
+La autora atribuye el crecimiento del proyecto y de su volumen de operaciones a la inacción en tres ámbitos:
+
+- Los organismos encargados de hacer cumplir la ley, por su actuación formalista, las dilaciones y el cierre progresivo de procedimientos penales y civiles.
+- Los reguladores del mercado, ante la actividad de empresas sin licencia y la evasión de impuestos.
+- El AIFC, ante las presuntas actuaciones ilícitas del grupo en el ámbito de su jurisdicción.
+
+Según la monografía, los organismos reguladores y de investigación no valoraron debidamente el interés público que representaban las operaciones imponibles ocultas y los impuestos impagados. La autora señala que seis personas presentaron denuncias y las autoridades competentes no tramitaron el caso debidamente, aunque los rendimientos pagados y presuntamente ocultos eran varias veces mayores.
+
+El Comité Tributario de Kazajistán dispone de bases de datos amplias y de herramientas de análisis sobre sus contribuyentes. La autora propone ampliar sus facultades y su responsabilidad para mejorar las investigaciones y facilitar la reparación del perjuicio al Estado y a las personas afectadas.
+
+La autora sostiene que la mayoría de las víctimas desiste de acudir a las autoridades por la corrupción y la burocracia que percibe en la administración y el sistema judicial. Ello debilita la confianza en las fuerzas de seguridad y en la justicia.
+
+Según el análisis, los abogados y expertos que prestan deliberadamente servicios profesionales a los responsables de delitos pueden actuar como cómplices. Estos intermediarios son difíciles de detectar porque saben cómo evitar que se les impute un acto ilícito. Pueden omitir la comprobación del fundamento de las operaciones por afán de lucro o incompetencia. Los vínculos corruptos con los organismos públicos les permiten eludir controles y algunos de ellos reaparecen en distintas investigaciones de delitos económicos. Por ello, la autora los considera un punto débil en la lucha contra la delincuencia organizada transnacional. También atribuye la impunidad de los proyectos criminales a la corrupción de funcionarios, agentes encargados de aplicar la ley y miembros de la judicatura.
+
+La corrupción es difícil de erradicar porque sus consecuencias se distribuyen de forma desigual. La sociedad soporta la ineficacia o la ausencia de servicios públicos y los grupos delictivos se benefician mediante sobornos. Cuando la corrupción se vuelve sistémica, los recursos públicos se desvían de los proyectos, políticas y servicios de interés general en beneficio de grupos e intereses particulares.
+
+La corrupción incrementa la probabilidad de conflictos al dividir a distintos grupos y socavar el Estado de derecho. Cuando se extiende en los organismos policiales, se debilita la confianza de la ciudadanía, se denuncian menos delitos y disminuye la disposición a cooperar en la lucha contra la delincuencia. Esto puede elevar la incidencia delictiva y reducir el esclarecimiento de casos. La autora considera la corrupción uno de los factores principales que favorecen la delincuencia organizada.
+
+### Páginas 182–185
+
+A juicio de la autora, en el período estudiado la legislación kazaja no respondía a las necesidades de las empresas del sector de los activos digitales. La plataforma autorizada no tenía la capacidad ni las características que exigían los proyectos innovadores. La autora sostiene que las restricciones regulatorias empujaban a empresarios a tratar con organizaciones delictivas y funcionarios corruptos. Relaciona esa situación con el aumento de infracciones en materia de consumo, prevención del lavado de activos, corrupción y tributación. Los proyectos innovadores pasan a la economía sumergida, aumenta el fraude comercial y la competencia desleal perjudica a las empresas que cumplen la ley y dificulta el desarrollo de la economía digital.
+
+Diversas normas kazajas regulan la responsabilidad de los funcionarios por inacción o cumplimiento indebido de sus obligaciones. La Constitución fija los principios de actuación de las autoridades y su responsabilidad ante la ciudadanía. El Código Penal tipifica delitos de abuso de poder, corrupción y otras conductas vinculadas a funciones públicas. La normativa administrativa contempla sanciones por infracciones menos graves y la legislación de la función pública establece las obligaciones y responsabilidades de los funcionarios.[^constitucion-kz][^codigo-penal-2023][^procedimiento-kz]
+
+Conforme al artículo 18 de la Ley de Lucha contra la Corrupción, intervienen en esa tarea la Agencia Anticorrupción, otros organismos encargados de hacer cumplir la ley, los demás organismos públicos, las entidades cuasiestatales, las asociaciones civiles y las personas físicas y jurídicas. Según el artículo 32, apartado 6, del Código Procesal Penal, los delitos de corrupción a los que la obra remite en los artículos 361 a 371 del Código Penal son de acción pública y deben perseguirse de oficio, con independencia de que se presente una denuncia.[^ley-anticorrupcion][^procesal-penal-kz]
+
+Kazajistán ratificó la Convención de las Naciones Unidas contra la Corrupción mediante la Ley n.º 31-IV, de 4 de mayo de 2008. Desde 2004 participa en la Red Anticorrupción para Europa Oriental y Asia Central de la OCDE. En el Índice de Percepción de la Corrupción de 2023 de Transparency International se situó en el puesto 93 de 180 países.[^red-anticorrupcion][^indice-corrupcion]
+
+En la fecha de consulta de la monografía, el país no había firmado el Convenio Penal sobre la Corrupción del Consejo de Europa (STE n.º 173), su Protocolo Adicional (STE n.º 191) ni el Convenio Civil sobre la Corrupción (STE n.º 174).[^convenios-corrupcion]
+
+> «En este sentido, las protestas públicas de enero de 2022 pusieron de relieve varios problemas de fondo en Kazajistán: una distribución desigual del poder entre sus ramas, con predominio del Ejecutivo y amplias facultades presidenciales, corrupción, mayor influencia de grupos reducidos de la élite, debilidad de la sociedad civil y necesidad de que el Gobierno rinda más cuentas a la ciudadanía».[^greco]
+
+V. N. Kudryavtsev señala que «los rasgos esenciales de la omisión delictiva, al igual que los de la acción, son su peligrosidad social y la ilicitud que de ella se deriva. Ambas se valoran en las circunstancias concretas de lugar, tiempo y situación en que se cometió el delito».[^kudryavtsev]
+
+### Páginas 185–187
+
+Como referencia internacional, la monografía señala que el sistema tributario estadounidense grava todos los ingresos, incluidos los de origen ilícito. La división de Investigaciones Penales del Servicio de Impuestos Internos (IRS-CI) investiga posibles infracciones penales de la legislación tributaria y delitos financieros conexos para fortalecer la confianza en el sistema tributario y promover el cumplimiento de la ley. La obra sitúa su tasa de condenas entre las más altas de los organismos federales encargados de hacer cumplir la ley. Los tribunales dictan penas severas de prisión y las personas condenadas deben pagar los impuestos y las multas correspondientes.[^irs-ci]
+
+La autora formula varias propuestas para mejorar la regulación de la producción y circulación de activos digitales en Kazajistán y combatir el fraude comercial. Propone crear un organismo especializado con facultades para elaborar normas, regular el sector y dirigir la investigación previa al juicio de las infracciones que involucren activos digitales.
+
+Entre sus funciones estarían detectar y reducir los riesgos sistémicos propios de ciertas clases de activos y los riesgos que surgen entre mercados por las conexiones entre entidades financieras de importancia sistémica. El organismo debería contar con especialistas cualificados y debatir los problemas sistémicos con la comunidad científica. Así se dispondría de un marco para desarrollar y adoptar soluciones regulatorias innovadoras.
+
+La evaluación integral de proyectos innovadores exige cooperación con la comunidad científica, acceso a la experiencia internacional y una infraestructura que facilite esa labor. Si se detecta fraude comercial, la autora propone que las autoridades incorporen regularmente a científicos y especialistas a los peritajes judiciales.
+
+Por la naturaleza transfronteriza de los activos digitales, Kazajistán debería intensificar la cooperación con organizaciones internacionales y órganos legislativos de otros países. Esto permitiría intercambiar experiencia, identificar prácticas eficaces contra el fraude y elaborar una política común de regulación. En conjunto, las propuestas buscan un sistema equilibrado y eficaz y medidas más sólidas contra el fraude comercial.
+
+El informe «Tendencias globales 2040: un mundo más disputado», del Consejo Nacional de Inteligencia de Estados Unidos (NIC), examina las tendencias que marcarían el entorno estratégico durante las dos décadas siguientes. Según el análisis citado, la competencia por los recursos, la influencia y el poder se intensificaría dentro de los Estados y entre ellos. Pese al avance tecnológico y la globalización económica, aumentaría la fragmentación nacional e internacional. Las barreras a la información, la polarización política y el auge del nacionalismo ensancharían la distancia entre distintos grupos sociales.[^tendencias-2040]
+
+Estos desafíos dan contexto a la transformación digital de la administración pública. Los cambios demográficos ralentizarían el desarrollo económico y desplazarían hacia África la presión demográfica que antes se concentraba en China. Para 2040 se proyectaba un aumento de 1.400 millones de personas, hasta una población mundial de 9.200 millones. Al mismo tiempo, el envejecimiento en las economías avanzadas y en China moderaría el crecimiento. En 2020 más de 270 millones de personas vivían fuera de sus países de origen, lo que planteaba desafíos tanto a las economías receptoras como a las de origen.
+
+La gestión de riesgos climáticos también plantea dificultades. La autora recuerda que inundaciones y terremotos en Kazajistán causaron numerosas víctimas y considera necesario mejorar la respuesta de las autoridades. Para la década de 2030 se esperaba un aumento considerable de los episodios meteorológicos extremos, como sequías, inundaciones y huracanes, con efectos desproporcionados para los países en desarrollo. Ello agravaría los riesgos para la seguridad alimentaria e hídrica y podría intensificar la migración y los conflictos por recursos.
+
+Las previsiones basadas en estadísticas y series históricas, combinadas con la digitalización de la gestión, pueden mejorar considerablemente la capacidad de respuesta. El análisis refuerza la importancia de incorporar tecnologías digitales. El apartado 2.1 del capítulo expone las condiciones jurídicas necesarias para integrarlas en la administración pública.
+
+### Páginas 187–189
+
+La concepción tradicional de la titularidad de datos, información y activos digitales se basa en el control exclusivo en un registro digital, lo que exige mecanismos de protección jurídica. El contenido concreto de los derechos y obligaciones depende de las características de cada interacción. El análisis muestra la necesidad de desarrollar métodos de identificación actualizados y detallados que representen los activos digitales ante los usuarios con mayor objetividad. La taxonomía debe revisarse de forma continua a medida que aparezcan tecnologías nuevas.
+
+El principal objetivo de la comunidad internacional es erradicar la pobreza, promover el crecimiento económico y afrontar los problemas sociales y ambientales. La apertura, la transparencia y el respeto a los derechos humanos son esenciales para el desarrollo sostenible. La transformación digital puede ayudar a construir un entorno más justo, en el que todas las personas sean escuchadas y puedan participar en las decisiones de interés común. Según la autora, el registro público y permanente de las operaciones en cadenas de bloques facilita la identificación de participantes que actúan de mala fe. Si la información se conserva en una base descentralizada y se trata de manera simultánea en varias jurisdicciones, hace falta una regulación internacional coordinada.[^romanenko-fraude]
+
+La regulación de los grandes volúmenes de datos, los algoritmos de tratamiento con inteligencia artificial, la internet de las cosas y otras tecnologías digitales debe incluir medidas estrictas contra la vigilancia digital, la recopilación encubierta de datos personales y sensibles, la manipulación de la ciudadanía y la difusión de información selectiva o inexacta.
+
+Para asegurar estas garantías, la autora propone una Ley Constitucional sobre el Territorio Digital de la República de Kazajistán. Conforme a la propuesta, la actividad de quien es titular de un recurso de información quedaría sujeta al derecho kazajo cuando se realice en el territorio de la República. El concepto de territorio digital debe identificar las condiciones en que el tratamiento o la difusión de datos quedan comprendidos en la jurisdicción de Kazajistán. Para regular estas actividades y proteger los derechos digitales de la ciudadanía, es necesario identificar los datos.
+
+La actividad de un no residente se consideraría realizada en el territorio digital de Kazajistán cuando reúna un criterio cuantitativo y otro funcional. El primero tiene en cuenta el acceso al recurso, durante un período de veinticuatro horas, de usuarios situados en Kazajistán. El segundo atiende a si el recurso contiene información en la lengua estatal, en otras lenguas de los pueblos de Kazajistán o en ambas.
+
+## Anexos
+
+### Página 189
+
+**Anexo 1. Taxonomía para clasificar activos digitales, de Stacey Ferris, CPA.**[^ferris]
+
+| Categoría | Rama | Subcategorías |
+| --- | --- | --- |
+| Moneda digital de banco central (CBDC) | — | Comercial y minorista. |
+| Criptoactivos fungibles | Instrumentos DeFi | Derivados y activos sintéticos vinculados a un subyacente (*synthetics*). |
+| Criptoactivos fungibles | Emisor privado | Token de utilidad, moneda estable y otros. |
+| Criptoactivos fungibles | Totalmente descentralizados | — |
+| Criptoactivos no fungibles (NFT) | Autenticación de NFT | — |
+| Criptoactivos no fungibles (NFT) | Derechos de propiedad vinculados a NFT | De un solo uso, de uso múltiple, perpetuos y vinculados a activos reales. |
+
+### Página 190
+
+**Anexo 2. Sistema de Taxonomía de Activos Digitales (DATS), de Wilshire Advisors LLC.** La figura desarrolla el supersector de plataformas de computación.[^wilshire]
+
+| Sector | Subsectores |
+| --- | --- |
+| Tokens de aplicaciones | Arte digital, objetos de colección y NFT; servicios de juegos; videojuegos; intercambio de tokens; mercados de predicción; plataformas publicitarias; redes sociales; soluciones de identidad descentralizada; aplicaciones tokenizadas para billeteras; plataformas de factoraje de cuentas por cobrar; oráculos para contratos inteligentes; tarjetas de regalo, descuentos y cupones. |
+| Plataformas de contratos inteligentes | Plataformas de propósito general; plataformas especializadas en seguridad, en privacidad y en escalabilidad. |
+| Interoperabilidad entre protocolos | Soluciones de interoperabilidad mediante intermediarios; soluciones de intercambio atómico. |
+| Certificación notarial y gestión de cadenas de suministro | Plataformas de certificación notarial de datos y plataformas de gestión de cadenas de suministro. |
+| Computación y almacenamiento distribuidos | Intermediación en computación en la nube; plataformas de computación colaborativa y de almacenamiento colaborativo de datos. |
+
+### Página 191
+
+**Anexo 3. Taxonomía de activos digitales del Milken Institute.** Se reproducen las ramas y los ejemplos de la figura de la edición impresa.[^milken]
+
+| Rama de la taxonomía | Recorrido y ejemplos |
+| --- | --- |
+| Moneda virtual sin curso legal, no convertible | Tarjeta de regalo digital y juego de rol multijugador masivo en línea. |
+| Moneda virtual sin curso legal, convertible | Activos no fungibles (NFT) y activos fungibles (criptomonedas). En la figura ambas ramas desembocan en la tecnología de registro distribuido (DLT). |
+| DLT de moneda virtual: Hedera | Moneda nativa (HBAR) y token. |
+| DLT de moneda virtual: otras DLT | Moneda nativa (IOTA) y token. |
+| DLT de moneda virtual: cadena de bloques | Monedas nativas (altcoins y Bitcoin) y tokens. Como ejemplos de altcoins se citan Ether, Filecoin y Litecoin. Como ejemplos de tokens se indican REP y las ofertas iniciales de monedas (ICO). |
+| Moneda estable: vinculación a criptomonedas | WBTC. |
+| Moneda estable: vinculación a moneda fiduciaria | USDC y Diem. |
+| Moneda estable: vinculación a materias primas | DGX. |
+| Moneda digital de curso legal | Convertible y fungible. La figura distingue cadena de bloques, otras DLT y soluciones sin cadena de bloques. La rama de cadena de bloques incluye las criptomonedas y el ejemplo de Bitcoin en El Salvador. La rama de CBDC, conectada a cadena de bloques y otras DLT, distingue modalidades mayorista y minorista y presenta el e-CNY (yuan digital). La rama sin cadena de bloques incluye USD/PayPal. |
+
+En la leyenda, el rosa señala los activos sin vinculación, el azul los vinculados, el amarillo los de vinculación única y el verde los de vinculación múltiple.
+
+**Anexo 4. Clasificación de activos virtuales según las dimensiones que componen su naturaleza, de A. A. Kud.**[^kud]
+
+```mermaid
+flowchart TB
+  a["Activo virtual"]
+  subgraph t["1. Naturaleza tecnológica"]
+    b["Activo virtual de registro distribuido"]
+    c["Activo virtual de registro no distribuido"]
+  end
+  subgraph j["2. Naturaleza económica y jurídica"]
+    d["Criptoactivo"]
+    e["Activo tokenizado"]
+  end
+  subgraph i["3. Naturaleza informativa y aplicada"]
+    f["Activo digital"]
+    g["Poliactivo"]
+    h["Monoactivo"]
+  end
+  a --> b
+  a --> c
+  b --> d
+  b --> e
+  e --> f
+  e --> g
+  e --> h
+```
+
+### Página 192
+
+**Anexo 5. Criptomonedas y tipología de los activos financieros.**
+
+**Flor monetaria: ejemplos (gráfico B).** Fuente: informe trimestral del Banco de Pagos Internacionales (BPI), septiembre de 2017.[^bpi-flor] El diagrama organiza los instrumentos según cuatro propiedades: forma electrónica, emisión por un banco central, acceso universal e intercambio directo entre pares.
+
+| Elemento | Propiedades que le asigna su posición en el gráfico |
+| --- | --- |
+| PokéCoin | Forma electrónica. |
+| ~~E-gold~~, M-Pesa y Venmo | Forma electrónica y acceso universal. |
+| ~~Banco de Ámsterdam~~ | Forma electrónica y emisión por un banco central. |
+| Reservas | Forma electrónica y emisión por un banco central. |
+| ~~Certificado de oro de 1934~~ | Emisión por un banco central e intercambio entre pares. |
+| Dinero electrónico | Forma electrónica, emisión por un banco central y acceso universal. |
+| *<u>CADcoin</u>* | Forma electrónica, emisión por un banco central e intercambio entre pares. |
+| *eKrona* | Situada en el límite entre el intercambio entre pares y la intersección de forma electrónica, emisión por un banco central y acceso universal. |
+| *Fedcoin* | Intersección de los cuatro conjuntos. |
+| BerkShares y Bristol Pounds | Intercambio entre pares. |
+| *<u>Utility Settlement Coin</u>* | Forma electrónica e intercambio entre pares. |
+| Efectivo | Emisión por un banco central, acceso universal e intercambio entre pares. |
+| Bitcoin | Forma electrónica, acceso universal e intercambio entre pares. |
+| Monedas de metales preciosos | Acceso universal e intercambio entre pares. |
+
+La letra redonda indica un sistema en funcionamiento. La cursiva indica una propuesta. La cursiva subrayada indica experimentación. El tachado indica una empresa que dejó de operar o un proyecto abandonado. Para la geometría y los límites entre conjuntos, véase el [gráfico B en la página 192 del original](../../public/publications/Digital_society_and_law_chapter_2.pdf#page=125).
+
+**Tipología de los activos financieros por emisor, forma, accesibilidad y tecnología (figura 7.2).** Fuente: *El rublo digital*, octubre de 2020. La figura amplía el esquema de Bech y Garratt de 2017.[^rublo-digital]
+
+| Elemento | Ubicación o tratamiento en el esquema |
+| --- | --- |
+| Dimensiones | Forma digital, acceso abierto, emisión por un banco central y circulación descentralizada o entre pares. |
+| Cuentas en bancos | Intersección de forma digital y acceso abierto. |
+| Reservas del banco central y cuentas consolidadas | Intersección de forma digital y emisión por el banco central. |
+| Cuentas minoristas en el banco central | Acceso abierto, forma digital y emisión por el banco central. |
+| Tokens electrónicos mayoristas | Forma digital, emisión por el banco central y circulación descentralizada. |
+| Tokens electrónicos minoristas | Intersección de las cuatro dimensiones. |
+| Efectivo, dinero mercancía, monedas virtuales de videojuegos, medios privados locales de circulación y tokens digitales privados | Figuran como ejemplos identificados mediante llamadas en torno a los conjuntos. |
+| CBDC | La leyenda distingue mediante sombreado la moneda digital del banco central. |
+
+La posición exacta de cada ejemplo y las zonas sombreadas se conservan en la [figura 7.2 de la página 192 del original](../../public/publications/Digital_society_and_law_chapter_2.pdf#page=125).
+
 [^ocde-riesgos]: OCDE. [Recomendación del Consejo sobre la gestión de los riesgos de seguridad digital para la prosperidad económica y social](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415).
 [^govtech]: Banco Mundial. [GovTech Maturity Index: The State of Public Sector Digital Transformation](https://documents1.worldbank.org/curated/en/495831623303257484/pdf/GovTech-Maturity-Index-The-State-of-Public-Sector-Digital-Transformation.pdf), 2021. Fuente de la figura 2 de la monografía.
 [^decreto-621]: Presidencia de Kazajistán. [Decreto n.º 621 de 10 de enero de 2018](https://adilet.zan.kz/rus/docs/U1800000621).
@@ -1100,3 +1337,21 @@ Los afectados denunciaron la captación de dinero en moneda extranjera con un re
 [^estrategia-ciber-eeuu]: [Estrategia Nacional de Ciberseguridad de Estados Unidos, 2023, documento citado](https://docs.google.com/document/d/1UGLmc8cVr1dYhPUhJneHafgSlUFTsmXWICe2YPaL5m8/edit). La misma nota de la monografía remite a la [Estrategia Digital del PNUD 2022–2025, versión abreviada en ruso](https://digitalstrategy.undp.org/documents/Digital-Strategy-2022-2025-ABRIDGED-VERSION-PRINT_RU_Interactive.pdf).
 [^codigo-penal-2023]: República de Kazajistán. [Código Penal, Ley n.º 226-V, de 3 de julio de 2014](https://online.zakon.kz/Document/?doc_id=31575252). La nota de la p. 168 cita la versión con modificaciones a 20 de mayo de 2023.
 [^convencion-delincuencia]: República de Kazajistán. [Ley n.º 40-IV, de 4 de junio de 2008, de ratificación de la Convención de las Naciones Unidas contra la Delincuencia Organizada Transnacional](https://adilet.zan.kz/rus/docs/Z080000040_/links).
+[^dzeta-calculo]: La tabla presenta 292 para cuatro años (73 × 4) y 42.048.000 USD para la fórmula de cuatro años (1.168.000 × 9 × 4). La monografía también menciona tres años en el párrafo anterior y en la etiqueta de la fila 6. La fila 7 contiene una remisión a sí misma en el original. El importe consignado equivale al 10 % de la fila 6.
+[^tributario-2024]: República de Kazajistán. [Código Tributario n.º 120-VI, de 25 de diciembre de 2017](https://online.zakon.kz/Document/?doc_id=36148637), con las modificaciones consultadas hasta el 9 de septiembre de 2024.
+[^procesal-civil-kz]: República de Kazajistán. [Código Procesal Civil n.º 377-V, de 31 de octubre de 2015](https://online.zakon.kz/Document/?doc_id=34329053&pos=5;-60#pos=5;-60), versión a 3 de diciembre de 2024.
+[^indicios-piramide]: Agencia de Regulación y Desarrollo del Mercado Financiero de Kazajistán. [Principales indicios de una pirámide financiera](https://www.gov.kz/situations/236/679?lang=ru), 17 de junio de 2024.
+[^infracciones-kz]: República de Kazajistán. [Código de Infracciones Administrativas](https://online.zakon.kz/Document/?doc_id=31577399), citado también en la p. 129 de la monografía.
+[^plataformas-publicidad-kz]: Presidencia de Kazajistán. [Firma de la Ley de Plataformas en Línea y Publicidad en Línea](https://www.akorda.kz/ru/glavoy-gosudarstva-podpisan-zakon-respubliki-kazahstan-ob-onlayn-platformah-i-onlayn-reklame-106544), 10 de julio de 2023.
+[^ley-anticorrupcion]: República de Kazajistán. [Ley de Lucha contra la Corrupción](https://online.zakon.kz/Document/?doc_id=33478302), versión a 9 de septiembre de 2024. La p. 183 cruza las notas de esta ley y del Código Procesal Penal.
+[^procesal-penal-kz]: República de Kazajistán. [Código Procesal Penal n.º 231-V, de 4 de julio de 2014](https://online.zakon.kz/Document/?doc_id=31575852), versión a 3 de diciembre de 2024.
+[^red-anticorrupcion]: GOV.KZ. [Cooperación internacional](https://www.gov.kz/memleket/entities/apk-tks/press/article/details/5779?lang=ru), 27 de febrero de 2020. Consulta citada: 4 de abril de 2024.
+[^indice-corrupcion]: Transparency International. [Kazajistán, Índice de Percepción de la Corrupción 2023](https://www.transparency.org/en/cpi/2023/index/kaz). Consulta citada: 4 de abril de 2024.
+[^convenios-corrupcion]: Consejo de Europa. [Convenio Penal sobre la Corrupción (STE 173)](https://rm.coe.int/168007f58c), [Protocolo Adicional (STE 191)](https://rm.coe.int/168008373c) y [Convenio Civil sobre la Corrupción (STE 174)](https://rm.coe.int/168007f58d). Consulta citada: 4 de abril de 2024.
+[^greco]: GRECO. [Informe de evaluación sobre Kazajistán, edición en ruso](https://rm.coe.int/grecoeval1-2rep-2021-1-final-rus-evaluation-report-kazakhstan-public/1680a6e774), adoptado en la 90.ª reunión plenaria, Estrasburgo, 21–25 de marzo de 2022. Consulta citada: 4 de abril de 2024.
+[^kudryavtsev]: Кудрявцев В. Н. Объективная сторона преступления. Moscú, Юрид. лит., 1960, p. 243. [Enlace consignado en la monografía](https://pvlast.ru/archive/index.337.php). Consulta citada: 4 de abril de 2024.
+[^irs-ci]: Internal Revenue Service. [Criminal Investigation](https://www.irs.gov/compliance/criminal-investigation). Consulta citada: 4 de abril de 2024.
+[^tendencias-2040]: El cuerpo de la monografía identifica el informe del National Intelligence Council, [Global Trends 2040: A More Contested World](https://www.dni.gov/files/ODNI/documents/assessments/GlobalTrends_2040.pdf). La nota impresa remite a otro informe: Secretaría de la CNUDMI, [Распознавание и предотвращение коммерческого мошенничества. Показатели коммерческого мошенничества](https://uncitral.un.org/sites/uncitral.un.org/files/media-documents/uncitral/ru/recognizing-and-preventing-commercial-fraud-r.pdf), Nueva York, 2013, p. 5.
+[^romanenko-fraude]: Романенко С. В. [Вопросы регулирования правоотношений в сфере производства и обращения цифровых активов, противодействия коммерческому мошенничеству](https://bulletin-law.kaznu.kz/index.php/journal/article/view/2864). Вестник КазНУ им. Аль-Фараби, Заң сериясы, n.º 2 (106), 2023. Consulta citada: 25 de abril de 2024.
+[^bpi-flor]: Banco de Pagos Internacionales. Informe trimestral, septiembre de 2017, [«The money flower: example», gráfico B](https://www.bis.org/publications/money-flower-selected-examples). [Enlace de la edición impresa](https://deliverypdf.ssrn.com/delivery.php?ID=932001119069126121021125017089113113046076048031004017071001064123027018102101001030124002121124043057052124125018101111002082106061094046072004087110116095066113095042050095007119105026007108125095000084107092120010080028105112081095108028007073106065&EXT=pdf&INDEX=TRUE).
+[^rublo-digital]: Banco de Rusia. [Цифровой рубль](https://www.cbr.ru/statichtml/file/112957/consultation_paper_201013.pdf), octubre de 2020, figura 7.2. [Dirección tal como figura en el original](https://www.cbr.ru/StaticHtml/File/112957/Consultat), truncada en la edición impresa.
