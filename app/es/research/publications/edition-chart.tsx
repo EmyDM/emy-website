@@ -9,12 +9,13 @@ export type EditionChartData = {
 const colors = ["#006d7a", "#b1b4b1", "#234e78", "#597e3d"];
 
 export default function EditionChart({ chart, file }: { chart: EditionChartData; file: string }) {
-  let cursor = 0;
-  const stops = chart.slices.map(({ value }, index) => {
-    const start = cursor;
-    cursor += value;
-    return `${colors[index]} ${start}% ${cursor}%`;
-  });
+  const stops: string[] = [];
+  let start = 0;
+  for (const [index, { value }] of chart.slices.entries()) {
+    const end = start + value;
+    stops.push(`${colors[index]} ${start}% ${end}%`);
+    start = end;
+  }
 
   return (
     <figure className={styles.figure}>

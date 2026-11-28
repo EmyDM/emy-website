@@ -1,4 +1,5 @@
 "use client";
+import Link from "@/components/site-link";
 import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -73,7 +74,7 @@ export default function ContactForm() {
             {
               "Autorizo el tratamiento de los datos facilitados para responder a esta solicitud. "
             }
-            <a href="/es/privacy">{"Condiciones de tratamiento de datos"}</a>.
+            <Link href="/es/privacy">{"Condiciones de tratamiento de datos"}</Link>.
           </span>
         </label>
         <Button
