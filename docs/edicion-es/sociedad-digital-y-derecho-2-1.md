@@ -2,7 +2,7 @@
 
 Svetlana Vladimirovna Romanenko. Capítulo 2, «Regulación jurídica de la interacción entre el aparato estatal y la sociedad civil en el espacio digital». Monografía colectiva editada por S. T. Seidumanov y D. L. Baideldinov, Almaty, 2024. ISBN 978-601-304-148-3.
 
-Edición en español en curso. Este archivo abarca las páginas impresas 70–128 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
+Edición en español en curso. Este archivo abarca las páginas impresas 70–140 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
 
 ## 2.1. Aspectos jurídicos de la incorporación de tecnologías digitales a la administración pública
 
@@ -483,6 +483,157 @@ El apartado 1 del artículo 39 de la Constitución prevé límites al derecho de
 
 La legislación prevé distintos tipos de solicitudes de información a los organismos públicos. El cuadro de la página siguiente los define.
 
+### Páginas 129–130
+
+| Tipo de comunicación | Definición |
+| --- | --- |
+| Comunicación administrativa | Propuesta, solicitud, reclamación, petición de información o manifestación de opinión, individual o colectiva, dirigida a la entidad encargada de tramitarla o a un funcionario. Puede formularse por escrito, oralmente o mediante un documento electrónico autenticado con firma digital electrónica. |
+| Propuesta | Recomendación para mejorar las leyes u otros actos normativos, el funcionamiento de los organismos públicos, las relaciones sociales o los ámbitos socioeconómicos y demás esferas de actuación del Estado y de la sociedad. |
+| Solicitud | Petición de ayuda para ejercer derechos y libertades propios o ajenos, comunicación de una infracción legal o de una deficiencia en el funcionamiento de una entidad encargada de tramitar solicitudes, o crítica de su actuación. |
+| Reclamación | Petición para restablecer o proteger derechos, libertades o intereses legítimos vulnerados, poner fin a la actuación u omisión ilícita de funcionarios o anular decisiones ilegales de las entidades correspondientes. |
+| Petición de información | Solicitud de información sobre asuntos de interés personal o público. |
+| Manifestación de opinión | Expresión de la posición de una persona acerca de la política interior o exterior del Estado o de acontecimientos y fenómenos sociales. |
+
+La monografía enumera las siguientes formas de responsabilidad por no proporcionar información:
+
+| Forma de responsabilidad | Disposición citada |
+| --- | --- |
+| Penal | Artículo 141, «Vulneración de la igualdad de derechos de los ciudadanos», [Código Penal de la República de Kazajistán](https://online.zakon.kz/Document/?doc_id=31575252). |
+| Civil | Artículo 9, «Protección de los derechos civiles», [Código Civil de la República de Kazajistán](https://online.zakon.kz/Document/?doc_id=1006061). |
+| Administrativa | Artículo 84, «Denegación de información a una persona física o limitación ilícita del derecho de acceso a recursos de información», [Código de Infracciones Administrativas de la República de Kazajistán](https://online.zakon.kz/Document/?doc_id=31577399). |
+| Disciplinaria | Artículo 28, «Responsabilidad del personal de la función pública», [Ley de la Función Pública de la República de Kazajistán](https://online.zakon.kz/Document/?doc_id=36786682). |
+| Patrimonial | Capítulo 14, «Responsabilidad patrimonial de las partes del contrato de trabajo», [Código del Trabajo de la República de Kazajistán](https://online.zakon.kz/Document/?doc_id=38910832). |
+
+Kazajistán impulsa sus iniciativas digitales y se sitúa, según la autora, entre los países más avanzados de Asia Central en este ámbito. El portal gubernamental [eGov.kz](https://egov.kz/) es uno de los componentes centrales del ecosistema digital. Ofrece acceso en línea a los servicios públicos y ha servido de base para una gestión más eficaz y para mejorar la relación entre el Estado y la ciudadanía.
+
+![Esquema de los servicios disponibles a través de eGov.kz.](figuras/servicios-egov.svg)
+
+**Servicios disponibles a través de eGov.kz.** Adaptación del esquema de la p. 130, elaborado a partir de datos de eGov.kz. El esquema muestra e-Tutynushy.kz en dos recuadros con la misma descripción y la tabla recoge esa descripción una vez.
+
+| Servicio | Funciones que recoge el esquema |
+| --- | --- |
+| eOtinish | Permite presentar comunicaciones a organismos públicos, incluidas reclamaciones, y presentar demandas ante los tribunales. |
+| eSalyq | Facilita la consulta de las liquidaciones con el presupuesto público y permite recargar rápidamente la billetera tributaria. |
+| eDansaulyq | Apartado médico con información sobre la condición de donante, recetas, registro de pacientes, hospitalizaciones, resultados de laboratorio y otros datos. |
+| Centro de atención por vídeo | Permite comunicarse por videollamada con el personal de los centros de atención a la población. |
+| Qurultai | Aplicación del Kurultái Nacional que permite intercambiar opiniones sobre la modernización del país. |
+| e-Tutynushy.kz | Plataforma de protección de los derechos de los consumidores, resolución ágil de consultas y explicación de las normas aplicables. |
+| eNotary | Área personal para personas físicas y jurídicas desde la que pueden realizarse actuaciones notariales en línea. |
+| Janarmai | Plataforma para adquirir combustible diésel a precio preferencial y operar con tarjetas de combustible. |
+| Enbek | Plataforma pública de empleo. Incluye una bolsa de trabajo electrónica y un simulador de pensiones que calcula prestaciones a partir de datos como la antigüedad laboral y el salario medio. |
+| Red nacional de voluntariado | Plataforma de una asociación civil que permite a voluntarios del país prestar ayuda a personas que la necesitan. |
+| Billetera social | Integra medidas de apoyo social en una sola plataforma. Permite obtener, entre otros, vales para comidas calientes y medicamentos. |
+
+### Páginas 131–132
+
+![Infografía del progreso mundial del derecho a la información en 2022.](figuras/ods-derecho-informacion.svg)
+
+**ODS 16.10. Progreso mundial del derecho a la información en 2022.** Adaptación y transcripción de la infografía de la p. 131. Fuente indicada en el original: [ARTICLE 19](https://www.article19.org/issue/digital-rights/).
+
+| Dato | Alcance |
+| --- | --- |
+| 91 % de la población mundial | Vive en un país con una ley o política sobre el derecho a la información. |
+| 126 países | Han adoptado leyes integrales sobre el derecho a la información. |
+| 36 países | Tienen iniciativas o proyectos de ley pendientes de examen. |
+| 96 países | Reconocen expresamente el derecho a la información en su Constitución. |
+| 7 países | Han adoptado decretos o políticas sobre el derecho a la información en lugar de una ley completa. Por regla general son menos eficaces para asegurar el acceso. |
+| 77 países | Eran miembros de la Alianza para el Gobierno Abierto (OGP) según la infografía. |
+
+El derecho a la información (RTI) permite a toda persona solicitar información, documentos o datos a los organismos públicos sin tener que justificar la solicitud. Los organismos deben ofrecer un acceso fácil, rápido, eficaz y práctico. La meta 16.10 de los Objetivos de Desarrollo Sostenible pide a todos los Estados miembros de las Naciones Unidas que adopten leyes o políticas para garantizarlo.
+
+El *Informe sobre Desarrollo Humano 2023–2024* del Programa de las Naciones Unidas para el Desarrollo (PNUD), citado por la monografía, señala:
+
+> «Tenemos ante nosotros enormes posibilidades. Conocemos los problemas mundiales a los que se enfrenta la humanidad y sabemos quiénes padecerán más sus consecuencias. También sabemos que surgirán desafíos que hoy no podemos prever. Entendemos qué vías de desarrollo ofrecen las mejores posibilidades para preservar la paz, la prosperidad de todos y el desarrollo sostenible, y cómo afrontar numerosas incertidumbres y sorpresas interrelacionadas de alcance planetario. Disponemos de un patrimonio, unos conocimientos y unas tecnologías sin precedentes que nuestros antepasados apenas podían imaginar. Si los distribuimos y utilizamos con equidad, pueden ayudarnos a tomar las decisiones audaces y necesarias en favor de la paz y de un desarrollo sostenible e inclusivo del que depende el futuro de la humanidad […] Ante los desafíos que surgen, una perspectiva orientada hacia el futuro da esperanza y alimenta la creatividad».[^pnud-desarrollo]
+
+En última instancia, el futuro de la humanidad depende de cuánto sepa aprovechar el mundo sus posibilidades para afrontar los desafíos presentes y futuros.
+
+La Asamblea General de las Naciones Unidas adoptó la Declaración Universal de Derechos Humanos el 10 de diciembre de 1948 en París. El documento supuso un paso decisivo en la protección internacional de los derechos humanos al proclamar derechos y libertades que deben garantizarse a todas las personas. Kazajistán ingresó en la ONU el 2 de marzo de 1992.[^dudh][^admision-onu] El artículo 19 dispone: «Toda persona tiene derecho a la libertad de opinión y de expresión. Este derecho comprende la libertad de sostener sus opiniones sin injerencias y la de buscar, recibir y difundir información e ideas por cualquier medio y sin consideración de fronteras». Según M. M. Utyashev, la disposición parte de un derecho a sostener convicciones del cual se deriva la libertad de realizar actos relacionados con la información.[^utyashev]
+
+### Páginas 132–135
+
+Kazajistán aprobó en 2005 la ley de ratificación del Pacto Internacional de Derechos Civiles y Políticos. El instrumento se depositó en enero de 2006.[^pidcp] El artículo 19 establece que «toda persona tiene derecho a mantener sus opiniones sin injerencias». También dispone que «toda persona tiene derecho a la libertad de expresión, que abarca la libertad de buscar, recibir y difundir información e ideas de toda índole, sin consideración de fronteras, por vía oral, escrita, impresa, artística o por cualquier otro medio de su elección». Las restricciones deben estar previstas por ley y ser «necesarias para a) respetar los derechos o la reputación de otras personas, o b) proteger la seguridad nacional, el orden público, la salud o la moral públicas».[^pidcp]
+
+El artículo 20 busca impedir la difusión de contenidos que puedan provocar guerras, odio o violencia. Dispone que «la ley prohibirá toda propaganda en favor de la guerra». También prohíbe «toda apología del odio nacional, racial o religioso que constituya una incitación a la discriminación, la hostilidad o la violencia». La autora considera estas medidas necesarias para evitar que aumente la tensión social y para proteger a los grupos vulnerables frente a las amenazas y los conflictos que provoca esa retórica.[^pidcp]
+
+El derecho a sostener convicciones pertenece al ámbito del derecho público y se fundamenta en principios políticos. Permite realizar actos vinculados con la información, incluida su difusión, en especial cuando afecta a asuntos de interés general. Sostiene la libertad de expresión y contribuye al intercambio abierto de opiniones.
+
+La autora destaca que el Pacto reconoce la dimensión transfronteriza de la información y evita interponer barreras formales a su circulación. Propone entenderlo como una presunción jurídica: al ser inmaterial, la información carece de límites intrínsecos de difusión y su circulación depende de quienes la poseen y transmiten.
+
+Las categorías de información cuya difusión está prohibida se han ampliado considerablemente. Sus regímenes de circulación y sus restricciones se regulan en los planos internacional, regional y nacional. La ciudadanía conserva su libertad de expresión y puede disponer de la información en el marco de la legislación aplicable, respetando los intereses públicos. Las restricciones y los mecanismos de transmisión en el ámbito privado requieren un desarrollo más detallado, especialmente por la rapidez con que avanzan las tecnologías de la información y se incorporan a la vida cotidiana.
+
+La participación de la población en la gestión territorial se proclama en casi todos los ordenamientos contemporáneos, incluido el de Kazajistán. Los mecanismos necesarios para hacerla efectiva siguen siendo desiguales.
+
+La transición de la gestión centralizada a una economía de mercado, basada en atender las necesidades de todos sus participantes, incluida la población, amplió el derecho de la ciudadanía a intervenir en las distintas fases de adopción y ejecución de decisiones. La práctica internacional considera conveniente que la población participe en decisiones sobre el desarrollo de la comunidad y los servicios sociales. Con ello se aprovechan las capacidades de la comunidad, se destinan recursos a sus prioridades y se facilita una respuesta rápida de las autoridades a necesidades diversas.[^pnud-acceso]
+
+La participación ciudadana efectiva descansa en tres principios. El acceso a la información abre los procesos al escrutinio del mayor número posible de personas. El acceso a la participación permite que cada ciudadano intervenga voluntariamente en las decisiones e influya en ellas. El acceso a la justicia protege los derechos y permite restablecerlos cuando se vulneran. En conjunto, los tres principios sustentan una participación activa e informada en la gestión y el desarrollo del Estado.[^pnud-acceso]
+
+### Páginas 135–138
+
+En el entorno digital pueden resultar aplicables varios ordenamientos a una misma persona en función de su ubicación física y de la jurisdicción de la entidad que presta el servicio digital.
+
+En los videojuegos se utilizan activos digitales como los objetos del inventario y los tokens no fungibles (NFT). Mediante cadenas de bloques pueden transferirse de un juego a otro. Por ejemplo, una misma indumentaria para un personaje puede emplearse en distintos mundos virtuales. En el sector financiero, la interoperabilidad entre cadenas de bloques facilita la transferencia de criptomonedas entre redes y el intercambio de distintos tipos de tokens, monedas estables y monedas digitales de bancos centrales en plataformas de la economía digital.
+
+Los activos interoperables abren posibilidades de colaboración y creación de valor en ámbitos diversos. También simplifican y optimizan los procesos al facilitar la integración entre sistemas heterogéneos y acelerar la transformación digital de distintos sectores.
+
+Los países definen los activos digitales con enfoques distintos. Por ello, también difieren las relaciones jurídicas que regulan. Estos objetos tienen en común la forma digital y la posibilidad de que personas físicas o jurídicas realicen operaciones con ellos para obtener beneficios.
+
+La taxonomía de los activos digitales tiene consecuencias prácticas. La finalidad económica de un objeto digital determina su naturaleza jurídica y el régimen aplicable a su circulación. El tipo y la categoría del activo identifican a las autoridades nacionales e internacionales competentes. En la mayoría de los países, las normas aplicables dependen de si el objeto cumple una función de utilidad, sirve como medio de pago o se clasifica como activo.
+
+En 1976 Friedrich A. Hayek propuso una teoría del dinero privado que buscaba estabilidad monetaria mediante la competencia entre monedas privadas. Consideraba perjudicial el monopolio estatal de emisión y propuso un sistema en el que los bancos privados pudieran emitir sus propias monedas vinculadas a monedas de referencia. La competencia desplazaría a las monedas menos fiables y permitiría que las mejores desempeñaran las funciones del dinero. Las tecnologías digitales hacen posible explorar esta idea en los mercados financieros. Eliminar el monopolio de emisión de las autoridades monetarias y establecer condiciones equitativas para monedas privadas sigue siendo difícil. Su reconocimiento y su uso son objeto de debate y requieren análisis jurídico adicional.[^hayek]
+
+El 1 de julio de 2023, Stacey Ferris, contadora pública certificada (CPA), publicó en Estados Unidos una guía orientativa para clasificar activos digitales. Su finalidad era ayudar a los profesionales de la contabilidad a identificar estos activos, gestionar las cuentas del libro mayor, establecer controles internos y prepararse para cambios normativos relativos a la conciliación y a la divulgación de información. Participaron en su elaboración la Government Blockchain Association, la comunidad CryptoCFO, Peter Rehm y revisores técnicos del AICPA (véase el anexo 1).[^ferris]
+
+**Tabla 1. Activos digitales e instrumentos de finanzas descentralizadas (DeFi) según la guía de Ferris.**
+
+| Activo digital | Características |
+| --- | --- |
+| Moneda digital de banco central (CBDC) | Dinero digital emitido por el banco central de un país. Puede reducir los costes de transferencia e integrarse con tecnologías de cadena de bloques. La guía presenta el yuan digital como la primera moneda digital adoptada en una economía importante. |
+| Criptoactivos fungibles | Cada unidad tiene el mismo valor que otra de igual denominación. Un bitcoin siempre equivale a otro bitcoin. Los emiten desarrolladores u organizaciones privadas y en muchos casos funcionan de forma completamente descentralizada. |
+| Tokens no fungibles (NFT) | Usan identificadores únicos y criptografía para representar derechos de propiedad sobre un objeto digital o físico. La guía señalaba que seguía pendiente definir su tratamiento en los estados financieros. |
+
+En el marco normativo kazajo que estudia la monografía, la definición de activo digital excluye a las CBDC. La sección 2.1 aborda esta distinción. La taxonomía estadounidense sí las considera una clase de activo digital. Su rasgo distintivo es que el banco central del país las emite y controla. Los criptoactivos fungibles y los NFT, por su parte, son emitidos por desarrolladores u organizaciones particulares y presentan distintos grados de descentralización. De esa diferencia se desprende la especificidad de las CBDC en materia de regulación, contabilidad y uso en los sistemas financieros nacionales.[^ferris]
+
+El sistema de taxonomía de activos digitales (DATS) de la consultora de inversiones estadounidense Wilshire Advisors LLC clasifica los activos desde el nivel de industria hasta el de subsector según su función o caso de uso. Comprende activos que existen en redes de cadena de bloques de acceso público. Las empresas de cadenas privadas quedan fuera del alcance de la taxonomía. Dentro de la industria de activos digitales se identifican tres sectores: monedas digitales, plataformas de computación e instrumentos financieros. Los activos del primer sector pretenden reproducir las funciones esenciales del dinero como depósito de valor, medio de intercambio y unidad de cuenta. Los del segundo existen en redes que admiten contratos inteligentes (véase el anexo 2).[^wilshire]
+
+El Milken Institute, de Estados Unidos, parte de las categorías de moneda digital o virtual y desarrolla la clasificación hasta ejemplos concretos de activos digitales.[^milken]
+
+### Página 139
+
+Los activos se distinguen, entre otros factores, por su convertibilidad, fungibilidad, uso de tecnología de registro distribuido y condición de medio de pago de curso legal. La clasificación permite localizar un activo, como ether, y seguir su columna para identificar sus características. También permite partir de un atributo para identificar los activos correspondientes (véase el anexo 3).[^milken]
+
+**Tabla 2. Términos y características de los activos digitales.** Las marcas reproducen la matriz de la edición impresa.
+
+| Característica | Bitcoin | Ether | NFT | HBAR | IOTA | CBDC | USDC | Diem | DGX | WBTC | REP | Monetización inicial | Tarjetas de regalo digitales |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Moneda virtual | X | X | X | X | X | X | X | X | X | X | X | X | X |
+| Moneda digital |  |  |  |  |  | X |  |  |  |  |  |  |  |
+| Convertible | X | X | X | X | X | X | X | X | X | X | X | X |  |
+| Fungible | X | X |  | X | X | X | X | X | X | X | X | X |  |
+| Criptomoneda | X | X |  | X | X |  | X | X | X | X | X | X |  |
+| Cadena de bloques | X | X |  | X | X |  | X | X | X | X | X |  |  |
+| Hedera |  |  | X | X |  |  |  |  |  |  |  |  |  |
+| Otra tecnología de registro distribuido |  |  |  |  | X | X |  |  |  |  |  |  |  |
+| Token |  |  |  |  |  |  | X | X | X | X | X |  |  |
+| Moneda nativa | X | X |  |  |  |  |  |  |  |  |  |  |  |
+| Moneda estable |  |  |  |  |  |  | X | X | X | X |  |  |  |
+| Vinculado a criptoactivos |  |  |  |  |  | X | X |  |  |  |  |  |  |
+| Vinculado a moneda fiduciaria |  |  |  |  |  |  | X | X |  |  |  |  |  |
+| Vinculado a materias primas |  |  | X |  |  |  |  |  | X |  |  |  |  |
+| Vinculación única |  |  |  |  |  |  | X |  | X | X |  |  |  |
+| Vinculación múltiple |  |  |  |  |  |  |  | X |  |  |  |  |  |
+
+### Página 140
+
+A. A. Kud distingue cuatro dimensiones de los activos virtuales: la tecnológica, la económico-jurídica, la informativa y la aplicada. El titular del activo de origen configura el componente informativo, que se define como objeto de propiedad intelectual. La capacidad productiva del activo digital depende del conjunto de derechos y obligaciones de su titular (véase el anexo 4).[^kud]
+
+**Tabla 3. Clasificación de activos digitales propuesta por Kud.**
+
+| Tipo de activo | Divisibilidad | Obligaciones y participantes | Fundamento (contrato u oferta) |
+| --- | --- | --- | --- |
+| Activo digital de una plataforma de información descentralizada | Divisible o indivisible | Varios deudores y acreedores, y el propietario del activo de origen. | Contrato que prevé obligaciones recíprocas del propietario del activo de origen y de varios deudores y acreedores. |
+| Poliactivo de un sistema de registro de tokens en un registro distribuido | Divisible | Un deudor, propietario del activo de origen, y varios acreedores. | Contrato que prevé obligaciones recíprocas de un solo deudor y varios acreedores. |
+| Monoactivo de un sistema de registro de tokens en un registro distribuido | Indivisible | Un deudor, propietario del activo de origen, y un acreedor. | Contrato que prevé obligaciones recíprocas de un solo deudor y un solo acreedor. |
+
 [^ocde-riesgos]: OCDE. [Recomendación del Consejo sobre la gestión de los riesgos de seguridad digital para la prosperidad económica y social](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415).
 [^govtech]: Banco Mundial. [GovTech Maturity Index: The State of Public Sector Digital Transformation](https://documents1.worldbank.org/curated/en/495831623303257484/pdf/GovTech-Maturity-Index-The-State-of-Public-Sector-Digital-Transformation.pdf), 2021. Fuente de la figura 2 de la monografía.
 [^decreto-621]: Presidencia de Kazajistán. [Decreto n.º 621 de 10 de enero de 2018](https://adilet.zan.kz/rus/docs/U1800000621).
@@ -573,3 +724,13 @@ La legislación prevé distintos tipos de solicitudes de información a los orga
 [^foia]: Estados Unidos. [The Federal Freedom of Information Act, de 20 de junio de 1966, United States Code, título 5](https://online.zakon.kz/Document/?doc_id=1020192). Departamento de Justicia, [FOIA Update: Information Policy Around the World](https://www.justice.gov/oip/blog/foia-update-information-policy-around-world).
 [^procedimiento-kz]: República de Kazajistán. [Código de Procedimiento y Proceso Administrativo, n.º 350-VI, de 29 de junio de 2020](https://adilet.zan.kz/rus/docs/K2000000350).
 [^informatizacion-enlace]: La p. 126 repite para informatización el enlace de la fila de medios de comunicación. Se conserva como dato bibliográfico de la edición impresa. El capítulo también cita la [Ley n.º 418-V en Adilet](https://adilet.zan.kz/rus/docs/Z1500000418).[^informatizacion-kz]
+[^pnud-desarrollo]: PNUD. [Informe sobre Desarrollo Humano 2023–2024, panorama general en ruso](https://hdr.undp.org/system/files/documents/global-report-document/hdr2023-24snapshotru.pdf). El enlace de la nota impresa corresponde al informe, aunque el asiento bibliográfico reproduce los nombres de quienes prepararon el manual sobre acceso a la información.[^pnud-acceso]
+[^dudh]: Naciones Unidas. [Declaración Universal de Derechos Humanos, edición ilustrada](https://www.ohchr.org/ru/universal-declaration-of-human-rights/illustrated-universal-declaration-human-rights), 10 de diciembre de 1948. [Texto en español](https://www.un.org/es/about-us/universal-declaration-of-human-rights).
+[^admision-onu]: Asamblea General de las Naciones Unidas. [Resolución A/RES/46/224, admisión de la República de Kazajistán en las Naciones Unidas](https://digitallibrary.un.org/record/147692), adoptada el 2 de marzo de 1992. La edición impresa describe el ingreso como una ratificación de la Declaración Universal, que fue proclamada por la Asamblea General mediante resolución.
+[^utyashev]: Утяшев М. М. «Права и свободы человека в системе общечеловеческих ценностей». Вестник Башкирского университета, vol. 14, n.º 3-1, p. 1247, 2009.
+[^pidcp]: Naciones Unidas. [Pacto Internacional de Derechos Civiles y Políticos](https://www.ohchr.org/es/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights), adoptado el 16 de diciembre de 1966. Kazajistán aprobó la [ley interna de ratificación](https://old.adilet.zan.kz/eng/docs/Z050000091_/info) el 28 de noviembre de 2005. Según la [notificación del depositario](https://treaties.un.org/doc/Publication/CN/2006/CN.80.2006-Eng.pdf), el instrumento se depositó el 24 de enero de 2006 y el Pacto entró en vigor para el país el 24 de abril del mismo año.
+[^hayek]: Hayek, Friedrich A. Denationalisation of Money – The Argument Refined: An Analysis of the Theory and Practice of Concurrent Currencies. The Institute of Economic Affairs, 1990, 146 pp., p. 25.
+[^ferris]: Ferris, Stacey, CPA. [A taxonomy for classifying digital assets](https://www.journalofaccountancy.com/issues/2023/jul/a-taxonomy-for-classifying-digital-assets.html). Journal of Accountancy, 1 de julio de 2023.
+[^wilshire]: Wilshire Advisors LLC. [Digital Asset Taxonomy System (DATS) Methodology](https://assets.website-files.com/64fb375e1ab9b8856c8102ee/6570e0baec03ac1083944ea6_2023-Digital-Asset-Taxonomy-System-DATS%20Methodology%2012-2023.pdf), diciembre de 2023.
+[^milken]: Goldman, Kate, y Arnav Kumar. [A Taxonomy of Digital Assets](https://milkeninstitute.org/sites/default/files/2021-10/A%20Taxonomy%20of%20Digital%20Assets.pdf). Milken Institute, 2021.
+[^kud]: Кудь А. А. [Comprehensive Classification of Virtual Assets](https://culturehealth.org/ijes_archive/ijes.2021.3.6.pdf). International Journal of Education and Science, 25 de diciembre de 2021. ISSN 2618-0553 (impreso), ISSN 2618-0561 (en línea). Prefijo DOI 10.26697, tal como aparece en la cita.
