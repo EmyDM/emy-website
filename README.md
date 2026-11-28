@@ -1,4 +1,15 @@
-# vinext-starter
+# EMY — сайт проекта
+
+Публичный сайт — [emymeta.com](https://emymeta.com/).
+
+## Работа с сайтом
+
+Актуальный код сайта и документы находятся в ветке `emy-staging-config`. Для задачи создайте отдельную ветку от её текущей версии и направьте pull request обратно в `emy-staging-config`. Если задача включает публикацию, после слияния проверьте сборку Cloudflare Workers и результат на основном домене.
+
+- [Инструкция для ИИ и разработчиков](AGENTS.md)
+- [Руководство для редакторов](docs/EMY-Guide-for-Authorized-Editors.md) — подключение ChatGPT и GitHub, доступ к Cloudflare и готовый текст задания для ИИ.
+
+## Техническая справка по базовому проекту
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
 
