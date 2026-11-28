@@ -2,7 +2,7 @@
 
 Svetlana Vladimirovna Romanenko. Capítulo 2, «Regulación jurídica de la interacción entre el aparato estatal y la sociedad civil en el espacio digital». Monografía colectiva editada por S. T. Seidumanov y D. L. Baideldinov, Almaty, 2024. ISBN 978-601-304-148-3.
 
-Edición en español en curso. Este archivo abarca las páginas impresas 70–140 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
+Edición en español en curso. Este archivo abarca las páginas impresas 70–155 de las 123 páginas del capítulo. Las referencias a políticas y a legislación corresponden al período examinado en la monografía. [Capítulo original](../../public/publications/Digital_society_and_law_chapter_2.pdf)
 
 ## 2.1. Aspectos jurídicos de la incorporación de tecnologías digitales a la administración pública
 
@@ -634,6 +634,152 @@ A. A. Kud distingue cuatro dimensiones de los activos virtuales: la tecnológica
 | Poliactivo de un sistema de registro de tokens en un registro distribuido | Divisible | Un deudor, propietario del activo de origen, y varios acreedores. | Contrato que prevé obligaciones recíprocas de un solo deudor y varios acreedores. |
 | Monoactivo de un sistema de registro de tokens en un registro distribuido | Indivisible | Un deudor, propietario del activo de origen, y un acreedor. | Contrato que prevé obligaciones recíprocas de un solo deudor y un solo acreedor. |
 
+### Páginas 141–142
+
+A. A. Kud define el activo virtual y el activo digital de una plataforma de información descentralizada en los términos siguientes:[^kud]
+
+> «Un activo virtual es una representación digital de valor que puede negociarse en formato digital o transferirse y utilizarse para pagos o inversiones. Un activo digital de una plataforma de información descentralizada es un tipo de activo tokenizado cuyas unidades de cuenta pueden ser divisibles o indivisibles. El número de unidades corresponde a un alcance determinado del derecho de acceso al recurso de información del activo digital. Ese recurso es el activo de origen, derivado del activo primario. El activo constituye un contrato u oferta conforme al cual pueden hacerse efectivas las obligaciones recíprocas del deudor, propietario del activo de origen en forma de recurso de información del activo digital, de varios deudores, propietarios de los activos primarios, y de varios acreedores, propietarios de las unidades de cuenta del activo digital».
+
+Kud también define los conceptos de poliactivo y monoactivo. Para facilitar el análisis del régimen jurídico de los objetos digitales, la autora del capítulo propone la siguiente clasificación de taxonomías.
+
+**Tabla 4. Clasificación de los activos digitales propuesta por la autora.**
+
+| Criterio | Categorías y ejemplos |
+| --- | --- |
+| Función o caso de uso | Monedas digitales, plataformas de computación e instrumentos financieros. |
+| Estructura | Centralizados, bajo el control de una institución central, o descentralizados, sin una autoridad central. |
+| Ámbito de aplicación | Financieros, como las criptomonedas y las monedas estables, o no financieros, como los contratos inteligentes y los identificadores digitales. |
+| Tecnología | Activos basados en cadenas de bloques y activos que no dependen de esa tecnología. |
+| Función desempeñada | Medios de intercambio, utilizados para intercambiar valor, depósitos de valor, destinados a conservarlo, y medios para celebrar acuerdos, como los contratos inteligentes. |
+| Divisibilidad | Divisibles, como Bitcoin y Ethereum, cuyas unidades pueden fraccionarse en unidades menores, como satoshis o wei. Indivisibles, como pueden ser los identificadores únicos (NFT) o determinadas participaciones en un activo indivisible. |
+| Interoperabilidad | Sí o no. |
+
+La clasificación recoge las principales características y posibilidades de uso de los activos digitales. Un mismo activo puede reunir atributos de varias categorías. El ámbito evoluciona con rapidez y periódicamente surgen nuevos tipos de activos.
+
+Una de las metas más importantes del desarrollo sostenible es crear un entorno digital seguro y accesible que permita a cada persona desarrollarse en la comunidad digital con pleno respeto de sus derechos y libertades. La transformación digital abre la posibilidad de actuar como sujeto interoperable en el espacio jurídico internacional.
+
+### Páginas 143–145
+
+La identidad digital es un activo digital importante. Comprende el conjunto de atributos y características asociados a un objeto o sujeto que puede identificarse de manera inequívoca en el entorno digital. La digitalización ha extendido el uso de estas tecnologías a todos los ámbitos de actuación de las personas, la sociedad y el Estado. La identidad digital sirve para realizar operaciones, interactuar y representar a personas u objetos en internet. Entre los ejemplos figuran las plataformas de información de ecosistemas públicos y privados que contienen atributos sobre ciudadanos, activos digitales, monedas digitales, criptomonedas y personas vinculadas a delitos. Como activo, la identidad digital exige un uso responsable y seguro.
+
+En su Política Digital 2024–2034, la Agencia de los Estados Unidos para el Desarrollo Internacional (USAID) procura comprender los ecosistemas digitales aplicando un enfoque que incorpora a múltiples partes interesadas. Integra en las estrategias y los programas las prioridades, los conocimientos y los datos de los actores locales. Recurre a evaluaciones del ecosistema digital (DECA) y a estudios sectoriales y temáticos para entender el contexto operativo. También contribuye a construir una base empírica que pueda servir a distintos grupos. La USAID analiza el efecto de los factores geopolíticos en los ecosistemas locales. Tiene en cuenta los motivos, los incentivos y las limitaciones de otros países, en especial los competidores estratégicos, y procura entender cómo inciden los programas tecnológicos en esas dinámicas.[^usaid-2024]
+
+Una plataforma digital es una infraestructura en línea basada en software que facilita interacciones y operaciones entre personas usuarias. Las plataformas pueden agregar datos y ayudar a consultar grandes volúmenes de información, como hacen los buscadores. También pueden actuar como intermediarias en las operaciones entre usuarios, como los mercados digitales, o facilitar la creación conjunta de contenidos, como ocurre en las comunidades en línea. Pueden combinar varias de estas funciones.
+
+Las plataformas digitales también son modelos de negocio apoyados en tecnología que crean valor para una organización al conectar dos o más grupos interdependientes. Reúnen a distintos usuarios empresariales para que operen entre sí. Permiten gestionar con mayor eficacia la relación con los clientes, optimizar procesos internos y aprovechar los grandes volúmenes de datos y el aprendizaje automático para crear productos y servicios.
+
+La USAID promueve una transformación digital centrada en las personas. El avance tecnológico incrementa el riesgo de ciberataques y los problemas de integridad de la información, y aumenta la complejidad y la escala de las amenazas digitales. Para afrontar estos riesgos, la agencia adopta el principio de «no causar daño», el respeto de la dignidad y de los derechos humanos, y la obligación de proteger los datos y prevenir su uso indebido.[^usaid-2024]
+
+![Estructura de la USAID con tres ámbitos superpuestos y cuestiones transversales en torno a la población.](figuras/ecosistema-digital-usaid.svg)
+
+**Estructura del ecosistema digital de la USAID.** Adaptación de la figura de la p. 145.[^usaid-2024]
+
+| Ámbito | Componentes |
+| --- | --- |
+| Sociedad digital, derechos y gobernanza | Derechos humanos en internet, represión digital, gobernanza de internet, sociedad civil y medios de comunicación, gobierno digital. |
+| Infraestructura digital y adopción | Conectividad, seguridad e interoperabilidad, competitividad, asequibilidad, alfabetización digital y brechas digitales. |
+| Economía digital | Talento digital, entorno de las empresas tecnológicas emergentes, comercio digital, comercio electrónico y servicios financieros digitales. |
+| Cuestiones transversales | Tecnologías emergentes, ciberseguridad, posicionamiento geopolítico e inclusión. |
+
+La inteligencia artificial (IA) y otras tecnologías digitales tienden a privilegiar la perspectiva de quienes ya tienen poder. Esto puede agravar la exclusión de grupos marginados, en especial cuando en una misma persona confluyen varios factores de marginación. La brecha digital profundiza el problema. La USAID reconoce la importancia de incorporar perspectivas diversas a los programas digitales. Las personas que van a utilizar las políticas, soluciones o sistemas, así como quienes se verán afectados por ellos, deben participar activamente en su diseño, despliegue y gestión. Para mantener el enfoque en las personas, las tecnologías y los datos deben utilizarse y gestionarse con apertura, sostenibilidad, seguridad y respeto por todas ellas.[^usaid-2024]
+
+### Páginas 145–147
+
+La identidad digital cambia con rapidez. Crece la demanda de datos de identificación interoperables que puedan utilizarse en distintas situaciones, tanto digitales como físicas. Internet se diseñó sin una capa fundamental de identidad. La transición requiere mecanismos de identificación que permitan conectar redes, establecer alianzas público-privadas y formar ecosistemas completos. Para que los usuarios puedan trasladar sus datos hacen falta estándares, políticas y marcos de confianza. La autora presenta el ecosistema EMY y el uso de EMY Code para la identificación personal como ejemplos de interoperabilidad vertical. Sus casos de uso en el entorno digital incluyen posibles alianzas público-privadas.
+
+Como aplicación de su investigación sobre activos digitales y en el marco normativo aplicable a las nuevas tecnologías, Svetlana Vladimirovna Romanenko indica que obtuvo un certificado de autoría y una patente titulada «Ecosistema EMY: sistema de gestión de derechos de propiedad sobre datos y activos y sistema para su ejercicio».
+
+> «Nuestro objetivo es mostrar cómo un proyecto innovador, basado en la apertura y la accesibilidad, puede dar lugar a un nuevo enfoque de la gestión y la protección de los datos y activos digitales». — S. V. Romanenko.
+
+La transformación digital es ya una vía de interacción entre el Estado, las empresas y la ciudadanía en entornos en línea, incluida la realidad virtual. Durante el proceso cambian los sujetos y los objetos de las relaciones jurídicas a un ritmo superior al de las normas que los regulan. Entretanto, se recurre a los usos del tráfico jurídico. La autora cita el caso de una petición de ciudadanos kazajos que alcanzó el número exigido de votos y quedó sin respuesta del Estado porque faltaba un instrumento jurídico para hacer efectiva esa decisión colectiva. El caso muestra la necesidad de adaptar las normas al entorno digital.
+
+Este cambio se aprecia claramente en el ámbito notarial. Los documentos pasan a ser virtuales y pueden prescindir del soporte físico: consisten en un conjunto de información identificado por un número de registro único. En el período estudiado, los datos se conservaban en bases locales. En el futuro podrían trasladarse a plataformas internacionales. La tecnología EMY se propone como ejemplo de una solución que permite dejar constancia de los datos en el tiempo y el espacio y que puede utilizarse en el ámbito internacional.
+
+En el ecosistema EMY, cada persona debería poder obtener beneficios de sus datos y proteger sus derechos tanto en el espacio digital como en el analógico. La autora propone un ecosistema basado en los Objetivos de Desarrollo Sostenible (ODS) de las Naciones Unidas y en criterios ambientales, sociales y de gobernanza (ESG), utilizados para evaluar el compromiso de las empresas con la sostenibilidad. El ecosistema debe respetar los intereses de las personas sin discriminación.
+
+La interoperabilidad de los identificadores digitales para acreditar la identidad de sujetos y objetos facilitaría la verificación y el intercambio de datos entre sectores. Un estándar común de identificación serviría de base para los pagos seguros en línea y la prevención del fraude. Los perfiles digitales compatibles permitirían personalizar el marketing y mejorar la experiencia de uso. La solución se orienta también a mejorar la prestación de servicios públicos y respaldar las estrategias para proteger la soberanía digital territorial. Los identificadores digitales pueden aplicarse a la protección social, la salud y la gestión de los procesos migratorios, entre otros ámbitos.
+
+La propuesta consiste en asignar un EMY Code único y emitir activos digitales EMY dentro del ecosistema. La plataforma registra objetos en el entorno digital. Una vez que el objeto digital se vincula a un sujeto determinado, los datos se convierten en un activo, lo que permite gestionar derechos y obligaciones. La transparencia y la accesibilidad de los datos favorecen la integridad de la información. Los entornos descentralizados permiten examinar una situación desde distintas perspectivas.
+
+### Páginas 148–151
+
+La autora propone registrar objetos digitales mediante un EMY Code único en el ecosistema EMY. Lo describe como un sistema privado y centralizado para registrar los derechos de las personas. Permite confirmar datos en sistemas estatales centralizados y en otros sistemas privados, registrar datos relativos a las personas, transformarlos en información y convertir esta en activos digitales mediante tokens EMY.
+
+EMY Code es un código interoperable para registrar sujetos y objetos en el espacio digital. Sus tipos abarcan personas físicas, personas jurídicas, información digital, activos y propiedad intelectual, entre otras categorías.
+
+El ecosistema EMY está concebido para registrar objetos digitales y derechos patrimoniales y extrapatrimoniales en un entorno global. Gestiona de forma centralizada datos sobre clientes, ventas, existencias y propiedad intelectual, a los que se asigna un EMY Code. Esto permite mantener la información actualizada y disponible para las partes interesadas. La conexión con cadenas de bloques y el uso de contratos inteligentes permiten automatizar liquidaciones y pagos, aumentar la eficiencia y reducir el riesgo de error humano.
+
+Los algoritmos de aprendizaje automático aplicados a las existencias permiten optimizar el suministro y reducir los costes de almacenamiento y circulación de mercancías. El sistema incorpora mecanismos para proteger los derechos de autor y la propiedad intelectual mediante el registro de los derechos y el control de su uso. Está pensado para distintos perfiles, desde creadores individuales hasta grandes fabricantes y distribuidores, y puede ampliarse a medida que crezcan las necesidades de la empresa.
+
+Las cadenas de bloques y los contratos inteligentes aumentan la transparencia de las operaciones y favorecen la confianza entre los participantes. Las herramientas de análisis y los métodos de personalización facilitan la relación con el público al adaptar las ofertas a las solicitudes y preferencias de los clientes. El sistema también facilita la gestión jurídica de la comercialización de propiedad intelectual, la concesión de licencias, la resolución de controversias y el cumplimiento normativo.
+
+En una primera etapa se identifican y digitalizan activos como obras de arte, obras literarias, patentes y marcas para convertirlos en activos digitales. Se crea un identificador digital único para cada activo, lo que facilita el seguimiento de los derechos de propiedad y de uso. Después, el módulo de integración automatizada de ventas recopila y analiza los datos de las operaciones para la contabilidad financiera y la toma de decisiones fundamentadas. El módulo de gestión de existencias emplea aprendizaje automático para ajustar el volumen almacenado y reducir sus costes.
+
+La tokenización convierte derechos de propiedad intelectual en tokens digitales. Abre vías de inversión y facilita la venta y el licenciamiento. Los tokens pueden representar cuotas de propiedad del activo o derechos a percibir ingresos por su uso.
+
+La integración de contratos automatizados con una cadena de bloques permite ejecutar las obligaciones pactadas y aumenta la fiabilidad y la transparencia de las operaciones. Los contratos inteligentes ejecutan automáticamente las condiciones acordadas, como la distribución de ingresos y la gestión de los derechos de propiedad intelectual.
+
+El mecanismo de acreditación permite verificar y gestionar los derechos de propiedad intelectual según las características de cada activo. Abarca el registro de los derechos, la supervisión de su ejercicio y la protección frente al uso indebido. Un ejemplo en la legislación kazaja que examina la obra es la participación del autor de una obra artística en los ingresos de una reventa posterior.
+
+El sistema comprende además bases de datos de clientes, mercados digitales, distribuidores y socios, proveedores y actos normativos, con el fin de integrar la gestión de la propiedad intelectual.
+
+![Diagrama de EMY con la secuencia desde los datos digitales hasta el activo digital, sus módulos y las conexiones con el metaverso y la persona usuaria.](figuras/sistema-emy.svg)
+
+**Figura 10.** Funcionamiento del proyecto EMY. Adaptación de la p. 150.
+
+Los módulos financieros y contables automatizan la contabilidad financiera y la gestión de almacén. El módulo de procesos empresariales optimiza las operaciones internas y el de publicidad y marca apoya las campañas de marketing y publicidad. Los seguros y el módulo de pagos ofrecen protección adicional para inversiones y activos y simplifican y automatizan las operaciones financieras, incluidas las realizadas con monedas digitales.
+
+El módulo de gestión de tokens y capital permite contabilizar y administrar los tokens digitales y los recursos financieros, optimizar las inversiones y dar transparencia a los flujos financieros. La base de datos de inversores y organismos estatales centraliza la información sobre inversores externos y facilita la relación con las autoridades reguladoras para asegurar que las actividades cumplan las obligaciones legales y reglamentarias.
+
+El módulo de gestión de emergencias integra herramientas de respuesta rápida a incidencias y crisis para proteger los datos y los activos y mantener la continuidad de las operaciones.
+
+El conjunto forma un ecosistema de gestión de la propiedad intelectual. Sus componentes se relacionan y se complementan para gestionar los activos, proteger los derechos de propiedad, optimizar los procesos empresariales y ampliar las vías para obtener ingresos de la propiedad intelectual.
+
+## 2.3. Regulación jurídica de la prestación de servicios públicos en formato digital
+
+### Páginas 151–153
+
+La interacción jurídica entre el aparato estatal y la sociedad civil en el entorno digital permite adaptar la gestión a las necesidades de cada persona. También favorece el desarrollo de principios democráticos que sitúan en primer plano los intereses de la sociedad civil y de la ciudadanía.
+
+El análisis empírico del Grupo Banco Mundial confirma que las tecnologías digitales cumplen una función decisiva en la administración pública de Kazajistán y de otros países. Estados Unidos, el Reino Unido y Corea del Sur se cuentan entre los países que ya implantaron plataformas con una amplia oferta de servicios públicos. Según el informe citado, si el Reino Unido digitalizara al menos un tercio de sus servicios públicos, el ahorro anual superaría los mil millones de libras esterlinas. El coste de la interacción digital entre la ciudadanía y el Estado equivale a una cincuentava parte del coste por los medios tradicionales.[^gobierno-digital-2020]
+
+Se observan ventajas similares en otros países. K. A. Obusheva estima en cuatro mil millones de rublos el ahorro anual derivado de digitalizar todos los servicios públicos en Rusia. Estas cifras ayudan a explicar por qué numerosos países dan prioridad a la transformación digital de la administración para ahorrar recursos y mejorar la relación con la ciudadanía.[^obusheva]
+
+La monografía atribuye a N. I. Matuzov los siguientes criterios de eficacia de la transformación digital: «el tiempo de prestación del servicio, el grado de uso de los canales digitales de relación con el Estado, la calidad de la conversión de los servicios públicos al formato digital, el número de solicitudes tramitadas automáticamente, la alfabetización digital de la población, la reducción de gastos y la disminución de los casos de fraude y corrupción».[^matuzov]
+
+El Marco Europeo de Interoperabilidad (EIF) entiende por interoperabilidad la capacidad de las organizaciones de colaborar para alcanzar objetivos de interés mutuo. Comprende compartir información y conocimientos a través de los procesos que sostienen, mediante el intercambio de datos entre sus sistemas de tecnologías de la información y de las comunicaciones (TIC).
+
+![Modelo del EIF con las capas jurídica, organizativa, semántica y técnica vinculadas a la prestación integrada de servicios públicos.](figuras/marco-europeo-interoperabilidad.svg)
+
+**Figura 3.** Modelo conceptual del Marco Europeo de Interoperabilidad (EIF). Adaptación de la p. 153. Fuente consignada en la figura: Programa de las Naciones Unidas para el Desarrollo y Astana Civil Service Hub, *Standards Frameworks for Digital Transformation*, 2023.
+
+El Reino Unido ofrece con e-GIF un ejemplo del trabajo de los gobiernos para mejorar la interoperabilidad de la administración electrónica. El Marco de Interoperabilidad del Gobierno Electrónico (e-GIF) establece políticas técnicas y especificaciones para lograr que los sistemas de TIC del sector público sean interoperables y coherentes. Fija las condiciones básicas para una administración integrada que opere a través de internet. El enfoque reduce costes y riesgos y permite que los organismos públicos se concentren en atender a las personas mediante información y servicios de valor añadido.
+
+En el marco descrito por la monografía, las políticas y especificaciones de e-GIF son de cumplimiento obligatorio. Su objetivo principal es extender las especificaciones de internet y la World Wide Web a todos los sistemas gubernamentales. El sitio GovTalk, «Esquemas y estándares», ofrece orientación práctica, preguntas frecuentes, recomendaciones sobre formación y herramientas y una descripción de los procesos de gestión.[^egif-nota]
+
+### Páginas 154–155
+
+La primera versión de e-GIF entró en vigor tras su anuncio en la Cámara de los Comunes del Reino Unido en 2000. La versión 6.1 se publicó en marzo de 2005. En el período que examina la monografía, numerosos países adaptaban e-GIF a sus circunstancias o desarrollaban y utilizaban otros marcos de interoperabilidad.[^govtech]
+
+En 2007 se abrió en Kazajistán el Centro de Atención a la Población (TsON), que pasó a ser una pieza importante de la prestación de servicios públicos por ventanilla única. El modelo reduce la intervención de la ciudadanía en la preparación de documentos y limita los contactos necesarios con los organismos públicos, lo que facilita los trámites. En enero de 2016 se creó la Corporación Estatal «Gobierno para los Ciudadanos», que agrupó cuatro entidades públicas: los centros de atención, los centros de bienes inmuebles, los del catastro y los de pago de pensiones. La ventanilla única reduce las gestiones que deben realizar los usuarios. Según la monografía, en el período examinado ya se prestaba electrónicamente más del 80 % de los servicios públicos.
+
+![Red de centros de atención a la población en el ecosistema digital de Kazajistán.](figuras/ventanilla-unica-kazajistan.svg)
+
+**Centros de atención a la población (TsON) en el ecosistema digital de Kazajistán.** Adaptación de la p. 155. La figura original se basa en datos de [eGov.kz](https://egov.kz/).
+
+| Elemento | Función en el ecosistema |
+| --- | --- |
+| Centros de atención a la población | Prestan servicios públicos y orientan a la ciudadanía. |
+| Organismos públicos | Colaboran con los centros para facilitar información y servicios. |
+| Bancos comerciales | Se integran con los centros para operaciones financieras y pagos en línea. |
+| Centros educativos | Colaboran con los centros en la tramitación de documentos, materiales didácticos y plataformas en línea. |
+| Empresas privadas | Colaboran con los centros para registrar empresas y resolver cuestiones tributarias. |
+| Firma electrónica e identificación de personas y empresas | Incorporan medidas de seguridad y autenticación para mejorar la prestación de servicios. |
+| Alfabetización digital | Los centros enseñan a la ciudadanía a desenvolverse en el entorno digital. |
+| Regiones rurales | Los centros móviles facilitan el acceso en localidades alejadas y dan prioridad a los servicios móviles. |
+
+El artículo 1 de la Ley de Servicios Públicos define la corporación estatal como una persona jurídica creada para prestar servicios públicos a ciudadanos y personas jurídicas conforme a la legislación de Kazajistán. Uno de sus fines principales es garantizar la igualdad de acceso, reducir la burocracia y ofrecer un sistema transparente y sujeto a rendición de cuentas. La igualdad, la eliminación de trabas administrativas, la transparencia, la rendición de cuentas y la mejora continua son principios de la prestación de servicios. Trámites como el registro de bienes inmuebles y el otorgamiento de poderes ya podían realizarse mediante plataformas en la nube, sin intermediarios. La monografía cita como ejemplo un asistente conversacional para agentes privados de ejecución judicial, que permite evitar comisiones adicionales y facilita el acceso y la transparencia.[^servicios-kz]
+
 [^ocde-riesgos]: OCDE. [Recomendación del Consejo sobre la gestión de los riesgos de seguridad digital para la prosperidad económica y social](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415).
 [^govtech]: Banco Mundial. [GovTech Maturity Index: The State of Public Sector Digital Transformation](https://documents1.worldbank.org/curated/en/495831623303257484/pdf/GovTech-Maturity-Index-The-State-of-Public-Sector-Digital-Transformation.pdf), 2021. Fuente de la figura 2 de la monografía.
 [^decreto-621]: Presidencia de Kazajistán. [Decreto n.º 621 de 10 de enero de 2018](https://adilet.zan.kz/rus/docs/U1800000621).
@@ -734,3 +880,8 @@ A. A. Kud distingue cuatro dimensiones de los activos virtuales: la tecnológica
 [^wilshire]: Wilshire Advisors LLC. [Digital Asset Taxonomy System (DATS) Methodology](https://assets.website-files.com/64fb375e1ab9b8856c8102ee/6570e0baec03ac1083944ea6_2023-Digital-Asset-Taxonomy-System-DATS%20Methodology%2012-2023.pdf), diciembre de 2023.
 [^milken]: Goldman, Kate, y Arnav Kumar. [A Taxonomy of Digital Assets](https://milkeninstitute.org/sites/default/files/2021-10/A%20Taxonomy%20of%20Digital%20Assets.pdf). Milken Institute, 2021.
 [^kud]: Кудь А. А. [Comprehensive Classification of Virtual Assets](https://culturehealth.org/ijes_archive/ijes.2021.3.6.pdf). International Journal of Education and Science, 25 de diciembre de 2021. ISSN 2618-0553 (impreso), ISSN 2618-0561 (en línea). Prefijo DOI 10.26697, tal como aparece en la cita.
+[^usaid-2024]: USAID. [Digital Policy 2024–2034](https://www.usaid.gov/sites/default/files/2024-07/DigitalPolicy_USAID_FINAL_24JUL.pdf). La figura de la p. 145 remite a esta política. La nota de la p. 143 remite a [GASB](https://www.gasb.org/) con la indicación «GAAP de EE. UU.».
+[^gobierno-digital-2020]: Grupo Banco Mundial e Instituto de la Sociedad de la Información. [Цифровое правительство 2020: перспективы для России](https://hdl.handle.net/10986/24402), 2016.
+[^obusheva]: Обушева К. А. [Цифровая трансформация государственного управления](https://moluch.ru/archive/415/91855). Молодой ученый, n.º 20 (415), pp. 490–493, 2022.
+[^matuzov]: Матузов Н. И., Малько А. В. Теория государства и права: Учебник. Moscú, Юристъ, 2004, pp. 230–231. Referencia consignada por la monografía para los criterios de evaluación.
+[^egif-nota]: La nota de la p. 153 remite a la [Recommendation of the Council on Digital Security Risk Management for Economic and Social Prosperity](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0415) de la OCDE.
