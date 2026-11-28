@@ -218,7 +218,7 @@ export default function Publications() {
                 {edition.references?.length ? (
                   <>
                     <h3>Bibliografía</h3>
-                    <ul>
+                    <ul className="publication-references">
                       {edition.references.map(({ label, urls, lang }) => (
                         <li key={label}>
                           <span lang={lang}>{label}</span>

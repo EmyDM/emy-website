@@ -1197,7 +1197,7 @@ flowchart TB
 | --- | --- |
 | PokéCoin | Forma electrónica. |
 | ~~E-gold~~, M-Pesa y Venmo | Forma electrónica y acceso universal. |
-| ~~Banco de Ámsterdam~~ | Forma electrónica y emisión por un banco central. |
+| ~~Banco de Ámsterdam~~ | Emisión por un banco central. |
 | Reservas | Forma electrónica y emisión por un banco central. |
 | ~~Certificado de oro de 1934~~ | Emisión por un banco central e intercambio entre pares. |
 | Dinero electrónico | Forma electrónica, emisión por un banco central y acceso universal. |
