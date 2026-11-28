@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" viewBox="0 0 1080 751" role="img" aria-labelledby="title description">
+  <title id="title">Estructura del ecosistema digital de la USAID</title>
+  <desc id="description">Tres ámbitos superpuestos y cuatro cuestiones transversales. La tabla adjunta enumera los componentes.</desc>
+  <rect width="1080" height="751" fill="#fff"/>
+  <g font-family="Arial, sans-serif">
+  <text font-size="30" font-weight="bold" fill="#172532"><tspan x="30" y="45">Estructura del ecosistema digital de la USAID</tspan></text>
+  <circle cx="540" cy="285" r="183" fill="none" stroke="#ad1238" stroke-width="2"/>
+  <circle cx="428" cy="428" r="183" fill="none" stroke="#115382" stroke-width="2"/>
+  <circle cx="652" cy="428" r="183" fill="none" stroke="#347ab1" stroke-width="2"/>
+  <circle cx="540" cy="285" r="158" fill="#ad1238"/>
+  <circle cx="428" cy="428" r="158" fill="#115382"/>
+  <circle cx="652" cy="428" r="158" fill="#347ab1"/>
+  <circle cx="540" cy="396" r="101" fill="#a5c8df" fill-opacity=".82"/>
+  <path d="M540 326Q601 368 606 444Q540 475 474 444Q479 368 540 326Z" fill="#f2f8fc" stroke="#334f67" stroke-width="2"/>
+  <text text-anchor="middle" font-size="21" font-weight="bold" fill="#172532"><tspan x="540" y="392">Ecosistema</tspan><tspan x="540" y="416">digital</tspan></text>
+  <text text-anchor="middle" font-size="20" font-weight="bold" fill="#fff"><tspan x="540" y="187">Sociedad digital,</tspan><tspan x="540" y="211">derechos y gobernanza</tspan></text>
+  <text text-anchor="middle" font-size="19" font-weight="bold" fill="#fff"><tspan x="404" y="475">Infraestructura</tspan><tspan x="404" y="499">digital y adopción</tspan></text>
+  <text text-anchor="middle" font-size="19" font-weight="bold" fill="#fff"><tspan x="687" y="470">Economía</tspan><tspan x="687" y="494">digital</tspan></text>
+  <path d="M540 462V624" fill="none" stroke="#6597b4" stroke-width="2"/>
+  <rect x="195" y="624" width="690" height="77" rx="14" fill="#edf5fa" stroke="#6597b4" stroke-width="2"/>
+  <text text-anchor="middle" font-size="20" font-weight="bold" fill="#172532"><tspan x="540" y="650">Cuestiones transversales</tspan></text>
+  <text text-anchor="middle" font-size="16" font-weight="normal" fill="#172532"><tspan x="540" y="677">Tecnologías emergentes · Ciberseguridad · Posicionamiento geopolítico · Inclusión</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#ad1238"><tspan x="540" y="78">Gobernanza de internet</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#ad1238"><tspan x="303" y="112">Represión digital</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#ad1238"><tspan x="201" y="180">Derechos humanos</tspan><tspan x="201" y="199">en internet</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#ad1238"><tspan x="786" y="112">Sociedad civil y medios</tspan><tspan x="786" y="131">de comunicación</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#ad1238"><tspan x="875" y="180">Gobierno digital</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#115382"><tspan x="128" y="344">Conectividad</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#115382"><tspan x="131" y="390">Seguridad e</tspan><tspan x="131" y="409">interoperabilidad</tspan><tspan x="131" y="428">Competitividad</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#115382"><tspan x="129" y="469">Asequibilidad</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#115382"><tspan x="171" y="528">Alfabetización digital</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#115382"><tspan x="198" y="584">Brechas digitales</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#347ab1"><tspan x="937" y="344">Talento digital</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#347ab1"><tspan x="950" y="401">Entorno de las empresas</tspan><tspan x="950" y="420">tecnológicas emergentes</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#347ab1"><tspan x="940" y="474">Comercio digital</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#347ab1"><tspan x="906" y="530">Comercio electrónico</tspan></text>
+  <text text-anchor="middle" font-size="17" font-weight="bold" fill="#347ab1"><tspan x="893" y="600">Servicios financieros digitales</tspan></text>
+  <text font-size="16" font-weight="normal" fill="#172532"><tspan x="29" y="730">Fuente: Política Digital 2024–2034 de la USAID.</tspan></text>
+  </g>
+</svg>

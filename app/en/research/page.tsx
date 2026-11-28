@@ -1,10 +1,11 @@
+import { pageAlternates } from '@/lib/site-languages';
 import BlockPhoto from "@/components/block-photo";
 import PhotoBand from "@/components/photo-band";
 import ResearchNav from "@/app/en/_components/research-nav";
 import type { Metadata } from "next";
 import Link from "@/components/site-link";
 import { V2Header, V2Footer } from "../v2/chrome";
-export const metadata: Metadata = {title: "Research by Svetlana Romanenko",description: "EMY\u2019s research framework: data provenance, identity, evidence and accountability.",alternates:{canonical:"/en/research",languages:{ru:"/research",en:"/en/research",kk:"/kk/research"}}};
+export const metadata: Metadata = {title: "Research by Svetlana Romanenko",description: "EMY\u2019s research framework: data provenance, identity, evidence and accountability.",alternates: pageAlternates("/en/research")};
 export default function Research() {
     return <><V2Header /><main>
   <section className="v2-subhero v2-subhero-research photo-research-hero"><div className="wrap"><div className="eyebrow">{"01 / Research"}</div><h1>{"Foundations of trust in digital data"}</h1><p className="lead">{"A digital record alone does not prove that an event occurred or was lawful. EMY\u2019s research explores data provenance, connections to real objects and responsibility for changes to records."}</p></div></section><PhotoBand src="/images/visual-butterfly.jpg" alt="A butterfly on yellow flowers" position="50% 30%"/>

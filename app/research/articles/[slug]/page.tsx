@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/site-languages';
 import type {Metadata} from 'next';
 import Link from '@/components/site-link';
 import {notFound} from 'next/navigation';
@@ -8,7 +9,7 @@ function linkedText(text:string){return text.split(/(https?:\/\/[^\s]+)/g).map((
 
 type ArticleKey=keyof typeof articles;
 export function generateStaticParams(){return Object.keys(articles).map(slug=>({slug}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const item=articles[slug as ArticleKey];return {title:item?item.title:'Статья',description:item?item.title+' — авторский материал Светланы Романенко об EMY.':undefined,alternates:{canonical:'/research/articles/'+slug}};}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const item=articles[slug as ArticleKey];return {title:item?item.title:'Статья',description:item?item.title+' — авторский материал Светланы Романенко об EMY.':undefined,alternates: pageAlternates('/research/articles/'+slug)};}
 
 export default async function Article({params}:{params:Promise<{slug:string}>}){
   const {slug}=await params;

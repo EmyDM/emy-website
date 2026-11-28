@@ -1,3 +1,10 @@
-import {NextRequest,NextResponse} from 'next/server';
-export function middleware(request:NextRequest){const h=new Headers(request.headers);h.set('x-emy-language',request.nextUrl.pathname.match(/^\/(en|kk)(?:\/|$)/)?.[1]||'ru');return NextResponse.next({request:{headers:h}})}
-export const config={matcher:['/((?!api|_next|images|fonts|publications|share).*)']};
+import { NextRequest, NextResponse } from 'next/server';
+import { languagePath } from './lib/site-languages';
+
+export function middleware(request: NextRequest) {
+  const headers = new Headers(request.headers);
+  headers.set('x-emy-language', languagePath(request.nextUrl.pathname).language.code);
+  return NextResponse.next({ request: { headers } });
+}
+
+export const config = { matcher: ['/((?!api|_next|images|fonts|publications|share).*)'] };

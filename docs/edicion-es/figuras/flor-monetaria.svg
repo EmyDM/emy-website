@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" viewBox="0 0 1480 675" role="img" aria-labelledby="title description">
+  <title id="title">Flor monetaria y flor monetaria digital</title>
+  <desc id="description">Dos diagramas de conjuntos. El primero clasifica instrumentos por su forma electrónica, emisión por el banco central, acceso público e intercambio entre pares. El segundo distingue el dinero digital y el tokenizado y añade una frontera entre instrumentos regulados y no regulados.</desc>
+  <rect width="1480" height="675" fill="#fff"/>
+  <g fill-opacity=".14" stroke-width="3">
+    <path fill="#eb8a00" stroke="#ba8700" d="M225 109C167 164 221 315 297 406S459 532 484 438 467 245 404 177 272 71 225 109Z"/>
+    <path fill="#0073c7" stroke="#0600f5" d="M478 107C410 45 292 175 245 296S230 516 302 500 439 364 478 271 493 121 478 107Z"/>
+    <path fill="#f00013" stroke="#df0016" d="M139 221C204 150 308 225 370 328S453 542 391 596 228 563 167 482 90 278 139 221Z"/>
+    <path fill="#209a21" stroke="#128620" d="M517 197C598 213 603 324 561 442S424 635 353 603 278 491 317 385 436 174 517 197Z"/>
+    <path fill="#ffc227" stroke="#ba8700" d="M872 109C809 158 874 304 958 390S1130 521 1152 424 1113 236 1054 172 917 70 872 109Z"/>
+    <path fill="#0073c7" stroke="#0600f5" d="M1137 109C1067 56 954 164 895 285S866 501 943 487 1088 362 1137 264 1150 118 1137 109Z"/>
+    <path fill="#f00013" stroke="#df0016" d="M800 234C868 170 981 247 1043 348S1097 536 1039 583 883 558 823 483 747 284 800 234Z"/>
+    <path fill="#209a21" stroke="#128620" d="M1180 197C1264 216 1272 323 1225 436S1098 615 1021 589 925 475 965 374 1105 179 1180 197Z"/>
+  </g>
+  <path d="M868 144C827 181 921 315 989 389S1129 492 1115 409 1029 252 966 182 883 133 868 144Z" fill="none" stroke="#347cc7" stroke-width="2" stroke-dasharray="9 7"/>
+  <path d="M832 641L1298 165" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 5"/>
+  <g>
+    <path d="M211 208L269 230 233 285Z" fill="#447bce"/>
+    <path d="M493 201L441 219 474 275Z" fill="#b113b3"/>
+    <path d="M304 483L341 470 313 446Z" fill="#555"/>
+    <path d="M379 468L408 443 414 482Z" fill="#e90000"/>
+    <path d="M343 612L364 638 371 611Z" fill="#2d531d"/>
+    <path d="M853 215L862 216 872 277Z" fill="#555"/>
+    <path d="M1042 435L1072 412 1082 447Z" fill="#e90000"/>
+    <path d="M1002 597L1013 632 1026 595Z" fill="#2d531d"/>
+  </g>
+  <g fill="none" stroke="#333">
+    <path d="M242 251L242 358H81V468"/>
+    <path d="M480 238H628V306H624"/>
+    <path d="M316 469H152V614"/>
+    <path d="M401 449H588V520"/>
+    <path d="M844 249L820 272"/>
+    <path d="M1102 400H1312V382"/>
+    <path d="M1079 425H1185V563"/>
+    <path d="M840 120H861"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#171717">
+    <g font-size="21" font-weight="bold" fill="#141497">
+      <text x="335" y="36">«Flor monetaria» de los instrumentos financieros</text>
+      <text x="1065" y="36">«Flor monetaria digital» con finanzas descentralizadas</text>
+    </g>
+    <g font-size="17" font-weight="bold">
+      <text x="153" y="112" fill="#9a5100">Electrónicos</text>
+      <text x="566" y="103" fill="#18568d"><tspan x="566">Emitidos por</tspan><tspan x="566" dy="19">el banco central</tspan></text>
+      <text x="76" y="192" fill="#a61412">Acceso público</text>
+      <text x="595" y="207" fill="#32641d">P2P</text>
+      <text x="943" y="79" fill="#9a5100">Digitales</text>
+      <text x="1200" y="86" fill="#141497">Emitidos por el banco central</text>
+      <text x="729" y="216" fill="#a61412">Acceso abierto</text>
+      <text x="1320" y="244" fill="#32641d">P2P</text>
+      <text x="1324" y="444" fill="#32641d"><tspan x="1324">Circulación</tspan><tspan x="1324" dy="18">descentralizada (P2P)</tspan></text>
+      <text x="806" y="586" fill="#141497">Regulados</text>
+      <text x="939" y="647" fill="#a61412">No regulados</text>
+      <text x="752" y="115" fill="#205ca0"><tspan x="752">Forma</tspan><tspan x="752" dy="18">tokenizada</tspan></text>
+    </g>
+    <g font-size="15">
+      <text x="278" y="145"><tspan x="278">Monedas</tspan><tspan x="278" dy="17">virtuales</tspan></text>
+      <text x="352" y="211"><tspan x="352">Cuentas</tspan><tspan x="352" dy="17">de reserva</tspan></text>
+      <text x="293" y="300"><tspan x="293">Cuentas de</tspan><tspan x="293" dy="16">depósito</tspan><tspan x="293" dy="16">en divisas</tspan></text>
+      <text x="407" y="280"><tspan x="407">CBDC</tspan><tspan x="407" dy="17">institucionales</tspan></text>
+      <text x="346" y="393"><tspan x="346">CBDC de</tspan><tspan x="346" dy="17">acceso público</tspan></text>
+      <text x="487" y="403"><tspan x="487">Criptomonedas</tspan><tspan x="487" dy="17">interinstitucionales</tspan></text>
+      <text x="635" y="326"><tspan x="635">Moneda</tspan><tspan x="635" dy="17">local</tspan></text>
+      <text x="82" y="487"><tspan x="82">Depósitos bancarios</tspan><tspan x="82" dy="17">y dinero móvil</tspan></text>
+      <text x="149" y="638">Efectivo</text>
+      <text x="587" y="543">Criptomonedas</text>
+      <text x="1046" y="169"><tspan x="1046">Reservas del</tspan><tspan x="1046" dy="16">banco central</tspan><tspan x="1046" dy="16">y cuentas</tspan><tspan x="1046" dy="16">consolidadas</tspan></text>
+      <text x="831" y="298"><tspan x="831">Dinero no efectivo</tspan><tspan x="831" dy="17">en cuentas</tspan><tspan x="831" dy="17">bancarias</tspan></text>
+      <text x="1310" y="361"><tspan x="1310">Criptomonedas</tspan><tspan x="1310" dy="16">interinstitucionales</tspan></text>
+      <text x="1180" y="591"><tspan x="1180">Monedas estables</tspan><tspan x="1180" dy="17">y criptomonedas</tspan></text>
+    </g>
+    <g font-size="14" font-weight="bold" fill="#fff">
+      <rect x="871" y="222" width="49" height="18" fill="#710bb3"/>
+      <text x="895" y="236">TBTB</text>
+      <rect x="929" y="285" width="54" height="18" fill="#1811a0"/>
+      <text x="956" y="299">CBDC</text>
+      <rect x="931" y="439" width="81" height="18" fill="#494949"/>
+      <text x="971" y="453">Efectivo</text>
+    </g>
+  </g>
+</svg>

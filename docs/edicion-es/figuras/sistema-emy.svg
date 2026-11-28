@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" viewBox="0 0 1080 724" role="img" aria-labelledby="title description">
+  <title id="title">Funcionamiento del proyecto EMY</title>
+  <desc id="description">La figura conserva las relaciones del original entre el sistema de derechos, la cadena de datos, los módulos, el metaverso y la persona usuaria.</desc>
+  <rect width="1080" height="724" fill="#fff"/>
+  <g font-family="Arial, sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#263747"/></marker></defs>
+  <rect x="245" y="26" width="590" height="680" rx="10" fill="#fafcfd" stroke="#6b8195" stroke-dasharray="12 6"/>
+  <text text-anchor="middle" font-size="23" font-weight="bold" fill="#172532"><tspan x="540" y="55">Ecosistema EMY</tspan></text>
+  <rect x="310" y="73" width="460" height="80" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="108.5">Sistema de gestión de derechos y obligaciones</tspan><tspan x="540.0" y="129.5">de las personas en el espacio en línea</tspan></text>
+  <rect x="411" y="177" width="258" height="44" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="205.0">Datos digitales</tspan></text>
+  <rect x="411" y="243" width="258" height="44" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="271.0">Registro y verificación KYC</tspan></text>
+  <rect x="411" y="309" width="258" height="44" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="337.0">EMY Code</tspan></text>
+  <rect x="411" y="375" width="258" height="44" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="403.0">Activo digital</tspan></text>
+  <rect x="264" y="457" width="172" height="99" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="350.0" y="491.5">Sistema de</tspan><tspan x="350.0" y="512.5">tokenización</tspan><tspan x="350.0" y="533.5">Token EMY</tspan></text>
+  <rect x="454" y="457" width="172" height="99" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="491.5">Acreditación de</tspan><tspan x="540.0" y="512.5">derechos y base de</tspan><tspan x="540.0" y="533.5">datos de derechos</tspan></text>
+  <rect x="644" y="457" width="172" height="99" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="730.0" y="502.0">Contratos</tspan><tspan x="730.0" y="523.0">inteligentes</tspan></text>
+  <rect x="445" y="598" width="190" height="80" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="540.0" y="644.0">Módulos de gestión</tspan></text>
+  <rect x="19" y="289" width="200" height="124" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="119.0" y="357.0">Metaverso</tspan></text>
+  <rect x="861" y="289" width="200" height="124" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="18" font-weight="normal" fill="#172532"><tspan x="961.0" y="357.0">Persona usuaria</tspan></text>
+  <path d="M540 153V177" fill="none" stroke="#263747" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M540 221V243" fill="none" stroke="#263747" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M540 287V309" fill="none" stroke="#263747" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M540 353V375" fill="none" stroke="#263747" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M540 419V457" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M540 556V598" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M350 556V629H445" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M730 556V629H635" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M310 112H119V289" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M770 112H961V289" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M119 413V651H445" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M961 413V651H635" fill="none" stroke="#263747" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  </g>
+</svg>

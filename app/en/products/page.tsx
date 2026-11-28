@@ -1,9 +1,10 @@
+import { pageAlternates } from '@/lib/site-languages';
 import BlockPhoto from "@/components/block-photo";
 import PhotoBand from "@/components/photo-band";
 import type { Metadata } from "next";
 import Link from "@/components/site-link";
 import { V2Header, V2Footer } from "../v2/chrome";
-export const metadata: Metadata = {title: "Product \u2014 the history of assets and events",description: "EMY: asset passports, events, mobile inventory and integration with different information and accounting systems.",alternates:{canonical:"/en/products",languages:{ru:"/products",en:"/en/products",kk:"/kk/products"}}};
+export const metadata: Metadata = {title: "Product \u2014 the history of assets and events",description: "EMY: asset passports, events, mobile inventory and integration with different information and accounting systems.",alternates: pageAlternates("/en/products")};
 export default function Products() {
     return <><V2Header /><main>
   <section className="v2-subhero v2-subhero-product photo-product-hero"><div className="wrap"><div className="eyebrow">{"02 / Product"}</div><h1>{"From an accounting record to a verifiable event"}</h1><p className="lead">{"EMY\u2019s product concept connects an accounting-system asset to on-site evidence: who checked it, when, where and on what basis. The model centres on events and their links to objects, sources and outcomes."}</p></div></section><PhotoBand src="/images/visual-moonlight.jpg" alt="Light above palm trees" position="50% 25%"/>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" viewBox="0 0 1200 810" role="img" aria-labelledby="title description">
+  <title id="title">Centros de atención a la población en el ecosistema digital de Kazajistán</title>
+  <desc id="description">La red vincula ocho elementos con el ecosistema digital kazajo. Las funciones se detallan en la tabla adjunta.</desc>
+  <rect width="1200" height="810" fill="#fff"/>
+  <g font-family="Arial, sans-serif">
+  <text font-size="28" font-weight="bold" fill="#172532"><tspan x="28" y="45">Centros de atención a la población en el ecosistema digital de Kazajistán</tspan></text>
+  <path d="M600 385L600 140" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L215 232" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L215 403" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L215 574" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L985 232" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L985 403" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L985 574" stroke="#536776" stroke-width="2"/>
+  <path d="M600 385L600 690" stroke="#536776" stroke-width="2"/>
+  <circle cx="600" cy="385" r="105" fill="#f1f7fa" stroke="#263747" stroke-width="2"/>
+  <text text-anchor="middle" font-size="22" font-weight="bold" fill="#172532"><tspan x="600" y="375">Ecosistema digital</tspan><tspan x="600" y="403">de Kazajistán</tspan></text>
+  <rect x="413" y="77" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="429" y="111">Centros educativos</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="429" y="143">Tramitación de documentos, materiales</tspan><tspan x="429" y="165">didácticos y plataformas en línea.</tspan></text>
+  <rect x="28" y="169" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="44" y="203">Centros de atención a la población</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="44" y="235">Servicios públicos y orientación a la</tspan><tspan x="44" y="257">ciudadanía.</tspan></text>
+  <rect x="28" y="340" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="44" y="374">Organismos públicos</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="44" y="406">Colaboración para facilitar información</tspan><tspan x="44" y="428">y servicios.</tspan></text>
+  <rect x="28" y="511" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="44" y="545">Bancos comerciales</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="44" y="577">Operaciones financieras y pagos en</tspan><tspan x="44" y="599">línea.</tspan></text>
+  <rect x="798" y="169" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="814" y="203">Empresas privadas</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="814" y="235">Registro de empresas y resolución de</tspan><tspan x="814" y="257">cuestiones tributarias.</tspan></text>
+  <rect x="798" y="340" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="814" y="374">Firma electrónica e identificación</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="814" y="406">Seguridad y autenticación de personas y</tspan><tspan x="814" y="428">empresas.</tspan></text>
+  <rect x="798" y="511" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="814" y="545">Alfabetización digital</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="814" y="577">Formación a la ciudadanía en</tspan><tspan x="814" y="599">competencias para el entorno digital.</tspan></text>
+  <rect x="413" y="627" width="374" height="126" rx="14" fill="#fff" stroke="#263747" stroke-width="2"/>
+  <text font-size="19" font-weight="bold" fill="#172532"><tspan x="429" y="661">Regiones rurales</tspan></text>
+  <text font-size="18" font-weight="normal" fill="#172532"><tspan x="429" y="693">Centros móviles en localidades alejadas</tspan><tspan x="429" y="715">y prioridad para servicios móviles.</tspan></text>
+  <text font-size="16" font-weight="normal" fill="#172532"><tspan x="28" y="786">Fuente: eGov.kz, según la figura de la monografía.</tspan></text>
+  </g>
+</svg>
