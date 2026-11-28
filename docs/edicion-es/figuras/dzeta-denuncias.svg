@@ -1,0 +1,64 @@
+<svg width="400pt" height="345pt"
+ viewBox="0.00 0.00 400.28 345.28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 336.64)">
+<g id="node1" class="node">
+<title>e</title>
+<path fill="#e5f1e8" stroke="#006342" d="M371,-186C371,-186 183,-186 183,-186 177,-186 171,-180 171,-174 171,-174 171,-158 171,-158 171,-152 177,-146 183,-146 183,-146 371,-146 371,-146 377,-146 383,-152 383,-158 383,-158 383,-174 383,-174 383,-180 377,-186 371,-186"/>
+<text text-anchor="middle" x="277" y="-169.4" font-family="Arial" font-size="12.00">DIE de Almaty</text>
+<text text-anchor="middle" x="277" y="-156.4" font-family="Arial" font-size="12.00">Agencia de Seguimiento Financiero</text>
+</g>
+<g id="node5" class="node">
+<title>p</title>
+<path fill="#e5f1e8" stroke="#006342" d="M369.5,-113C369.5,-113 184.5,-113 184.5,-113 178.5,-113 172.5,-107 172.5,-101 172.5,-101 172.5,-85 172.5,-85 172.5,-79 178.5,-73 184.5,-73 184.5,-73 369.5,-73 369.5,-73 375.5,-73 381.5,-79 381.5,-85 381.5,-85 381.5,-101 381.5,-101 381.5,-107 375.5,-113 369.5,-113"/>
+<text text-anchor="middle" x="277" y="-96.4" font-family="Arial" font-size="12.00">Departamento de Policía de Almaty</text>
+<text text-anchor="middle" x="277" y="-83.4" font-family="Arial" font-size="12.00">Ministerio del Interior</text>
+</g>
+<g id="edge4" class="edge">
+<title>e&#45;&gt;p</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M277,-145.97C277,-138.09 277,-128.82 277,-120.31"/>
+<polygon fill="#275142" stroke="#275142" points="279.52,-120.28 277,-113.08 274.48,-120.28 279.52,-120.28"/>
+</g>
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#e5f1e8" stroke="#006342" d="M164,-259C164,-259 12,-259 12,-259 6,-259 0,-253 0,-247 0,-247 0,-231 0,-231 0,-225 6,-219 12,-219 12,-219 164,-219 164,-219 170,-219 176,-225 176,-231 176,-231 176,-247 176,-247 176,-253 170,-259 164,-259"/>
+<text text-anchor="middle" x="88" y="-242.4" font-family="Arial" font-size="12.00">Policía de Bostandyk, Almaty</text>
+<text text-anchor="middle" x="88" y="-229.4" font-family="Arial" font-size="12.00">Ministerio del Interior</text>
+</g>
+<g id="node3" class="node">
+<title>d</title>
+<path fill="#e5f1e8" stroke="#006342" d="M197,-328C197,-328 167,-328 167,-328 161,-328 155,-322 155,-316 155,-316 155,-304 155,-304 155,-298 161,-292 167,-292 167,-292 197,-292 197,-292 203,-292 209,-298 209,-304 209,-304 209,-316 209,-316 209,-322 203,-328 197,-328"/>
+<text text-anchor="middle" x="182" y="-306.9" font-family="Arial" font-size="12.00">d</text>
+</g>
+<g id="edge1" class="edge">
+<title>d&#45;&gt;b</title>
+<path fill="none" stroke="#275142" d="M158.76,-291.94C147.08,-283.37 132.75,-272.85 120.04,-263.52"/>
+<polygon fill="#275142" stroke="#275142" points="121.24,-261.28 113.95,-259.05 118.26,-265.34 121.24,-261.28"/>
+</g>
+<g id="node4" class="node">
+<title>f</title>
+<path fill="#e5f1e8" stroke="#006342" d="M347.5,-257C347.5,-257 206.5,-257 206.5,-257 200.5,-257 194.5,-251 194.5,-245 194.5,-245 194.5,-233 194.5,-233 194.5,-227 200.5,-221 206.5,-221 206.5,-221 347.5,-221 347.5,-221 353.5,-221 359.5,-227 359.5,-233 359.5,-233 359.5,-245 359.5,-245 359.5,-251 353.5,-257 347.5,-257"/>
+<text text-anchor="middle" x="277" y="-235.9" font-family="Arial" font-size="12.00">Fiscalía de Auezov, Almaty</text>
+</g>
+<g id="edge2" class="edge">
+<title>d&#45;&gt;f</title>
+<path fill="none" stroke="#275142" d="M205.48,-291.94C218.16,-282.74 233.93,-271.28 247.43,-261.48"/>
+<polygon fill="#275142" stroke="#275142" points="249.11,-263.37 253.46,-257.1 246.15,-259.29 249.11,-263.37"/>
+</g>
+<g id="edge3" class="edge">
+<title>f&#45;&gt;e</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M277,-220.81C277,-212.6 277,-202.6 277,-193.45"/>
+<polygon fill="#275142" stroke="#275142" points="279.52,-193.23 277,-186.03 274.48,-193.23 279.52,-193.23"/>
+</g>
+<g id="node6" class="node">
+<title>a</title>
+<path fill="#e5f1e8" stroke="#006342" d="M344.5,-40C344.5,-40 209.5,-40 209.5,-40 203.5,-40 197.5,-34 197.5,-28 197.5,-28 197.5,-12 197.5,-12 197.5,-6 203.5,0 209.5,0 209.5,0 344.5,0 344.5,0 350.5,0 356.5,-6 356.5,-12 356.5,-12 356.5,-28 356.5,-28 356.5,-34 350.5,-40 344.5,-40"/>
+<text text-anchor="middle" x="277" y="-23.4" font-family="Arial" font-size="12.00">Policía de Auezov, Almaty</text>
+<text text-anchor="middle" x="277" y="-10.4" font-family="Arial" font-size="12.00">Ministerio del Interior</text>
+</g>
+<g id="edge5" class="edge">
+<title>p&#45;&gt;a</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M277,-72.97C277,-65.09 277,-55.82 277,-47.31"/>
+<polygon fill="#275142" stroke="#275142" points="279.52,-47.28 277,-40.08 274.48,-47.28 279.52,-47.28"/>
+</g>
+</g>
+</svg>

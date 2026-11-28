@@ -1,3 +1,4 @@
+import ChapterEdition from "./chapter-edition";
 import BlockPhoto from "@/components/block-photo";
 import { spanishMetadata } from "@/app/es/metadata";
 import ResearchNav from "@/app/es/_components/research-nav";
@@ -5,7 +6,7 @@ import { V2Header, V2Footer } from "../../v2/chrome";
 export const metadata = spanishMetadata(
   "/research/books",
   "Capítulos de libros | Svetlana Romanenko",
-  "Capítulo de Svetlana Romanenko en la monografía colectiva Sociedad digital y derecho (2024). Ficha bibliográfica y PDF.",
+  "Capítulo de Svetlana Romanenko en la monografía colectiva Sociedad digital y derecho (2024). Edición íntegra en español, anexos y PDF original.",
 );
 export default function Books() {
   return (
@@ -76,6 +77,7 @@ export default function Books() {
                   </li>
                 </ol>
                 <div className="publication-actions">
+                  <a href="#capitulo-en-espanol">Leer el capítulo en español</a>
                   <a
                     className="btn"
                     href="/publications/Digital_society_and_law_chapter_2.pdf"
@@ -105,6 +107,7 @@ export default function Books() {
                 </a>
               </div>
             </article>
+            <ChapterEdition />
           </div>
         </section>
       </main>

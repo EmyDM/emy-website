@@ -1,0 +1,78 @@
+<svg width="464pt" height="268pt"
+ viewBox="0.00 0.00 463.78 268.28" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 259.64)">
+<g id="node1" class="node">
+<title>ad</title>
+<path fill="#e5f1e8" stroke="#006342" d="M260,-251C260,-251 12,-251 12,-251 6,-251 0,-245 0,-239 0,-239 0,-227 0,-227 0,-221 6,-215 12,-215 12,-215 260,-215 260,-215 266,-215 272,-221 272,-227 272,-227 272,-239 272,-239 272,-245 266,-251 260,-251"/>
+<text text-anchor="middle" x="136" y="-229.9" font-family="Arial" font-size="12.00">Administración de la Presidencia de Kazajistán</text>
+</g>
+<g id="node2" class="node">
+<title>af</title>
+<path fill="#e5f1e8" stroke="#006342" d="M226,-182C226,-182 38,-182 38,-182 32,-182 26,-176 26,-170 26,-170 26,-158 26,-158 26,-152 32,-146 38,-146 38,-146 226,-146 226,-146 232,-146 238,-152 238,-158 238,-158 238,-170 238,-170 238,-176 232,-182 226,-182"/>
+<text text-anchor="middle" x="132" y="-160.9" font-family="Arial" font-size="12.00">Agencia de Seguimiento Financiero</text>
+</g>
+<g id="edge4" class="edge">
+<title>ad&#45;&gt;af</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M134.97,-214.75C134.52,-207.15 133.97,-198.08 133.48,-189.77"/>
+<polygon fill="#275142" stroke="#275142" points="135.99,-189.47 133.04,-182.43 130.95,-189.77 135.99,-189.47"/>
+</g>
+<g id="node4" class="node">
+<title>mi</title>
+<path fill="#e5f1e8" stroke="#006342" d="M376,-182C376,-182 268,-182 268,-182 262,-182 256,-176 256,-170 256,-170 256,-158 256,-158 256,-152 262,-146 268,-146 268,-146 376,-146 376,-146 382,-146 388,-152 388,-158 388,-158 388,-170 388,-170 388,-176 382,-182 376,-182"/>
+<text text-anchor="middle" x="322" y="-160.9" font-family="Arial" font-size="12.00">Ministerio del Interior</text>
+</g>
+<g id="edge3" class="edge">
+<title>ad&#45;&gt;mi</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M183.42,-214.92C209.11,-205.67 240.96,-194.19 267.65,-184.58"/>
+<polygon fill="#275142" stroke="#275142" points="268.75,-186.86 274.67,-182.05 267.04,-182.12 268.75,-186.86"/>
+</g>
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e5f1e8" stroke="#006342" d="M207,-113C207,-113 19,-113 19,-113 13,-113 7,-107 7,-101 7,-101 7,-85 7,-85 7,-79 13,-73 19,-73 19,-73 207,-73 207,-73 213,-73 219,-79 219,-85 219,-85 219,-101 219,-101 219,-107 213,-113 207,-113"/>
+<text text-anchor="middle" x="113" y="-96.4" font-family="Arial" font-size="12.00">DIE de Almaty</text>
+<text text-anchor="middle" x="113" y="-83.4" font-family="Arial" font-size="12.00">Agencia de Seguimiento Financiero</text>
+</g>
+<g id="edge5" class="edge">
+<title>af&#45;&gt;e</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M127.3,-145.94C125.17,-138.21 122.61,-128.89 120.24,-120.3"/>
+<polygon fill="#275142" stroke="#275142" points="122.65,-119.57 118.31,-113.29 117.8,-120.91 122.65,-119.57"/>
+</g>
+<g id="node3" class="node">
+<title>q</title>
+<path fill="#e5f1e8" stroke="#006342" d="M334,-251C334,-251 304,-251 304,-251 298,-251 292,-245 292,-239 292,-239 292,-227 292,-227 292,-221 298,-215 304,-215 304,-215 334,-215 334,-215 340,-215 346,-221 346,-227 346,-227 346,-239 346,-239 346,-245 340,-251 334,-251"/>
+<text text-anchor="middle" x="319" y="-229.9" font-family="Arial" font-size="12.00">q</text>
+</g>
+<g id="edge1" class="edge">
+<title>q&#45;&gt;af</title>
+<path fill="none" stroke="#275142" d="M291.74,-219.42C288.15,-217.88 284.5,-216.37 281,-215 252.77,-203.98 220.98,-193.11 194.05,-184.33"/>
+<polygon fill="#275142" stroke="#275142" points="194.57,-181.85 186.95,-182.03 193.02,-186.65 194.57,-181.85"/>
+</g>
+<g id="edge2" class="edge">
+<title>q&#45;&gt;mi</title>
+<path fill="none" stroke="#275142" d="M319.77,-214.75C320.11,-207.15 320.52,-198.08 320.89,-189.77"/>
+<polygon fill="#275142" stroke="#275142" points="323.41,-189.73 321.22,-182.43 318.38,-189.51 323.41,-189.73"/>
+</g>
+<g id="node6" class="node">
+<title>p</title>
+<path fill="#e5f1e8" stroke="#006342" d="M434.5,-113C434.5,-113 249.5,-113 249.5,-113 243.5,-113 237.5,-107 237.5,-101 237.5,-101 237.5,-85 237.5,-85 237.5,-79 243.5,-73 249.5,-73 249.5,-73 434.5,-73 434.5,-73 440.5,-73 446.5,-79 446.5,-85 446.5,-85 446.5,-101 446.5,-101 446.5,-107 440.5,-113 434.5,-113"/>
+<text text-anchor="middle" x="342" y="-96.4" font-family="Arial" font-size="12.00">Departamento de Policía de Almaty</text>
+<text text-anchor="middle" x="342" y="-83.4" font-family="Arial" font-size="12.00">Ministerio del Interior</text>
+</g>
+<g id="edge6" class="edge">
+<title>mi&#45;&gt;p</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M326.94,-145.94C329.19,-138.21 331.89,-128.89 334.38,-120.3"/>
+<polygon fill="#275142" stroke="#275142" points="336.82,-120.91 336.41,-113.29 331.98,-119.51 336.82,-120.91"/>
+</g>
+<g id="node7" class="node">
+<title>a</title>
+<path fill="#e5f1e8" stroke="#006342" d="M409.5,-40C409.5,-40 274.5,-40 274.5,-40 268.5,-40 262.5,-34 262.5,-28 262.5,-28 262.5,-12 262.5,-12 262.5,-6 268.5,0 274.5,0 274.5,0 409.5,0 409.5,0 415.5,0 421.5,-6 421.5,-12 421.5,-12 421.5,-28 421.5,-28 421.5,-34 415.5,-40 409.5,-40"/>
+<text text-anchor="middle" x="342" y="-23.4" font-family="Arial" font-size="12.00">Policía de Auezov, Almaty</text>
+<text text-anchor="middle" x="342" y="-10.4" font-family="Arial" font-size="12.00">Ministerio del Interior</text>
+</g>
+<g id="edge7" class="edge">
+<title>p&#45;&gt;a</title>
+<path fill="none" stroke="#275142" stroke-dasharray="5,2" d="M342,-72.97C342,-65.09 342,-55.82 342,-47.31"/>
+<polygon fill="#275142" stroke="#275142" points="344.52,-47.28 342,-40.08 339.48,-47.28 344.52,-47.28"/>
+</g>
+</g>
+</svg>
